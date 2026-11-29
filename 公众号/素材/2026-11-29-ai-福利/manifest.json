@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-29",
+  "column": "今日可领",
+  "title": "Kimi 15 万科研额度 12 月 8 日关申请",
+  "digest": "AutoClaw 今晚清零，Qoder 隐藏模型 11 月 30 日停免；开源作者可申 2 万积分。",
+  "title_type": "③ 紧迫提醒型",
+  "title_type_reason": "上期 11-28 为②悬念反转型；按栏目优先序①→③→④，①需 24 小时内真事件（本期无），选③。另写①④⑤三条备选未用。",
+  "title_generated_at": "2026-11-29T09:25:00+08:00",
+  "title_candidates": [
+    "① Kimi 放出 15 万科研额度，首批 12 月 8 日关申请（弃：11-26 前后发布，非 24 小时内真事件）",
+    "④ 别急着买科研 API，Kimi 15 万额度还能申（备选）",
+    "⑤ Kimi 15 万额度谁能拿？先过评审再谈钱（备选）"
+  ],
+  "dedup": {
+    "covered_before": 48,
+    "dropped_14d": 0,
+    "new_items": 3,
+    "changed_items": 2,
+    "note": "近 7 天老面孔（七牛云 1 亿、火山 450 张、TokenHub、无问 AI、Amux、WPOS、Google 方案等）无变化全部不收；AutoClaw 与 OpenCode 分别因 last_day / 免费池回补按变化回炉。"
+  },
+  "headline": "Kimi for Science 首期最高 15 万元 Kimi API 额度（约 70 亿 Tokens）",
+  "headline_value": "官方把额度上限写为 15 万元、约 70 亿 Tokens；相比个人注册送几百万 Token 高几千倍。隐藏门槛：仅自然科学/工程及交叉学科科研人员，评审制非先到先得，不是现金，具体额度以评审结果为准，首批 2026-12-08 截止。",
+  "items": [
+    {
+      "vendor": "月之暗面 Kimi",
+      "benefit": "Kimi for Science 首期最高 15 万元 API 额度（约 70 亿 Tokens）",
+      "deadline": "2026-12-08（首期申请截止；后续批次官方未写日期）",
+      "source_level": "一级（官方活动页 kimi.com/news/kimi-for-science-program，含额度、资格与 12-08 原文）",
+      "status": "new"
+    },
+    {
+      "vendor": "智谱 AutoClaw",
+      "benefit": "M11W4 每周福利 100M Tokens（1 万积分）",
+      "deadline": "2026-11-29 23:59",
+      "source_level": "一级（官方博客 autoclaw.zhipuai.cn/blog/news/M11W4/，含活动日期与失效时刻）",
+      "status": "changed/final_day"
+    },
+    {
+      "vendor": "Qoder 国际版",
+      "benefit": "匿名模型 HungerG 调用 0 Credits（Max 思考亦 0.0×）",
+      "deadline": "2026-11-30 24:00 新加坡时间（北京时间 2026-12-01 00:00）",
+      "source_level": "一级（官方活动页 docs.qoder.com/zh/events/hungerg-free）",
+      "status": "new"
+    },
+    {
+      "vendor": "OpenCode Zen",
+      "benefit": "限时免费模型池 11→12 款，新增 Seaglass Alpha Free",
+      "deadline": "官方仅写 limited time，无统一截止日，滚动以页面为准",
+      "source_level": "一级（官方文档 opencode.ai/docs/zen 的 Free models 段，逐款列出并含数据留存条款）",
+      "status": "changed"
+    },
+    {
+      "vendor": "Qoder Developer Pass",
+      "benefit": "Ultra 一个月含 20000 Credits（官方标价 200 美元）",
+      "deadline": "长期开放申请，官方未写统一截止日；审核 5-7 个工作日",
+      "source_level": "一级（官方文档 docs.qoder.com/events/opensource，含权益、门槛与审核规则）",
+      "status": "new"
+    }
+  ],
+  "expired": [
+    "VEGA Autopilot 聊天与生图限免 2026-11-28 结束",
+    "智谱 ZCode 周末包 5 亿 Tokens 2026-11-23 09:00 清零",
+    "火山方舟 kimi-k3 2026-11-25 14:00 停服",
+    "Qoder 首个匿名模型 Qoduck 2026-11-11 已收"
+  ],
+  "excluded_notes": [
+    "AMD Token Lab 10 Credits/30 天只追到官方社区开发者帖与二级清单，developer.amd.com 官方页未写具体点数与期限，按一手源不足弃",
+    "联想预装 ChatGPT Business 送 100 美元仅企业工作区、特定机型与地区，属企业向促销且门槛不可核，按栏目范围不收",
+    "移动云 MoMA 2500 万 Token 的 12-31 活动期来自二级核验站，ecloud.10086.cn 是 SPA 拿不到条款，按查无实据弃",
+    "OpenCode Gemini 4 Carbon/Argon 五折（11-30）、KreatorFlow/Artlist 黑五是付费折扣，非免费额度，按栏目口径不进正文",
+    "BytePlus ModelArk 每模型 50 万 Tokens 为长期免费试用，无新发/变化，不在本期新变清单"
+  ],
+  "assets": [
+    {"file": "assets/kimi_deadline.png", "desc": "Kimi for Science 官方页首期截止 12 月 8 日", "source": "https://kimi.com/news/kimi-for-science-program", "source_level": "一级"},
+    {"file": "assets/kimi_science.png", "desc": "官方页最高 15 万元 Kimi API 额度、约 70 亿 Tokens", "source": "https://kimi.com/news/kimi-for-science-program", "source_level": "一级"},
+    {"file": "assets/autoclaw_m11w4.png", "desc": "AutoClaw 官方博客活动时间与 100M Tokens、11-29 23:59 失效", "source": "https://autoclaw.zhipuai.cn/blog/news/M11W4/", "source_level": "一级"},
+    {"file": "assets/qoder_hungerg.png", "desc": "Qoder 官方 FAQ：活动 2026-11-30 24:00 结束、结束后按公示系数计费", "source": "https://docs.qoder.com/zh/events/hungerg-free", "source_level": "一级"},
+    {"file": "assets/opencode_free.png", "desc": "OpenCode 官方 Free models 清单（含 Seaglass Alpha Free、数据留存条款）", "source": "https://opencode.ai/docs/zen", "source_level": "一级"},
+    {"file": "assets/qoder_devpass.png", "desc": "Qoder 官方 Developer Pass Ultra 权益表：20000 Credits / 200 美元", "source": "https://docs.qoder.com/events/opensource", "source_level": "一级"}
+  ],
+  "assets_note": "6 张全部 Playwright 公开页抓取，未登录任何账号。kimi_deadline 用「首期截止时间」锚点首屏，kimi_science 用「让探索拥有更多资源」锚点取额度段；opencode 用「Free models」锚点跳到清单（不是隐私段）；AutoClaw 首版锚点误中列表页，改用首屏后能读到完整活动条款。逐张 ViewImage 核图对位，图与四字段的截止一一对应。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿风格）",
+    "bg": "cyberpunk_tech_background__dar_2026-11-29T01-17-06.png（ImageGen 直出 1536x640，右下有 AI生成/WORKBUDDY 水印；下裁 55px 后重采样 1536x653 → bg_clean.png，人眼确认水印已去净、无文字数字）",
+    "copy": {
+      "main": "2 万 Credits 白送",
+      "sub": "开源作者申请，官方标价 200 美元",
+      "tail": "AutoClaw 今晚 23:59 清零",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_11_29.py --bg 公众号/素材/2026-11-29-ai-福利/bg_clean.png --out 公众号/素材/2026-11-29-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "行1 47px 基线168 右端381 / 行2 37px 基线217 右端589 / 行3 32px 基线258 右端438；末行基线258 < 胶囊上沿324，不冲突；ViewImage 人眼确认三行清晰无错字、层级分明、无残留水印。封面讲标题没讲的 2 万 Credits 与今晚清零，不复读标题。",
+    "note": ""
+  },
+  "word_count_cn": 1447,
+  "deai": "真加载 jiangai skill，前置 CT 诊断（句长方差 727.5 健康、显性逻辑词 0、虚词「的」1.84%）后五层爆破，只动语言层；第 4 节数值与引文重构整体禁用，字数 1448→1447 只减不增；拆 12 处超 60 字长句至 56 字以内，注入自我修正「我起初当成现金看。细读条款……」与短句「那个看手速，这个看 proposal」。skill 日志与自评分未写入稿件。"
+}
