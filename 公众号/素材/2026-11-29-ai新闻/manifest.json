@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-29",
+  "column": "每日AI新闻",
+  "title": "DeepSeek千亿融资，860亿美元这个数是算出来的",
+  "title_type": "⑤ 揭秘避坑型",
+  "title_generated_at": "2026-11-29T08:19:00+08:00",
+  "title_candidates": [
+    {
+      "type": "① 事件冲击型",
+      "title": "DeepSeek千亿融资浮出水面，App开始显示每轮花费"
+    },
+    {
+      "type": "② 悬念反转型",
+      "title": "机器人考卷打出两个0分，模型大脑先过了三成"
+    },
+    {
+      "type": "⑤ 揭秘避坑型",
+      "title": "DeepSeek千亿融资，860亿美元这个数是算出来的",
+      "selected": true
+    }
+  ],
+  "digest": "11月17日只是工商增资，彭博据此估出融资额；是否到账、2027上市都没官宣，550亿美元是账面数。",
+  "word_count": {
+    "han": 1997,
+    "nonspace": 2889
+  },
+  "image_count": 8,
+  "images": [
+    {
+      "file": "assets/01_deepseek.jpg",
+      "source_page": "https://finance.sina.cn/fund/sm/2026-11-28/detail-inkafiiv2962369.d.html",
+      "note": "新浪财经正文容器内 DeepSeek 品牌与手机界面配图"
+    },
+    {
+      "file": "assets/02_rle_scene.jpg",
+      "source_page": "https://robots-last-exam.com/",
+      "note": "RLE 项目官网 main 容器内机器人冲咖啡的重建场景"
+    },
+    {
+      "file": "assets/03_rle_ranking.jpg",
+      "source_page": "https://tech.sina.cn/2026-11-28/detail-inkaftxm0759399.d.html",
+      "note": "新浪科技正文容器内 RLE 首轮 Model ranking 榜单"
+    },
+    {
+      "file": "assets/04_rle_sim2real.jpg",
+      "source_page": "https://tech.sina.cn/2026-11-28/detail-inkaftxm0759399.d.html",
+      "note": "新浪科技正文容器内仿真与真机任务成功率对照表"
+    },
+    {
+      "file": "assets/05_claude_config.jpg",
+      "source_page": "https://aidaily.chiba.tw/",
+      "note": "AI 日报 article 容器内 Zenn 作者关于 Claude Code 配置瘦身的条目图"
+    },
+    {
+      "file": "assets/06_embodied.jpg",
+      "source_page": "https://www.163.com/dy/article/LCQLKMC40511I1JH.html",
+      "note": "网易 post_content 容器内人形机器人本体照片"
+    },
+    {
+      "file": "assets/07_opc.jpg",
+      "source_page": "http://www.cnnb.com.cn/yongpai/static_pages/news/2026/11/28/6b0a8a86e4b0bab17001a9a0.html",
+      "note": "中国宁波网 content 容器内一人公司创业现场"
+    },
+    {
+      "file": "assets/08_token_bill.jpg",
+      "source_page": "http://www.cnnb.com.cn/yongpai/static_pages/news/2026/11/28/6b0a8a86e4b0bab17001a9a0.html",
+      "note": "中国宁波网正文容器内 token 成本示意画面"
+    }
+  ],
+  "discarded_sources": [
+    "腾讯新闻 DeepSeek 出海稿正文容器 2 张分别为手机看新闻截图与火锅广告，剔除",
+    "腾讯新闻具身稿正文容器 3 张为手机截图、中经社标志与火锅广告，剔除",
+    "东方财富 DeepSeek 稿 content 容器 11 张全为财经课程/会议/股市广告，剔除",
+    "机器之心 RLE 公众号当前环境无法识别正文容器，0 张，改用新浪科技与 RLE 官网",
+    "新浪科技 RLE 稿中 LLM 讲座、社交媒体截图两张为推荐位，剔除",
+    "网易生产力稿第 4 张为 vivo 广告条，剔除",
+    "中国宁波网中的电视节目截图、招聘广告、课程海报与其他新闻配图剔除",
+    "dev.to 团队配置稿中 Google Cloud 广告与通用插画剔除"
+  ],
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿）/ cover_neon.py",
+    "bg": "cyberpunk_tech_background__dar_2026-11-29T00-30-22.png（ImageGen 1536x640）→ 下裁 52px 去右下「AI生成」水印 → 重采样回 1536x640 → cover_bg.png",
+    "copy": {
+      "line1": "31 家机构入场（暖橙数字 + 白）",
+      "line2": "能核实的只有 工商变更（白 + 冷青）",
+      "line3": "一句你好 0.000528 元（白）",
+      "pill": "千亿融资 | 口径拆解 | 收费前夜 >"
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-11-29-ai新闻/cover_bg.png --out 公众号/素材/2026-11-29-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "字号 47/37/32 成阶梯；行1右端310、行2右端412、行3右端365，均不出界；末行基线258，胶囊上沿324不冲突；无「AI生成」水印与内部栏目标记"
+  },
+  "deai": {
+    "skill": "jiangai（真加载，前置CT + 五层爆破法）",
+    "overrides": [
+      "禁用第 4 节数值与引文重构",
+      "字数只减不增"
+    ],
+    "before": {
+      "han": 2044,
+      "sentences": 80,
+      "longest": 91,
+      "avg": 35.3,
+      "variance": 444.8,
+      "not_pattern": 0,
+      "first_person": 7
+    },
+    "after": {
+      "han": 1997,
+      "nonspace": 2889,
+      "sentences": 127,
+      "longest": 59,
+      "avg": 21.8,
+      "variance": 109.7,
+      "not_pattern": 0,
+      "logic_words": 1,
+      "first_person": 7
+    },
+    "note": "logic_words 计到的「最后」为「看最后交付物对不对」中的普通词，非逻辑连词"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEquPNhENVSy1mwvn7mWUqXaucWcWA1ZQ1N_IlUFf2F4D_",
+  "updated_at": "2026-11-29T08:34:00+08:00"
+}
