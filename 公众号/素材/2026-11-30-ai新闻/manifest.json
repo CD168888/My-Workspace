@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-30",
+  "column": "每日AI新闻",
+  "title": "两百万行Rust重写了闭源软件，AI转头把代码全删了",
+  "title_type": "② 悬念反转型",
+  "title_generated_at": "2026-11-30T08:29:00+08:00",
+  "title_candidates": [
+    {
+      "type": "① 事件冲击型",
+      "title": "MiniMax两百万行Rust重写闭源软件，代码当场销毁"
+    },
+    {
+      "type": "② 悬念反转型",
+      "title": "两百万行Rust重写了闭源软件，AI转头把代码全删了",
+      "selected": true
+    },
+    {
+      "type": "⑥ 极简清单型",
+      "title": "11月30日三笔账：闭源被重写、ZCode交活、Carbon明天涨价"
+    }
+  ],
+  "digest": "94%是8次采样加验证器凑出的数，目标软件没点名。同日智谱让Agent自己接活，Gemini优惠价明天翻倍。",
+  "word_count": {
+    "han": 1293,
+    "nonspace": 1731
+  },
+  "image_count": 6,
+  "images": [
+    {
+      "file": "assets/01b_minimax_cover.jpg",
+      "source_page": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+      "note": "MiniMax 官方博客头图，软件逆向/密码学概念拼贴（一手）"
+    },
+    {
+      "file": "assets/01_minimax.jpg",
+      "source_page": "https://www.minimax.cn/blog/minimax-internal-model-reverse-engineering-evaluation",
+      "note": "MiniMax 官方博客正文图：模型自主递归调度的 2358 个智能体网络（一手）"
+    },
+    {
+      "file": "assets/03_carbon.jpg",
+      "source_page": "https://www.deai.org/news/gemini-4-api-price-doubling",
+      "note": "DeAI 报道题图：服务器机房，用于 Gemini Carbon 涨价/算力成本段"
+    },
+    {
+      "file": "assets/04_walker.jpg",
+      "source_page": "https://news.qq.com/rain/a/20261129A0BXZ400",
+      "note": "腾讯新闻正文容器：优必选多代人形机器人列队现场"
+    },
+    {
+      "file": "assets/04b_walker_descent.jpg",
+      "source_page": "https://news.dayoo.com/finance/202611/29/171077_55028782.htm",
+      "note": "广州日报大洋网正文容器：Walker S3 绳索下降试训现场"
+    },
+    {
+      "file": "assets/04c_walker_stretcher.jpg",
+      "source_page": "https://news.dayoo.com/finance/202611/29/171077_55028782.htm",
+      "note": "广州日报大洋网正文容器：Walker S3 与人协作搬抬担架试训"
+    }
+  ],
+  "discarded_sources": [
+    "澎湃新闻 MAIN 容器 13 张全为无关推荐位（宇航员/COP31/西班牙球迷/篮球/骨质疏松广告/人物照），剔除",
+    "新浪财经 main-content 容器 65 张全是二维码/APP 推广/投诉广告/荐股会议推广，剔除",
+    "两个微信公众号源（AI日报、人形机器人简报）当前环境正文容器识别失败，body fallback 0 图",
+    "腾讯新闻 Walker 稿 002 为化妆品广告，剔除",
+    "dev.to AI Daily Digest 3 张为日期图示/Google Cloud 广告/MLH logo，剔除",
+    "deai.org 服务器机房图采用，博客园技术日报 3 张为火山引擎广告/公众号 logo/二维码，剔除",
+    "z.ai 官网 1 张为无关装饰图，剔除",
+    "ZCode 段与软件加固段未找到可靠专属配图，未硬凑，按 SOP 不配图",
+    "所有采用图均经 PIL 转真 JPEG(RGB)，规避微信 40137 invalid image format"
+  ],
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿）/ cover_neon.py",
+    "bg": "cyberpunk_tech_background__dar_2026-11-30T00-26-41.png（ImageGen 1536x640）→ 下裁 52px 去右下「AI生成」水印 → 重采样回 1536x640 → cover_bg.png",
+    "copy": {
+      "line1": "200 万行 Rust（暖橙数字 + 白）",
+      "line2": "重写闭源软件 然后删了（白 + 冷青）",
+      "line3": "94% 那个数有条件（白）",
+      "pill": "逆向评估 | 口径拆解 | 明天涨价 >"
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-11-30-ai新闻/cover_bg.png --out 公众号/素材/2026-11-30-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "字号 47/37/32 成阶梯；行1右端322、行2右端412、行3右端308，均不出界；末行基线258，胶囊上沿324不冲突；无「AI生成」水印与内部栏目标记"
+  },
+  "deai": {
+    "skill": "jiangai（真加载，前置CT + 五层爆破法）",
+    "overrides": [
+      "禁用第 4 节数值与引文重构",
+      "字数只减不增"
+    ],
+    "before": {
+      "han": 1295,
+      "sentences": 50,
+      "longest": 90,
+      "avg": 33.3,
+      "variance": 402.3,
+      "not_pattern": 0,
+      "first_person": 11
+    },
+    "after": {
+      "han": 1293,
+      "nonspace": 1731,
+      "sentences": 68,
+      "longest": 59,
+      "avg": 24.5,
+      "variance": 213.5,
+      "not_pattern": 0,
+      "logic_words": 0,
+      "first_person": 13,
+      "friction": 3
+    },
+    "note": "数值/日期/引文原话全部未动；拆5处超60字长句、段首改细节切入、删逻辑词至0、植入且慢/我第一遍/有趣的动作3处认知摩擦"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqmChx8BtqmgkkWcg5lg1gPHtJTJca2e3bKQIqRLNsrJh",
+  "updated_at": "2026-11-30T08:31:00+08:00"
+}
