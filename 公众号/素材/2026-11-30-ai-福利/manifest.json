@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-30",
+  "column": "今日可领",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqiLtmOS3HvqKx0tVs7a2XQfcP_BwjzoEzyjCzoSUOvg6",
+  "title": "天翼 10 亿 Token 免费领，别急着给 API 充值",
+  "digest": "七牛云官网已改到 12 月 31 日，Devin 免费延到 12 月 4 日；今晚关的是超算和百炼。",
+  "title_type": "④ 信息差型",
+  "title_type_reason": "上期 11-29 为③紧迫提醒型；按栏目优先序①→③→④，①需24小时内真事件（天翼券11-27发布、非24小时内），③上期刚用，选④。另写①③⑤三条备选未用。",
+  "title_generated_at": "2026-11-30T09:26:00+08:00",
+  "title_candidates": [
+    "① 中国电信放出10亿Token券，11月这批今晚集中关窗（弃：券11-27发布，非24小时内真事件）",
+    "③ 天翼10亿Token领到15号，月底这批今晚先关（备选）",
+    "⑤ 10亿Token券到底怎么用？三处免费入口都要实名（备选）"
+  ],
+  "dedup": {
+    "covered_before": 50,
+    "dropped_14d": 1,
+    "new_items": 2,
+    "changed_items": 3,
+    "note": "近7天老面孔（Kimi科研/AutoClaw/Qoder HungerG/OpenCode/Google方案/秒悟/火山450张等）无变化全部不收；Devin/七牛/TokenHub因截止日变化或官方口径变化回炉。"
+  },
+  "headline": "中国电信天翼AI开放平台 10 亿 Tokens 资源包券（11-27至12-15）",
+  "headline_value": "官网横幅与弹窗原文坐实10亿Tokens一次性券；同模型在硅基流动输入/输出/缓存三栏全标免费、TokenPlus标0元。官方未公布刊例价，未硬折人民币；按1M上下文换算够中小团队跑几个月Agent流程。隐藏门槛：官方未写兑换期限（转述称领券后10天兑换未坐实）、硅基流动免费窗口12-15来自速报非官方、Preview版能力弱、三家入口均需实名。",
+  "items": [
+    {
+      "vendor": "中国电信天翼AI",
+      "benefit": "Xing4.1-Preview 10亿Tokens资源包券",
+      "deadline": "2026-12-15",
+      "source_level": "一级（teleai.com.cn首页横幅+弹窗原文；siliconflow.cn模型页价格三栏免费；tokenplus.cn模型广场）",
+      "status": "new"
+    },
+    {
+      "vendor": "Cognition/Devin",
+      "benefit": "SWE-2 Flash Desktop/CLI免费延期到12-04",
+      "deadline": "2026-12-04 18:00 UTC",
+      "source_level": "一级（docs.devin.ai/desktop/models 官方页，含免费原文与之后单价）",
+      "status": "changed"
+    },
+    {
+      "vendor": "七牛云",
+      "benefit": "Conatus Free每日1亿Token延期到12-31坐实",
+      "deadline": "2026-12-31 23:59",
+      "source_level": "一级（qiniu.com/ai/free-models/conatus-2026 活动页三处统一为12-31）",
+      "status": "changed"
+    },
+    {
+      "vendor": "腾讯云TokenHub",
+      "benefit": "新人免费体验包新增3D九款各100积分",
+      "deadline": "2026-12-31（活动）；额度领取起1年",
+      "source_level": "一级（cloud.tencent.com.cn/document/product/378/130053，文档11-27更新）",
+      "status": "changed"
+    },
+    {
+      "vendor": "南京大学/阿里云",
+      "benefit": "高校AI公益计划Qoder CN席位每月3000Credits",
+      "deadline": "2026-12-31内测期结束（无固定截止）",
+      "source_level": "一级（jw.nju.edu.cn 校方通知原文，11-24发布）",
+      "status": "new"
+    }
+  ],
+  "expired": [
+    "智谱ZCode周末包3亿 2026-11-30 09:00清零",
+    "智谱AutoClaw每周1亿 2026-11-29 23:59关",
+    "VEGA Autopilot 2026-11-28结束",
+    "Qoder HungerG 0 Credits 新加坡时间2026-11-30 24:00收",
+    "火山Seedream 450张与国家超算双11不限量 2026-11-30 23:59关窗",
+    "Gemini 4 Argon/Carbon促销价2026-11-30 24:00结束（付费折扣）"
+  ],
+  "excluded_notes": [
+    "MiniMax Design下载送3000积分只有速报三级源，官网未见一手条款，按查无实据弃",
+    "合肥高新星火卡10亿Token是企业向区域扶持（栏目不收企业向算力券），弃",
+    "Fish Audio S2.1 Pro免费到11-30官方博客抓取失败、仅freetierfinder二级源，不进正文",
+    "蚂蚁Ming-Image 0.2与LingSante 3.1是开源权重发布，非免费额度/会员/限免，不合栏目范围",
+    "Google Vids免费生视频9-23已发布、无截止、属长期档且国内可用性存疑，不作新变条目"
+  ],
+  "assets": [
+    {"file": "assets/teleai_10yi.png", "desc": "天翼AI首页10亿Tokens资源包券弹窗", "source": "https://www.teleai.com.cn/", "source_level": "一级"},
+    {"file": "assets/siliconflow_free.png", "desc": "硅基流动Xing4.1-Preview价格三栏全标免费", "source": "https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview", "source_level": "一级"},
+    {"file": "assets/tokenplus_free.png", "desc": "TokenPlus模型广场Xing4.1-Preview（免费）0元", "source": "https://www.tokenplus.cn/models", "source_level": "一级"},
+    {"file": "assets/devin_swe2free.png", "desc": "Devin文档 SWE-2 Flash free until December 4 2026 18:00 UTC", "source": "https://docs.devin.ai/desktop/models", "source_level": "一级"},
+    {"file": "assets/qiniu_1231.png", "desc": "七牛云活动页结束时间2026年12月31日23:59", "source": "https://www.qiniu.com/ai/free-models/conatus-2026", "source_level": "一级"},
+    {"file": "assets/tokenhub_bag.png", "desc": "TokenHub新人包语言模型100万Tokens与3D各100积分", "source": "https://cloud.tencent.com.cn/document/product/378/130053", "source_level": "一级"},
+    {"file": "assets/nju_qoder.png", "desc": "南大通知每席位每月3000Credits与不绑卡条款", "source": "https://jw.nju.edu.cn/f7/49/c26263a849737/page.htm", "source_level": "一级"}
+  ],
+  "assets_note": "7张全部Playwright公开页抓取，未登录任何账号。逐张ViewImage核图对位：teleai弹窗10亿券、硅基流动三栏免费、TokenPlus 0元、Devin 12-04锚点、七牛12-31结束规则、TokenHub「所有语言模型均提供100万Tokens」锚点、南大通知3000Credits段。tencentcloud.com首屏白图弃用，改cloud.tencent.com.cn锚点成功。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4定稿风格）",
+    "bg": "Cyberpunk_tech_background__dee_2026-11-30T01-18-40.png（ImageGen直出1536x640，右下AI生成/WORKBUDDY水印；下裁76px重采样1536x653 → bg_clean.png，人眼确认水印去净、无文字数字）",
+    "copy": {
+      "main": "10 亿 Tokens 一张券",
+      "sub": "国产 285B 模型 三处能免费用",
+      "tail": "12 月 15 日关窗，先领取后兑换",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_11_30.py --bg 公众号/素材/2026-11-30-ai-福利/bg_clean.png --out 公众号/素材/2026-11-30-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "行1 47px 基线168 右端450 / 行2 35px 基线217 右端514 / 行3 32px 基线257 右端498；末行基线257 < 胶囊上沿324，不冲突；ViewImage确认三行清晰无错字、层级分明。副标讲标题没讲的三处入口与285B，不复读。",
+    "note": ""
+  },
+  "word_count_cn": 1332,
+  "deai": "真加载jiangai skill，前置CT诊断（句长方差203.7健康、无显性逻辑词与僵尸动词、虚词密度1.3%、无超60字长句）后五层爆破；第4节数值与引文重构整体禁用，数字日期与引文原样未动；写稿阶段压缩1680→1332，去AI味阶段1332→1332未增字；注入自我修正「我起初当它按天发，读完才明白」与段首变异，第一人称7处。skill日志与自评分未写稿。"
+}
