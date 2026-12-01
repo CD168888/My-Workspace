@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-01",
+  "column": "每日AI新闻",
+  "title": "Anthropic推迟训练6周，两大AI实验室同日踩刹车",
+  "title_type": "① 事件冲击型",
+  "title_generated_at": "2026-12-01T08:15:00+08:00",
+  "digest": "说好等90天，Anthropic自己只等14天。OpenAI的承诺没有执行机制，同日破解加密的传闻也被澄清。",
+  "cover": {
+    "style": "霓虹拼贴",
+    "bg": "ImageGen 1536x653 深色科技底",
+    "copy": [
+      "前沿实验室同日踩刹车",
+      "说好等90天，自己只等14天",
+      "破解加密是误读"
+    ],
+    "render": "cover_neon.py --base 40 --baseline0 168 --left 36"
+  },
+  "images": [
+    {
+      "file": "imgs/ai1_vintage_keypad.jpg",
+      "caption": "加密与密码学概念图（资料图）",
+      "source": "https://pharma.intelligence-synthesis.com/en/ai-news/2026-12-01.html"
+    },
+    {
+      "file": "imgs/ai1_lock_circuit.jpg",
+      "caption": "后量子密码概念图（Wired 文章配图）",
+      "source": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research"
+    },
+    {
+      "file": "imgs/ai2_releases.jpg",
+      "caption": "编程工具版本发布记录（Havoptic 页面截图）",
+      "source": "https://www.havoptic.com/r/grok-build-1.0.97"
+    },
+    {
+      "file": "imgs/ai4_robot_lineup.jpg",
+      "caption": "人形机器人列队展示（资料图）",
+      "source": "https://k.sina.cn/article_5953190046_162d6789e06703yikt.html"
+    },
+    {
+      "file": "imgs/ai4_robot_infographic.jpg",
+      "caption": "人形机器人在产线作业示意（资料图）",
+      "source": "https://k.sina.cn/article_5953190046_162d6789e06703yikt.html"
+    },
+    {
+      "file": "imgs/ai4_workflow.jpg",
+      "caption": "AI 工作流界面（资料图）",
+      "source": "https://news.qq.com/rain/a/20261130A0G5EL00"
+    },
+    {
+      "file": "imgs/ai4_earning.jpg",
+      "caption": "AI 商业闭环概念图（资料图）",
+      "source": "https://www.toutiao.com/article/7711893618163745320"
+    }
+  ],
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEql9D8sk5-nGUuZjipefWISW-oT10VUyQfOBS-TIfJFo5",
+  "updated_at": "2026-12-01T08:25:00+08:00",
+  "word_count_han": 1486,
+  "image_count": 7
+}
