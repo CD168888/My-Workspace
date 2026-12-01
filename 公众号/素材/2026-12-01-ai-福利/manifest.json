@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-01",
+  "column": "今日可领",
+  "title": "Hy4 flash 限免延到12月31日，千问明天先关一款",
+  "digest": "MiniMax M3.1 Flash 还剩两天，电商认证白拿 98 元会员；Qoder 新人领 28 元卡。",
+  "title_type": "① 事件冲击型",
+  "title_type_reason": "上期 11-30 为④信息差型；Hy4 flash 延期公告 11-30 17:34 发布，距出稿不足24小时，属真事件，按栏目优先序选①。另写③④两条备选未用。",
+  "title_generated_at": "2026-12-01T09:25:00+08:00",
+  "title_candidates": [
+    "① Hy4 flash 限免延到12月31日，千问明天先关一款（采用）",
+    "③ 千问限免明晚23:59收口，Hy4 flash 延到年底（备选）",
+    "④ 别急着买千问会员，电商人能白拿98元一个月（备选）"
+  ],
+  "dedup": {
+    "covered_before": 54,
+    "dropped_14d": 2,
+    "new_items": 3,
+    "changed_items": 1,
+    "note": "近7天老面孔（天翼10亿、Devin延期、七牛云12-31、TokenHub、南大Qoder、Kimi科研、OpenCode等）无变化全部不收；超算年终钜惠12-31与讯飞10亿此前已在册、本期无变化不回炉。Hy4 flash 因期限从11-30改到12-31回炉。"
+  },
+  "headline": "腾讯 WorkBuddy Hy4 flash 客户端限免延期到 2026-12-31",
+  "headline_value": "11-30 17:34 官方公告把原定 11-30 到期的限免延到 12-31；官方披露两周 4.8 亿任务、单日 Token 量增约五成、峰值每秒超 16 亿 Token。官方未公布每日免费额度具体 Token 数，稿件按 11-17 API 刊例（输入 0.5/输出 2/缓存 0.02 元每百万）做相对换算，未编造绝对数。隐藏门槛：图片视频另扣积分、每日额度按账号分配、订阅用户额度更高、繁忙时排队。",
+  "items": [
+    {
+      "vendor": "腾讯混元/WorkBuddy",
+      "benefit": "Hy4 flash 客户端限免延期到12-31",
+      "deadline": "2026-12-31 23:59",
+      "source_level": "一级（WorkBuddy & 混元联合团队 11-30 延期公告原文，IT之家/17173 全文转载；运营派 12-01 复核）",
+      "status": "changed"
+    },
+    {
+      "vendor": "千问办公",
+      "benefit": "MiniMax M3.1 Flash 模型限免7天",
+      "deadline": "2026-12-02 23:59",
+      "source_level": "一级（客户端限免公告原文经媒体逐字转录；千问办公公众号章鱼游戏公告转发）",
+      "status": "new"
+    },
+    {
+      "vendor": "Qoder CN",
+      "benefit": "新人10元猫超卡+18元咖啡卡+iPhone抽奖",
+      "deadline": "2026-12-21 23:59 注册；2026-12-25 23:59 兑换",
+      "source_level": "一级（docs.qoder.cn/events/task-rewards 官方活动页全文）",
+      "status": "new"
+    },
+    {
+      "vendor": "千问办公电商版",
+      "benefit": "电商人免费1个月标准版会员含2000积分",
+      "deadline": "2026-12-31",
+      "source_level": "一级（千问办公 11-30 官方发布，国际金融报与运营派报道引原文；qwenwork.cn 首页活动入口）",
+      "status": "new"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-01T01-16-50.png → 下裁76px去水印 → bg_clean.png（1536x653）",
+    "copy": {
+      "main": "98 元 电商人白拿",
+      "sub": "Qoder 新人 28 元 两张卡",
+      "tail": "12 月 2 日 23:59 关 MiniMax",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_01.py --bg 公众号/素材/2026-12-01-ai-福利/bg_clean.png --out 公众号/素材/2026-12-01-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "note": "三层文案均不复读标题；脚本自检行字号 46/36/32、右端 368/454/483、末行基线 257 不压胶囊(324)。生图一次成功，无错字与水印。"
+  },
+  "assets": [
+    {
+      "file": "assets/hy4_extension.png",
+      "source": "https://news.17173.com/content/11302026/173422071.shtml",
+      "note": "锚点截 WorkBuddy 延期公告原文，裁掉右侧游戏广告"
+    },
+    {
+      "file": "assets/qwen_minimax.png",
+      "source": "https://www.163.com/dy/article/LD23RJHF0518D4ME.html",
+      "note": "锚点截 MiniMax M3.1 Flash 限时免费至 12月2日23:59 原文"
+    },
+    {
+      "file": "assets/qoder_rewards.png",
+      "source": "https://docs.qoder.cn/events/task-rewards",
+      "note": "官方活动页锚点截 12月21日23:59 注册窗口与抽奖规则"
+    },
+    {
+      "file": "assets/qwen_ecom.png",
+      "source": "https://www.ifnews.com/news.html?aid=890220&cid=43",
+      "note": "国际金融报报道首屏，含98元会员、2000积分与 qwenwork.cn 认证路径"
+    }
+  ],
+  "assets_note": "4 张全部 Playwright 公开页抓取，未登录任何账号；逐张核图对位，无破图与无关推荐图。",
+  "expired": [
+    "七牛云 Conatus 每日1亿（11-30 23:59）",
+    "火山 Seedream 450张（11-30 23:59）",
+    "Qoder 国际版 HungerG 零 Credits（11-30 24:00 新加坡时间）",
+    "超算0.1元秒杀包、百炼双11会场、腾讯云双11活动价（11-30）",
+    "蚂蚁百灵 Ling-3.2-flash 免费通道（已恢复计费）"
+  ],
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqvJlQCW_6dyqu1tlt16FXsMxARUOX3ybYqnqgkl0ywXG",
+  "git_commits": []
+}
