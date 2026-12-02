@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "column": "今日可领",
+  "title": "QClaw迁移白拿4个月服务器，MiniMax今晚关窗",
+  "digest": "腾讯云老用户迁云，4个月服务器按日常价抵360元；豆包签到30天攒8800额度。",
+  "title_type": "③ 紧迫提醒型",
+  "title_type_reason": "上期 12-01 为①事件冲击型；本期无24小时内新发布的够分量头条事件（QClaw 迁移公告 12-01 15:22，非当日），按栏目优先序①→③→④避开①，且最快到期项 MiniMax 今晚 23:59 需紧迫提醒，选③。另写①④两条备选未用。",
+  "title_generated_at": "2026-12-02T09:20:00+08:00",
+  "title_candidates": [
+    "③ QClaw迁移白拿4个月服务器，MiniMax今晚关窗（采用）",
+    "① 腾讯云给QClaw老用户送4个月服务器，最急的今晚关窗（备选，事件非当日弃）",
+    "④ 别急着买云服务器，QClaw迁过去能白拿4个月（备选）"
+  ],
+  "dedup": {
+    "covered_before": 55,
+    "dropped_14d": 0,
+    "new_items": 2,
+    "changed_items": 1,
+    "note": "近7天老面孔（Hy4 flash延期、千问98元电商会员、Qoder新人卡、MiniMax限免、天翼10亿、TokenHub、七牛云、Kimi科研、南大Qoder、OpenCode等）无变化全部不收，仅 MiniMax M3.1 Flash 因今晚进关窗倒计时(final_day)回炉。QClaw 迁云、豆包工作为清单里从未出现的新条目。Step 5 正式发布为付费模型不属免费福利，弃。"
+  },
+  "headline": "腾讯云 QClaw 用户迁云福利：免费领1个月 OpenClaw 云服务器（Lighthouse AI型 2核4G3M + 1000 AI积分），迁移成功再续3个月，共4个月",
+  "headline_value": "官方活动页显示活动价0元、日常价90元/月，4个月按刊例折约360元，另含1000 AI积分；截止2026-12-24，每日限量先到先得。一手源=腾讯云开发者社区官方文章(12-01 15:22, cloud.tencent.com/developer/article/2798748) + 官方活动页 cloud.tencent.com/act/pro/datamigration。隐藏门槛：仅限有本地QClaw数据的老用户、每日限量、迁移前需备份数据、迁移成功才续3个月。",
+  "items": [
+    {
+      "vendor": "腾讯云 QClaw",
+      "benefit": "迁云免费1个月OpenClaw云服务器+迁移成功续3个月",
+      "deadline": "2026-12-24（每日限量先到先得）",
+      "source_level": "一级（腾讯云开发者社区官方文章 12-01 15:22 + 官方活动页，活动页显示日常价90元/月、活动价0元、1000AI积分）",
+      "status": "new"
+    },
+    {
+      "vendor": "千问办公",
+      "benefit": "MiniMax M3.1 Flash 模型限免今晚关窗",
+      "deadline": "2026-12-02 23:59",
+      "source_level": "一级（客户端限免公告原文经媒体逐字转录，12-01期已核验；速报12-02收口时刻表复核）",
+      "status": "changed/final_day"
+    },
+    {
+      "vendor": "豆包工作",
+      "benefit": "新用户30天会员+签到30天8800额度+两款模型倍率0.01",
+      "deadline": "会员自领取起30天；签到长期滚动无统一截止日",
+      "source_level": "一级（应用宝官方页写明下载即领30天订阅/大学生认证3个月；新浪广东 11-27 署名报道逐字列出签到规则）",
+      "status": "new"
+    }
+  ],
+  "expired_note": "商汤小浣熊三端9000(12-01收官)、智谱AutoClaw 1万积分(11-29清零)、阶跃Step5 Preview限免(10-25结束，正式版为付费模型)、国家超算AIGC四选一与阿里Wan3.0 480P七折(12-01晚关窗)。",
+  "assets": [
+    {"file": "assets/qclaw_migration.png", "source": "https://cloud.tencent.com/act/pro/datamigration", "desc": "头条主图：活动页四步骤+AI型套餐2核4G3M/1000AI积分+活动价0元/日常价90元+每日限量", "on_topic": true},
+    {"file": "assets/qclaw_article.png", "source": "https://cloud.tencent.com/developer/article/2798748", "desc": "腾讯云官方文章：免费1个月+迁移成功续3个月+横幅截止12-24", "on_topic": true},
+    {"file": "assets/doubao_app.png", "source": "https://sj.qq.com/appdetail/com.tencent.pcgame.doubao", "desc": "应用宝官方页：下载即领30天订阅/大学生认证3个月", "on_topic": true},
+    {"file": "assets/doubao_quota.png", "source": "https://gd.sina.com.cn/news/2026-11-27/detail-inkacvhp3278895.shtml", "desc": "新浪广东报道裁图：签到200额度/周一翻倍/30天累计8800额度", "on_topic": true}
+  ],
+  "assets_note": "4张全部Playwright公开页抓取并逐张ViewImage核图对位，未登录任何账号。MiniMax 限免为客户端内公告，无公开活动页可截，未配图。doubao_quota.png 为经度文章正文裁切，已确认无广告图混入。qwen_office.png（通用千问对话页，不切题）与 doubao_work.png 含广告版（未采用裁切版除外）不入库。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-02T01-21-33.png → 下裁76px去水印 → bg_clean.png（1536x653）",
+    "copy": {
+      "main": "4 个月 云服务器白拿",
+      "sub": "豆包签到 8800 额度",
+      "tail": "12 月 2 日 23:59 关 MiniMax",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_02.py --bg 公众号/素材/2026-12-02-ai-福利/bg_clean.png --out 公众号/素材/2026-12-02-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "行字号 46/36/32 阶梯，右端 430/362/483 无出界，末行基线 257 不压胶囊(324)，Read 核图无水印无错字",
+    "note": ""
+  },
+  "deai": "真加载 jiangai skill：前置CT诊断（最长句71字、句长方差偏低）后五层爆破，只动语言层；第4节数值与引文重构整体禁用，字数880→878只减不增；拆豆包71字长句为4句，注入自我修正「我起初当普通优惠划过去了，细看才发现」。skill日志/自评分未写稿。",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEql01j2re3yuD4msYE-6mTFg-_pKWgDQf4PpbG5nIw70M"
+}
