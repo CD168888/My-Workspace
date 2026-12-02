@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "column": "每日AI新闻",
+  "title": "12月2日Gemini跑完1728个反应，自主科研卡在哪",
+  "title_type": "⑥ 极简清单型",
+  "title_generated_at": "2026-12-02T08:14:00+08:00",
+  "title_candidates": [
+    "⑥ 12月2日Gemini跑完1728个反应，自主科研卡在哪",
+    "④ 别把31天合成当全自动，Gemini首轮384个反应全空",
+    "② 机器人跑完1728个反应，第一轮产物全是零"
+  ],
+  "digest": "52种产物中39种两大商业库查不到，预印本同时写了首轮全空、文献幻觉与三次人工救场。",
+  "cover": {
+    "style": "霓虹拼贴",
+    "bg": "ImageGen 1536x653 深色科技底，cyberpunk lab + well plate + molecule lattice，下裁52px去水印后重采样",
+    "copy": [
+      "384 个反应，零产物",
+      "31 天跑完 1728，三次人工救场",
+      "39 个产物商业库查不到"
+    ],
+    "render": "cover_neon.py --bg cover_bg_clean.png --out cover_ai_news.png --base 40 --baseline0 168 --left 36"
+  },
+  "images": [
+    {
+      "file": "imgs/ai3_maria_title.jpg",
+      "caption": "Molecule.one 与 Gemini 合作说明图（资料图）",
+      "source": "https://www.163.com/dy/article/LD2N70OM0552A8U8.html"
+    },
+    {
+      "file": "imgs/ai3_maria_platform.jpg",
+      "caption": "Maria 平台结构图（资料图）",
+      "source": "https://www.163.com/dy/article/LD2N70OM0552A8U8.html"
+    },
+    {
+      "file": "imgs/ai3_reaction.jpg",
+      "caption": "反应路线示意图（资料图）",
+      "source": "https://www.163.com/dy/article/LD2N70OM0552A8U8.html"
+    },
+    {
+      "file": "imgs/ai3_yield_chart.jpg",
+      "caption": "不同底物收率对比图（资料图）",
+      "source": "https://molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria"
+    },
+    {
+      "file": "imgs/ai1_ergo_chess.jpg",
+      "caption": "Ergo 生成的国际象棋界面（亚马逊官方页截图）",
+      "source": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "file": "imgs/ai1_ergo_lab.jpg",
+      "caption": "Ergo 生成的空气阻力实验页面（亚马逊官方页截图）",
+      "source": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "file": "imgs/ai2_robot_test.jpg",
+      "caption": "人形机器人在测试车间行走（新华社记者李帅摄）",
+      "source": "https://news.qq.com/rain/a/20261201A0CX9000"
+    },
+    {
+      "file": "imgs/ai4_funding_map.jpg",
+      "caption": "OpenAI 融资与上市节奏梳理图（资料图）",
+      "source": "https://news.qq.com/rain/a/20261201A09OYJ00"
+    }
+  ],
+  "word_count_han": 1456,
+  "image_count": 8,
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqom33-6RKYJwtd-qdTfG001umNBtsANknv623R7TF4Bf",
+  "updated_at": "2026-12-02T08:20:00+08:00"
+}
