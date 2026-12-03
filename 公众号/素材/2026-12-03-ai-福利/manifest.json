@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03",
+  "column": "今日可领",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqolzAy0ssYn8DN6q8_-4JwdJaPAlAA6fE-4lLtT9yjSv",
+  "title": "别急着充 TRAE 会员，3500 积分靠邀人就能攒",
+  "digest": "最快 12 月 7 日关窗，还剩 4 天。硅基流动 285B 免到 15 日，阿里订阅 5 折延到年底。",
+  "title_type": "④ 信息差型",
+  "title_type_reason": "上期 12-02 为③紧迫提醒型，须避开。今天速报明确按量价横盘第44天、无24小时内够分量的新事件，①事件冲击型不成立；按栏目优先序①→③→④选④。另写①③两条备选未用。",
+  "title_generated_at": "2026-12-03T09:12:00+08:00",
+  "title_candidates": [
+    "④ 别急着充 TRAE 会员，3500 积分靠邀人就能攒（采用）",
+    "① TRAE 邀请 12 月 7 日关窗，3500 积分今晚不追加（备选，非24h新事件弃）",
+    "③ TRAE 邀请还剩 4 天关窗，硅基流动免费到 15 日（备选，上期同型弃）"
+  ],
+  "dedup": {
+    "covered_before": 56,
+    "dropped_14d": 1,
+    "new_items": 3,
+    "changed_items": 1,
+    "note": "近7天老面孔（Hy4 flash延期、千问98元电商会员、Qoder新人卡、MiniMax限免、天翼10亿券、TokenHub、七牛云、Kimi科研、豆包工作、QClaw、南大Qoder、OpenCode等）无变化全不收。TRAE邀请/硅基流动Xing4.1-Preview/AI STORE星辰为清单里从未出现的新条目；阿里Token Plan相对10-24那期Qwen4-Max预览2折关窗属新一期升级（延期+加量）。智谱GLM-Z1-Flash回归免费清单因官方定价页只列GLM-4.7-Flash与GLM-4.6V-Flash两款、saibodan与官网口径对不上，按查无实据弃。"
+  },
+  "headline": "TRAE 邀请新用户活动：邀满5人得3500通用积分 + 2张肯德基香辣鸡腿堡券",
+  "headline_value": "TRAE官方定价页：免费版500积分/月，Lite ¥49含2000，Pro ¥99含4000。按Pro档折算3500积分约值87元，按Lite档也顶一个月多配额；加2张汉堡券每张二十来元，整笔约120元。截止2026-12-07 00:00（北京时间），今天12-03还剩4天。隐藏门槛：被邀人须从未注册过TRAE、同一设备只能被邀一次、老用户点链接双方均无、积分31天有效、汉堡券60天有效、活动前已达成档位不补发券、禁止小号与批量注册（查实收回积分封号）。一手源=docs.trae.cn官方规则页 + trae.cn/events/code-fission活动页 + trae.cn/pricing定价页。",
+  "items": [
+    {
+      "vendor": "TRAE",
+      "benefit": "邀满5人得3500积分+2张汉堡券",
+      "deadline": "2026-12-07 00:00（北京时间）",
+      "source_level": "一级（docs.trae.cn官方规则页含活动时间原文 + trae.cn/events/code-fission活动页含档位 + trae.cn/pricing价值换算）",
+      "status": "new"
+    },
+    {
+      "vendor": "硅基流动",
+      "benefit": "Xing4.1-Preview 输入/输出/缓存全0元，1M上下文",
+      "deadline": "2026-12-15 23:59:59",
+      "source_level": "一级（硅基流动官方公众号原文逐字：即日起至12月15日免费调用、12月16-20日限时2折；SuperCLUE评测图）",
+      "status": "new"
+    },
+    {
+      "vendor": "阿里云百炼",
+      "benefit": "Token Plan新客5折延到12-31+Credits提升78%+Qwen4-Max纳入+Harness免费",
+      "deadline": "2026-12-31",
+      "source_level": "一级（阿里云开发者社区官方文章1793037发布于12-02 + 1793058活动攻略含Lite 19.5/ Essential 39.5与延期原文 + aliyun.com活动页横幅）",
+      "status": "changed"
+    },
+    {
+      "vendor": "天翼AI STORE",
+      "benefit": "星辰大模型体验月三款共享万亿Token",
+      "deadline": "2026-12-31（用完即止）",
+      "source_level": "一级（天翼云科技官方供稿经凤凰网发布，2026-12-01 20:38；含三款模型名、需持有效Key、共享限流说明）",
+      "status": "new"
+    }
+  ],
+  "expired_note": "千问办公 MiniMax M3.1 Flash（2026-12-02 23:59已到期）、智谱 GLM-4.5-Flash（从官方免费清单下架、定价页不再列出）、智谱 AutoClaw 1万积分（11-29清零）、TRAE活动开始前已达成档位（不补发券）。",
+  "assets": [
+    {"file": "assets/trae_invite.png", "source": "https://www.trae.cn/events/code-fission", "desc": "头条主图：邀请档位500/1000/1500/2000/2500积分+满2/4人汉堡券+常见问题", "on_topic": true},
+    {"file": "assets/trae_rules.png", "source": "https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-traecode", "desc": "官方规则页：活动时间2026-11-13至2026-12-07 00:00 + 参与者资格", "on_topic": true},
+    {"file": "assets/siliconflow_deadline.png", "source": "http://mp.weixin.qq.com/s?__biz=Mzk0NzYzNTMyMA==&mid=2247491841&idx=1&sn=ef1a1d5d3821107d5f735770698f6fa6", "desc": "硅基流动官方公众号锚点截图：即日起至12月15日免费调用Xing4.1-Preview、12月16-20日2折", "on_topic": true},
+    {"file": "assets/aliyun_activity.png", "source": "https://www.aliyun.com/benefit/scene/ai-discount", "desc": "阿里云活动页：Qwen4-Max首发上线Token Plan低至5折、个人版额度提升78%、Harness每月免费送", "on_topic": true},
+    {"file": "assets/aistore_star.png", "source": "https://feng.ifeng.com/c/8yVYJGyvwGj", "desc": "AI STORE星辰体验月：三款模型名、万亿Token共享、持有效Key、12-31截止、高峰限流", "on_topic": true}
+  ],
+  "assets_note": "5张全部Playwright公开页抓取并逐张ViewImage核图对位，未登录任何账号。首版siliconflow_xing.png滚到评测图表中段未显示截止日，弃用改shot_anchor按「即日起至12月15日」锚点重截siliconflow_deadline.png；aliyun_tokenplan.png首屏是38元服务器段落、Token Plan在下方，改用aliyun_activity.png活动页横幅。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-03T01-11-17.png → 下裁76px去水印 → bg_clean.png（1536x653）",
+    "copy": {
+      "main": "邀满 5 人拿满",
+      "sub": "硅基流动 285B 免到 15 日",
+      "tail": "阿里 5 折延到年底"
+    },
+    "copy_note": "主数字5为真实邀请门槛，副标讲硅基流动不复读标题，尾行给阿里期限；胶囊固定三项。三层均为标题没讲的新信息。",
+    "render": "python 公众号/脚本/cover_2026_12_03.py --bg 公众号/素材/2026-12-03-ai-福利/bg_clean.png --out 公众号/素材/2026-12-03-ai-福利/cover.png --base 40 --baseline0 190 --left 36",
+    "selfcheck": "行1 48px基线190右端298 / 行2 38px基线241右端468 / 行3 32px基线283右端300，均未出界；末行基线283不压胶囊上沿324。"
+  },
+  "deai": {
+    "skill": "jiangai 真加载，前置CT诊断后五层爆破",
+    "ct": "句数42→64、方差551.3→310.1（健康）、虚词密度2.0%、显性逻辑词0、僵尸动词0、第一人称3处",
+    "override": "第4节数值与引文重构整体禁用（积分/价格/日期/引文原样保留）；字数1179→1022只减不增，仍在800-1500区间",
+    "friction": "注入自我修正「我起初也当它虚，翻了定价页才敢写这个数」+段首变异+长短句交错",
+    "note": "改造日志与自评分未写入稿件"
+  }
+}
