@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-03",
+  "column": "每日AI新闻",
+  "issue": 21,
+  "title": "5小时18分破靶场，别漏了护栏关掉这句",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-03T08:30:00+08:00",
+  "title_candidates": [
+    "① 事件冲击型：GPT-6.2 Cyber登场当天，英国最难靶场12次全破",
+    "② 悬念反转型：靶场第一次用就失守，5个月白搭了",
+    "④ 信息差型：5小时18分破靶场，别漏了护栏关掉这句"
+  ],
+  "digest": "AISI 原文还有 168 美元中位成本、配置失误和一次中断，中文转述把它们揉成了一个数字。",
+  "cover": {
+    "path": "cover_ai_news.png",
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-03T00-27-33.png",
+    "bg_prep": "PIL 下裁 39px 去右下角 AI生成 水印后重采样回 1536x653（bg_clean.png）",
+    "copy": {
+      "main": "12 次全过",
+      "sub": "中位 168 美元一次",
+      "tail": "AISI 说这只是下限",
+      "pill": ["官方靶场", "成本中位", "能力下限 >"]
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-03-ai新闻/bg_clean.png --out 公众号/素材/2026-12-03-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "47/39/32 阶梯，末行基线 261，胶囊上沿约 324，不冲突"
+  },
+  "images": [
+    {
+      "file": "assets/01.jpg",
+      "caption": "AISI 官方 Zero Energy 靶场通关进度图（资料图）",
+      "source_url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+      "file": "assets/02.jpg",
+      "caption": "码上 2027 大会现场（资料图）",
+      "source_url": "https://news.qq.com/rain/a/20261202A0G4OE00"
+    },
+    {
+      "file": "assets/03.jpg",
+      "caption": "Xiaomi-Robotics-U1 方法概览（官方项目页）",
+      "source_url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+    },
+    {
+      "file": "assets/04.jpg",
+      "caption": "U1 多视角真机场景：桌面双臂操作（官方项目页）",
+      "source_url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+    },
+    {
+      "file": "assets/05.jpg",
+      "caption": "U1 真机场景：干扰物与双臂协作（官方项目页）",
+      "source_url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+    },
+    {
+      "file": "assets/06.jpg",
+      "caption": "U1 真机场景：多视角观测下的操作台（官方项目页）",
+      "source_url": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+    }
+  ],
+  "word_count_han": 1464,
+  "image_count": 6,
+  "notes": "工信部进网新规条目未配图：政务解读页与 AITOP100 正文容器均无可用现场图，按 SOP 不硬凑。raw_* 抓取目录与 ImageGen 原图仅作过程素材，不入库。",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqh0cHSFuLWx2kuIuyt3XMF_8iiTAWDuM_ByzgQJm3lMR",
+  "updated_at": "2026-12-03T08:34:00+08:00"
+}
