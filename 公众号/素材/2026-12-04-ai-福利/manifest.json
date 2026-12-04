@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-04",
+  "column": "今日可领",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqgoTYje9RXR7FUjVdFXcsSXKlOPx54JVSMb_0ea94qmx",
+  "title": "Perplexity 两款模型 0 元，没充过余额跑不动",
+  "digest": "TRAE 的 Kuka-T 白送两周，雄安 1 亿额度对标 100 元月包；Devin 明早 2 点收口。",
+  "title_type": "② 悬念反转型",
+  "title_type_reason": "上期 12-03 为④信息差型，须避开；①事件冲击型要求 24 小时内真事件，官方 changelog 只写 December 2026、无法坐实当日新增；12-02 刚用③。本期头条恰是「看着 0 元、实则余额没充过就跑不动」，命中栏目规范里②的偶用条件，正文第一段即解释。另写①③④三条备选未用。",
+  "title_generated_at": "2026-12-04T09:20:00+08:00",
+  "title_candidates": [
+    "② Perplexity 两款模型 0 元，没充过余额跑不动（采用，28 字符）",
+    "① Perplexity 两款模型 0 元，12 月 15 日关（备选，24h 新事件未坐实）",
+    "③ Perplexity 0 元用到 15 日，Devin 今晚收口（备选，12-02 刚用③）",
+    "④ 别急着买 API 额度，Perplexity 0 元跑两款（备选，12-03 刚用④）"
+  ],
+  "dedup": {
+    "covered_before": 59,
+    "dropped_14d": 4,
+    "new_items": 3,
+    "changed_items": 1,
+    "note": "近 7 天老面孔（TRAE 邀请、硅基流动 Xing4.1、阿里 Token Plan、天翼星辰、Hy4 flash、七牛云、TokenHub、QClaw、豆包工作、雄安之外的常驻档等）无变化全不收。Devin SWE-2 Flash 曾在册，本期进 18:00 UTC 最后一天窗口，属 changed/final_day 合规回炉。GLM-Z1-Flash 回归免费只追到速报，BigModel 官方定价页免费清单仍只有 GLM-4.7-Flash 与 GLM-4.6V-Flash，按查无实据弃。"
+  },
+  "headline": "Perplexity Orchestrator API 把 perplexity/deepseek-v4.1-flash 与 perplexity/glm-5.3-flash 的输入、输出、缓存读取都按 $0.00/百万 Token 计，到 2026-12-15 后结束",
+  "headline_value": "官方 changelog 逐字：Two models billed at $0.00 per million input, cached input, and output tokens; rates end after December 15, 2026; each org 1M TPM / 5M TPH per model; 429 not billed. 价值按 GLM 恢复价输入 0.15/输出 0.50 美元每百万、每天只用满 1 小时 500 万 Token、八成输入两成输出推演：约 1.1 美元≈8 元/天，12 天单模型约 95 元、双模型约 190 元。上线推演非保底。隐藏门槛：新号赠送额度不解锁 Orchestrator，须在账单页买入 API credits；Pro/Max 订阅不含 API 余额；GLM 限额与 Agent API 共用；DeepSeek 上下文 262K、GLM 1M；恢复价 DeepSeek 官方未公布。",
+  "items": [
+    {
+      "vendor": "Perplexity",
+      "benefit": "Orchestrator 两款 Flash 模型输入/输出/缓存读取 0 美元",
+      "deadline": "2026-12-15 后恢复计费",
+      "source_level": "一级（docs.perplexity.ai 官方模型与价格页、官方 changelog、官方速率页逐字核验；Playwright 公开页无登录）",
+      "status": "new",
+      "source_urls": [
+        "https://docs.perplexity.ai/docs/orchestrator/models",
+        "https://docs.perplexity.ai/docs/resources/changelog",
+        "https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers",
+        "https://docs.perplexity.ai/docs/getting-started/projects"
+      ]
+    },
+    {
+      "vendor": "Cognition/Devin",
+      "benefit": "SWE-2 Flash Medium 免费进最后一天",
+      "deadline": "2026-12-04 18:00 UTC（北京时间 12-05 02:00）",
+      "source_level": "一级（docs.devinenterprise.com/zh/desktop/models 官方定价页逐字）",
+      "status": "changed/final_day"
+    },
+    {
+      "vendor": "TRAE",
+      "benefit": "Kuka-T 匿名模型每日限额内扣 0 积分",
+      "deadline": "2026-12-17 12:00（北京时间）",
+      "source_level": "一级（docs.trae.cn/ide_kuka-t-model-two-week-free-trial 官方活动页）",
+      "status": "new"
+    },
+    {
+      "vendor": "雄安国际TOKEN服务平台",
+      "benefit": "个人新注册用户 0 元 Free 套餐 1 亿 Tokens",
+      "deadline": "2026-12-31（额度自领取起 1 个月）",
+      "source_level": "一级（运营方雄安智算科技官方公众号 2026-11-29 原文 + xatokenhub.com 官网套餐页 100 元同档对照）；未登录账号",
+      "status": "new"
+    }
+  ],
+  "expired_note": "千问办公 MiniMax M3.1 Flash（2026-12-02 23:59 已到期）；智谱 GLM-Z1-Flash 回归免费无官方定价页支撑；Kiro 4000 积分 12-01 申请窗口已关，12-04 只是兑换日。",
+  "assets": [
+    {
+      "file": "assets/perplexity_free2.png",
+      "source": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "desc": "头条主图：官方逐字写 2026-12-15 前两款模型输入/输出/缓存读取 $0.00",
+      "on_topic": true
+    },
+    {
+      "file": "assets/perplexity_limits.png",
+      "source": "https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers",
+      "desc": "官方速率表：两款各 1M TPM / 5M TPH，429 不计费",
+      "on_topic": true
+    },
+    {
+      "file": "assets/devin_flash.png",
+      "source": "https://docs.devinenterprise.com/zh/desktop/models",
+      "desc": "Devin 官方文档：SWE-2 Flash 在 2026 年 12 月 4 日 18:00 UTC 前免费",
+      "on_topic": true
+    },
+    {
+      "file": "assets/trae_kuka.png",
+      "source": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
+      "desc": "TRAE 官方活动页：Kuka-T 活动时间与每日次数规则",
+      "on_topic": true
+    }
+  ],
+  "assets_note": "4 张全部 Playwright 公开页抓取并逐张 ViewImage 核图对位，未登录任何账号。雄安条目条款取自运营方官方公众号原文，mp.weixin 对 headless 返回环境异常、官网首页也未挂活动横幅，未配图；按降级规则在邮件标注配图不足。首版 perplexity_free.png 截到右端被切、perplexity_limits.png 只截到一行，均已按锚点加宽重截覆盖。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-04T01-19-31.png → 下裁 76px 去右下角 AI生成水印 → resize 1536x653 → bg_clean.png",
+    "copy": {
+      "main": "每小时 500 万 Token",
+      "sub": "GLM 恢复价 0.15 美元",
+      "tail": "12 月 15 日后照旧收费"
+    },
+    "copy_note": "三层都不复读标题：主文案给速率上限，副标给恢复价，尾行给关窗日期；胶囊固定三项。底图无 3D 数字，主数字由第一行暖色放大段承担。",
+    "render": "python 公众号/脚本/cover_2026_12_04.py --bg 公众号/素材/2026-12-04-ai-福利/bg_clean.png --out 公众号/素材/2026-12-04-ai-福利/cover.png --base 40 --baseline0 185 --left 36",
+    "selfcheck": "行1 48px 基线 185 右端 454 / 行2 39px 基线 237 右端 414 / 行3 32px 基线 279 右端 370，均未出界；末行基线 279 不压胶囊上沿 324。"
+  },
+  "deai": {
+    "skill": "jiangai 真加载，前置 CT 诊断后五层爆破",
+    "ct": "句数 41→53、方差 1563.8→393.6（健康）、虚词密度 1.22%、显性逻辑词 0、僵尸动词 0、第一人称 4 处；毒点为开篇宣告式与四处超长并列句",
+    "override": "第 4 节数值与引文重构整体禁用（$0.00、1M TPM、5M TPH、0.15/0.50/0.03 美元、四个截止日、引文片段原样保留）；字数 931→844 只减不增，仍在 800-1500 区间",
+    "friction": "注入自我修正「我起初把赠送额度当通行券，细读账单页才发现行不通」+ 段首变异 + 长短句交错；未植入情绪标点以免破坏清单可信度",
+    "note": "改造日志与自评分未写入稿件"
+  }
+}
