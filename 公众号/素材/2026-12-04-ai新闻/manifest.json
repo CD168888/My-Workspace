@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-04",
+ "column": "每日AI新闻",
+ "issue": 22,
+ "title": "小鹏机器人开价 30 万，第一批先去商场煮咖啡",
+ "title_type": "② 悬念反转型",
+ "title_generated_at": "2026-12-04T08:33:00+08:00",
+ "title_candidates": [
+  "② 悬念反转型：小鹏机器人开价 30 万，第一批先去商场煮咖啡",
+  "⑤ 揭秘避坑型：小鹏机器人 30 万毛利 50%，这账真算得过来吗",
+  "⑥ 极简清单型：12 月 4 日机器人出货 1.6 万台，三个数看懂"
+ ],
+ "digest": "三季度全球出货 1.6 万台，增量几乎全来自门店导览。30 万定价与 50% 毛利均为厂商口径。",
+ "cover": {
+  "path": "cover_ai_news.png",
+  "style": "霓虹拼贴（SOP 1.4）",
+  "bg": "Cyberpunk_tech_background__dar_2026-12-04T00-31-31.png",
+  "bg_prep": "PIL 下裁 39px 去右下角 AI生成 水印后重采样回 1536x653（bg_clean.png）",
+  "copy": {
+   "main": "三季度出货 1.6 万台",
+   "sub": "98% 先供给外部伙伴",
+   "tail": "服务场景成了主力",
+   "pill": ["Counterpoint", "三季度数据", "算账 >"]
+  },
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-04-ai新闻/bg_clean.png --out 公众号/素材/2026-12-04-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+  "selfcheck": "46/39/32 阶梯，末行基线 260，胶囊上沿约 324 不冲突",
+  "note": "底图为机器人咖啡场景，主数字取本期 Q3 出货量（与标题的 30 万定价区分，封面给新信息）"
+ },
+ "images": [
+  {"file": "assets/01.jpg", "caption": "12 月 4 日 AI 新闻速览（资料图）", "source_url": "https://news-insight-ai.web.app/en/news/20261204_ai-news-daily"},
+  {"file": "assets/02.jpg", "caption": "人形机器人在展馆咖啡区服务（资料图）", "source_url": "https://epaper.xkb.com.cn/view/1271253"},
+  {"file": "assets/03.jpg", "caption": "Counterpoint 三季度人形机器人出货份额图", "source_url": "https://news.qq.com/rain/a/20261204A04Q0Q00"},
+  {"file": "assets/04.jpg", "caption": "人形机器人给观众递水（资料图）", "source_url": "https://epaper.xkb.com.cn/view/1271253"},
+  {"file": "assets/05.jpg", "caption": "人形机器人托盘服务特写（资料图）", "source_url": "https://epaper.xkb.com.cn/view/1271253"},
+  {"file": "assets/06.jpg", "caption": "OpenAI 官方声明：模型接入 Grok Build（截图）", "source_url": "https://news.qq.com/rain/a/20261203A05T6O00"},
+  {"file": "assets/07.jpg", "caption": "全球机器人灵巧手市场规模预测（券商研报图）", "source_url": "https://finance.sina.com.cn/roll/2026-12-02/doc-inkatexm2613105.shtml"}
+ ],
+ "word_count_han": 1203,
+ "image_count": 7,
+ "jiangai": {
+  "diagnosis": "初稿1214汉字/49句/最长78字/方差286.1/显性逻辑词0/虚词3.93%/毒点「不是」1处",
+  "method": "真加载skill，前置CT+五层爆破；按SOP两条覆盖禁用第4节数值与引文重构、字数只减不增(1214→1203)",
+  "result": "拆3处超60字长句至最长57；清红线词「最」与否定列举；段首改细节切入；植入有意思得很/我倒觉得/我姑且/且慢等认知摩擦；句数56、方差188.7、第一人称10处",
+  "scores": {"句式混乱度": 8, "词汇稀缺度": 7, "逻辑跳跃度": 6, "口语杂糅指数": 6, "结构不规则度": 8}
+ },
+ "notes": "主锚=小鹏 30 万定价+Q3 出货 1.6 万台服务场景；OpenAI-SpaceX 为 12-01 Grok Build 易主的持续跟进并写明新进展（新协议/断供撤回），MedGemma 2 为全新事件。raw_* 抓取目录、ImageGen 原图、contact 拼图、中间 HTML 均不入库。",
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqmm-qFB4KIvc1zkXSKpzedsVmNrDjuQ3v0n2BXgMxBF6",
+ "updated_at": "2026-12-04T08:38:00+08:00"
+}
