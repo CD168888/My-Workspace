@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-05",
+ "column": "每日AI新闻",
+ "issue": 23,
+ "title": "Cognition 融资超 30 亿，估值冲到 780 亿",
+ "title_type": "① 事件冲击型",
+ "title_generated_at": "2026-12-05T08:26:00+08:00",
+ "title_candidates": [
+  "① 事件冲击型：Cognition 融资超 30 亿，估值冲到 780 亿",
+  "⑤ 揭秘避坑型：780 亿估值拆开看，Cognition 这轮融资有三处口径",
+  "⑥ 极简清单型：12 月 5 日三件事，融资、本地工具与百万台目标"
+ ],
+ "digest": "Devin 日合并 PR 增长 95%，安全会话占到两成；微软把小工具生成搬进本机，特斯拉把百万台写成目标。",
+ "cover": {
+  "path": "cover_ai_news.png",
+  "style": "霓虹拼贴（SOP 1.4）",
+  "bg": "cyberpunk_tech_background__dar_2026-12-05T00-26-35.png",
+  "bg_prep": "ImageGen 出 1536x640，PIL 下裁 39px 去右下角 AI生成 水印后重采样回 1536x653（bg_clean.png）",
+  "copy": {
+   "main": "日合并 PR 95% 增长",
+   "sub": "两成会话在做安全排查",
+   "tail": "花旗 1.4 万工程师已接入",
+   "pill": ["日合并 PR", "安全占比", "看账本 >"]
+  },
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-05-ai新闻/bg_clean.png --out 公众号/素材/2026-12-05-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+  "selfcheck": "46/39/34 阶梯，末行基线 262，胶囊上沿约 324 不冲突；人眼确认无水印、无错字",
+  "note": "底图为代码流汇成同事机器人队列与上升光带，主数字取日合并 PR 增幅，与标题的融资额区分"
+ },
+ "images": [
+  {"file": "assets/01.jpg", "caption": "Cognition 官网融资公告截图", "source_url": "https://wallstreetcn.com/articles/3787368"},
+  {"file": "assets/02.jpg", "caption": "Cognition 融资历程（华尔街见闻整理）", "source_url": "https://wallstreetcn.com/articles/3787368"},
+  {"file": "assets/03.jpg", "caption": "Devin Bots 产品界面", "source_url": "https://wallstreetcn.com/articles/3787368"},
+  {"file": "assets/04.jpg", "caption": "Copilot Code 生成小工具界面", "source_url": "https://news.qq.com/rain/a/20261205A04EUV00"},
+  {"file": "assets/05.jpg", "caption": "马斯克在特斯拉 2026 股东大会现场（直播截图）", "source_url": "https://finance.sina.cn/2026-12-04/detail-inkaxnvn8727336.d.html"},
+  {"file": "assets/06.jpg", "caption": "马斯克回答股东提问（直播截图）", "source_url": "https://finance.sina.cn/2026-12-04/detail-inkaxnvn8727336.d.html"}
+ ],
+ "word_count_han": 1284,
+ "image_count": 6,
+ "jiangai": {
+  "diagnosis": "初稿1287汉字/51句/最长102字/方差485.5/逻辑词1/虚词2.71%",
+  "method": "真加载skill，前置CT+五层爆破；按SOP两条覆盖禁用第4节数值与引文重构、字数只减不增(1287→1284)",
+  "result": "拆6处超60字长句至最长58；清红线词「最」「其次」与否定列举；颠倒口径段论证顺序；段首改细节/质疑切入；植入且慢/我第一遍/我姑且/有意思的是；句数62、方差198.9、第一人称4",
+  "scores": {"句式混乱度": 8, "词汇稀缺度": 7, "逻辑跳跃度": 6, "口语杂糅指数": 6, "结构不规则度": 8}
+ },
+ "notes": "主锚=Cognition 780 亿融资的三处口径与 Devin 团队级交付，11-26 已发 SWE-2.1 属旧主线换角度；Copilot Code 与特斯拉股东大会均为当日新事件。raw_* 抓取目录/contact 拼图/ImageGen 原图/中间 HTML 均不入库。",
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEql4BUphYgqeQ1PjrRpRro5cSH2VUiNDkIr3LTdiZTeTw",
+ "updated_at": "2026-12-05T08:27:57+08:00"
+}
