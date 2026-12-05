@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-05",
+  "column": "今日可领",
+  "title": "智谱周末 1 亿 Token 周一早 9 点清零，还剩两天",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-05T09:25:21+08:00",
+  "title_alternatives": [
+    "① 事件冲击型：智谱昨晚放出 1 亿 GLM-5.4，周一 9 点就清零",
+    "④ 信息差型：别急着给 API 充值，智谱周末卡一次给 1 亿"
+  ],
+  "digest": "火山 GLM-5.4 折扣 12 月 7 日到期，千问决策模型免费用到 14 日，商汤公测档仍是零元。",
+  "theme": "signal",
+  "items_count": 4,
+  "items_new": 3,
+  "items_changed": 1,
+  "headline": "智谱 ZCode GLM-5.4 Weekend Ride：1 亿 Token，2026-12-07 09:00 清零",
+  "fastest_deadline": "2026-12-07 09:00（北京时间）",
+  "items": [
+    {
+      "vendor": "智谱 ZCode",
+      "benefit": "GLM-5.4 Weekend Ride 1 亿 Token",
+      "deadline": "2026-12-07 09:00 北京时间",
+      "status": "new",
+      "source_level": "一级（ZCode 官方 X 海报原文，经模真真与两篇公众号逐字转载；客户端内领取未代登录）",
+      "source_urls": [
+        "https://m.mozhenzhen.com/en/news/zcode-weekend-100m-glm54-20261205",
+        "https://mp.weixin.qq.com/s?__biz=MzY5NjM1MjQ3NA==&mid=2247485231&idx=1&sn=36fcf58ad32b1ccd8ea01eb0ae0c6aa7"
+      ]
+    },
+    {
+      "vendor": "火山方舟",
+      "benefit": "glm-5.4 八折到 12-07；deepseek-v4.1-flash 折上折；Auto 延至 2027-03-31",
+      "deadline": "2026-12-07 23:59:59（glm-5.4）",
+      "status": "changed",
+      "source_level": "一级（火山方舟官方文档，更新时间 2026-11-30）",
+      "source_urls": ["https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-model-discount"]
+    },
+    {
+      "vendor": "阿里云百炼/千问 AI 平台",
+      "benefit": "decision-model-preview 限时免费",
+      "deadline": "2026-12-14 下线",
+      "status": "new",
+      "source_level": "一级（阿里云官方模型文档与价格页，更新时间 2026-12-04 10:58）",
+      "source_urls": ["https://www.alibabacloud.com/help/zh/model-studio/decision-model-preview"]
+    },
+    {
+      "vendor": "商汤 SenseNova",
+      "benefit": "Token Plan Free 公测档 ¥0/月",
+      "deadline": "官方仅写「限时放量」，未公布统一截止日",
+      "status": "new",
+      "source_level": "一级（sensenova.cn 官方 Token Plan 页）",
+      "source_urls": ["https://www.sensenova.cn/token-plan"]
+    }
+  ],
+  "dropped_candidates": [
+    "天翼 10 亿 Token 券（12-04 正式发布但福利与 11-30 已收录相同，无变化，按去重铁律不回炉）",
+    "Kimi 15 元代金券、minekuai 每日 5000 万、Runcrate 免费位（仅三级源，官方页无原文）",
+    "Qwen4-35B-A3B-Uncensored-Free 12-11 最后免费日（仅速报，未追到一手）"
+  ],
+  "assets": [
+    {
+      "file": "assets/zcode_weekend.png",
+      "source": "https://m.mozhenzhen.com/en/news/zcode-weekend-100m-glm54-20261205",
+      "note": "首屏截图，含 ZCode 官方 X 活动原文与海报；裁掉底部 App 浮条"
+    },
+    {
+      "file": "assets/volcano_glm54.png",
+      "source": "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-model-discount",
+      "note": "自定义 Playwright 脚本移除弹窗后按表格元素截取；可见 glm-5.4 与 12-07 23:59:59"
+    },
+    {
+      "file": "assets/alibaba_deadline.png",
+      "source": "https://www.alibabacloud.com/help/zh/model-studio/decision-model-preview",
+      "note": "锚点截「2026 年 12 月 14 日下线」与更新时间"
+    },
+    {
+      "file": "assets/alibaba_decision.png",
+      "source": "https://www.alibabacloud.com/help/zh/model-studio/decision-model-preview",
+      "note": "锚点截价格表「限时免费」字段"
+    },
+    {
+      "file": "assets/sensenova_free.png",
+      "source": "https://www.sensenova.cn/token-plan",
+      "note": "锚点截订阅方案：公测期完全免费、¥0/月、限时放量"
+    }
+  ],
+  "assets_note": "5 张全部 Playwright 公开页抓取并逐张核图，未登录任何账号。",
+  "cover": {
+    "style": "霓虹拼贴",
+    "bg": "ImageGen 1536x640（请求 1536x653），下裁 76px 去水印后重采样 1536x653 → bg_clean.png",
+    "copy": {
+      "main": "旗舰 GLM-5.4 周末卡",
+      "sub": "新人五天量 6 倍 一次给",
+      "tail": "仅限官方客户端 别导 API"
+    },
+    "render_command": "python 公众号/脚本/cover_2026_12_05.py --bg bg_clean.png --out cover.png --base 42 --baseline0 190 --left 36",
+    "selfcheck": "行字号 48/42/33，基线 190/243/288，右端 487/439/419，末行不压胶囊(324)"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqg6xwzy384N8AgJ6BZRxg-6LdgFKmuUSk1f8y4iqhu2v",
+  "commit": null,
+  "email_status": "pending"
+}
