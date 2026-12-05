@@ -1,0 +1,6 @@
+{
+  "type": "creative:打假",
+  "name": "2026-12-05",
+  "title": "谣言粉碎机 · 2026-12-05",
+  "markdown": "# 谣言粉碎机 · 2026-12-05\n\n## 核查对象：Cognition「融资超 30 亿美元、估值 780 亿，超越 Cursor 成全球最贵 AI 编程独角兽」\n\n- **原声称**：12 月 3 日 Cognition 官宣完成超 30 亿美元融资、估值 780 亿美元；媒体标题称「86 天增长 300 亿」「半年翻三倍」「超越 Cursor」，并称其年化收入突破 14 亿美元。\n- **核查**：\n  1. 融资额与估值属实。Cognition 官方博客原文为「raised over $3 billion at a $78 billion valuation」，领投方为 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures、Avenir。\n  2. 「半年翻三倍」大体成立但需标明起点。彭博口径（新浪财经转述）：5 月估值 260 亿美元，9 月 480 亿美元，12 月 780 亿美元；780 亿这一数字**包含本轮融资额**。\n  3. 「超越 Cursor」是媒体比较口径。华尔街见闻以 SpaceX 今年 8 月收购 Cursor 时约 600 亿美元的隐含股权价值作对照，属媒体报道，双方未披露完整交易条款，不能当成官方认定的行业排名。\n  4. 14 亿美元是 revenue run-rate（按当前收入水平折算的年化运行率），不是已经入账的年度营收；9 月对应数字是近 9 亿美元。日合并 PR 增长 95%、安全会话占比约 20%、扫描量两个月增长 5 倍均为厂商自报，暂无第三方复现。花旗 1.4 万名工程师部署与 30% 技术供应商支出节省，官方博客给出的是花旗 2026 年三季度财报电话会链接，可追到一手材料。\n- **评级**：★★★ 靠谱（核心数字有一手源，三处口径需要拆开读）\n- **来源**：Cognition 官方博客 https://cognition.ai/blog/cognition-at-78b ；彭博（新浪财经转述）https://finance.sina.cn/2026-12-04/detail-inkaxtck8657930.d.html ；华尔街见闻 https://wallstreetcn.com/articles/3787368 ；腾讯新闻 https://news.qq.com/rain/a/20261204A054NG00\n"
+}
