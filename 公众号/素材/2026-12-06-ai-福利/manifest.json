@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-06",
+  "column": "今日可领",
+  "title": "别买华为云积分包，学生认证送 4000 积分",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-06T09:35:00+08:00",
+  "title_alternatives": [
+    "① 事件冲击型：MiniMax 夜间额度打对折，23 点后同一份额度跑一倍",
+    "③ 紧迫提醒型：华为云码道 4000 积分年底关窗，学生认证先做",
+    "⑤ 揭秘避坑型：华为云 4000 积分顶多少钱？官方积分包 1000 分卖 50 元"
+  ],
+  "digest": "杭州补贴 12 月 9 日关窗，码道升级另送 10000 积分，Qoder 送两周 Pro。",
+  "theme": "signal",
+  "items_count": 5,
+  "items_new": 5,
+  "items_changed": 0,
+  "headline": "华为云码道积分福利：学生认证 4000 积分（按官方积分包价折 200 元），Token 套餐升级再送 10000 积分",
+  "fastest_deadline": "2026-12-09（智谱杭州 Coding 补贴）",
+  "items": [
+    {
+      "vendor": "华为云码道",
+      "benefit": "新用户300积分/学生认证4000积分/Token套餐升级10000积分/每日签到50-150积分",
+      "deadline": "签到 2026-12-31 23:59:59；新用户与学生 2026-12-31 00:00；升级积分发放起30天",
+      "status": "new",
+      "source_level": "一级（华为云官方帮助中心个人订阅页与积分包计费页）",
+      "source_urls": [
+        "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
+        "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0035.html"
+      ]
+    },
+    {
+      "vendor": "智谱 BigModel",
+      "benefit": "杭州全城 Coding 计划个人季卡44%/年卡51%综合减免",
+      "deadline": "2026-12-09（额满即止）",
+      "status": "new",
+      "source_level": "一级（智谱官方开放文档活动规则页）",
+      "source_urls": ["https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules"]
+    },
+    {
+      "vendor": "MiniMax",
+      "benefit": "闲时 Token 额度翻倍（23:00-次日09:00 按 0.5 倍扣订阅额度）",
+      "deadline": "官方写即日起、结束时间另行公告",
+      "status": "new",
+      "source_level": "一级（MiniMax 开放平台官方文档）",
+      "source_urls": ["https://platform.minimax.cn/docs/m-plan/off-peak-offer"]
+    },
+    {
+      "vendor": "阿里云 Qoder CN",
+      "benefit": "双十二新用户 2 周 Pro 试用 + 300 Credits",
+      "deadline": "活动期 2026-12-01 至 2027-03-31；试用自领取起 2 周",
+      "status": "new",
+      "source_level": "一级（阿里云开发者社区官方文章 1794457）",
+      "source_urls": ["https://developer.aliyun.com/article/1794457"]
+    },
+    {
+      "vendor": "OpenRouter",
+      "benefit": "匿名新免费位 stealth/tinsel-alpha:free（1M 上下文，$0 输入/输出）",
+      "deadline": "长期，官方未公布下线日",
+      "status": "new",
+      "source_level": "一级（OpenRouter 官方模型页）",
+      "source_urls": ["https://openrouter.ai/stealth/tinsel-alpha:free"]
+    }
+  ],
+  "dropped_candidates": [
+    "智谱 GLM-Z1-Flash 回归免费（12-06 速报热传，BigModel 官方价格页免费清单仍只有 GLM-4.7-Flash 与 GLM-4.6V-Flash，按查无实据弃）",
+    "无问 AI 12 月兑换码 4500 万（12-09 截止只见第三方清单，官方站连不上，按查无实据弃）",
+    "MiniMax 周末签到概率掉额度重置卡（仅速报，官方页无原文，弃）",
+    "智谱官网月付 8 折（12-05 第三方核验，官方无结束时间与原文，弃）",
+    "讯飞星火 X2.6 10 亿 / TRAE 邀请 3500 积分 / ZCode 周末 1 亿（已在近 7 天覆盖且无变化，按去重铁律不回炉）"
+  ],
+  "assets": [
+    {
+      "file": "assets/huawei_points.png",
+      "source": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
+      "note": "首屏截图，含 300/4000/10000 积分与各有效期、每日签到档位"
+    },
+    {
+      "file": "assets/huawei_price.png",
+      "source": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0035.html",
+      "note": "锚点截个人积分包表格：1000 积分 50 元，价值换算硬证据"
+    },
+    {
+      "file": "assets/zhipu_hangzhou.png",
+      "source": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules",
+      "note": "锚点截「活动时间为9月10日至12月9日」"
+    },
+    {
+      "file": "assets/minimax_offpeak.png",
+      "source": "https://platform.minimax.cn/docs/m-plan/off-peak-offer",
+      "note": "锚点截「双倍 Token 额度」「0.5 倍」「23:00 至次日 09:00」"
+    },
+    {
+      "file": "assets/qoder_trial.png",
+      "source": "https://developer.aliyun.com/article/1794457",
+      "note": "首屏截图，含新用户 2 周 Pro + 300 Credits FAQ"
+    },
+    {
+      "file": "assets/openrouter_tinsel.png",
+      "source": "https://openrouter.ai/stealth/tinsel-alpha:free",
+      "note": "自定义脚本滚动到顶后截首屏：Free、1.0M、Dec 4 2026"
+    }
+  ],
+  "assets_note": "6 张全部 Playwright 公开页抓取并逐张核图，未登录任何账号。",
+  "cover": {
+    "style": "霓虹拼贴",
+    "bg": "ImageGen 请求 1536x653、实出 1536x640 带右下水印；下裁 55px 后 resize 1536x653 → bg_clean.png",
+    "copy": {
+      "main": "官方标价折 200 元",
+      "sub": "Token 套餐升级再送 10000 分",
+      "tail": "杭州补贴 12 月 9 日关窗"
+    },
+    "render_command": "python 公众号/脚本/cover_2026_12_06.py --bg bg_clean.png --out cover.png --base 40 --baseline0 182 --left 36",
+    "selfcheck": "行字号 47/39/32，基线 182/233/275，右端 400/549/414，末行不压胶囊(324)"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqkSrrNrb5vLwnfUtZU9tqUi1f-QAH_iFs_1LaezmIzXc",
+  "email_status": "pending"
+}
