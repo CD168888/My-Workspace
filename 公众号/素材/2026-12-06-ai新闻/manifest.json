@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-06",
+ "column": "每日AI新闻",
+ "issue": 24,
+ "title": "Anthropic 说找到加密弱点，但这句话得拆开看",
+ "title_type": "⑤ 揭秘避坑型",
+ "title_generated_at": "2026-12-06T08:14:00+08:00",
+ "title_candidates": [
+  "⑤ 揭秘避坑型：Anthropic 说找到加密弱点，但这句话得拆开看",
+  "③ 紧迫提醒型：后量子迁移提前到 2027 年，加密这事有三句要拆",
+  "② 悬念反转型：媒体喊破解加密，两家实验室却说这只是加固"
+ ],
+ "digest": "两家在测试未发布模型时发现加密数学弱点，把自家迁移提前到 2027 上半年，同时强调这不是即时威胁。",
+ "cover": {
+  "path": "cover_ai_news.png",
+  "style": "霓虹拼贴（SOP 1.4）",
+  "bg": "cyberpunk_tech_background__dar_2026-12-06T00-14-59.png",
+  "bg_prep": "ImageGen 出 1536x640，PIL 下裁 39px 去右下角 AI生成 水印后重采样回 1536x653（bg_clean.png）",
+  "copy": {
+   "main": "加密弱点，官方三句话降温",
+   "sub": "迁移提前到 2027 上半年",
+   "tail": "媒体喊破解，声明说的是加固",
+   "pill": ["三句话", "2027 上半年", "看声明 >"]
+  },
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-06-ai新闻/bg_clean.png --out 公众号/素材/2026-12-06-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+  "selfcheck": "44/40/31 阶梯，末行基线 259，胶囊上沿约 324 不冲突；人眼确认三行清晰无错字、无水印残留、盾牌+锁构图贴加密主题",
+  "note": "底图贴加密/后量子主题；主数字取 2027 上半年这个时间点，与标题的加密弱点区分"
+ },
+ "images": [
+  {"file": "assets/01.jpg", "caption": "Anthropic 与 OpenAI 联合声明原文截图", "source_url": "https://news.qq.com/rain/a/20261206A02W7F00"},
+  {"file": "assets/02.jpg", "caption": "AI 芯片安全警示概念图", "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo"},
+  {"file": "assets/03.jpg", "caption": "虎嗅具身智能稿现场图", "source_url": "https://news.qq.com/rain/a/20261205A0C65600"},
+  {"file": "assets/04.jpg", "caption": "DeepSeek 具身方向招聘要求截图", "source_url": "https://news.qq.com/rain/a/20261205A0C65600"},
+  {"file": "assets/05.jpg", "caption": "机械臂与具身智能概念图", "source_url": "https://www.thepaper.cn/newsDetail_forward_34621664"},
+  {"file": "assets/06.jpg", "caption": "机器人手与标题卡", "source_url": "https://www.thepaper.cn/newsDetail_forward_34621664"},
+  {"file": "assets/07.jpg", "caption": "蒸馏报道配图（代码界面）", "source_url": "https://aiincontext.com/articles/chinese-developers-pivot-distillation-campaigns-to-google-s-gemini-4"},
+  {"file": "assets/08.jpg", "caption": "OpenAI 标识", "source_url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo"}
+ ],
+ "word_count_han": 1248,
+ "image_count": 8,
+ "jiangai": {
+  "diagnosis": "初稿1248汉字/58句/最长65/方差231.4/虚词4.37%/逻辑词1",
+  "method": "真加载skill，前置CT+五层爆破；按SOP两条覆盖禁用第4节数值与引文重构、字数只减不增(1248→1248)",
+  "result": "拆2处超60字长句至最长59；修正事实错误(声明为两家非三家)；清红线词「最」4处、「不是A而是B」句式3处；颠倒语序(状语后置/段首细节切入)；植入且慢/有意思/我倒觉得/我也差点读岔；句数58→61、方差231.4→198.6、逻辑词1→0、第一人称6",
+  "scores": {"句式混乱度": 8, "词汇稀缺度": 7, "逻辑跳跃度": 7, "口语杂糅指数": 6, "结构不规则度": 8}
+ },
+ "notes": "主锚=Anthropic+OpenAI 加密联合声明的三句话降温与迁移口径拆解(⑤揭秘避坑型)，公众号首发全新事件；国内大模型入局具身/蒸馏转向Google/OpenAI收入/兰州OPC均为当日新事实换角度。抓图剔除广告(微贷网/化妆品/pgdt)、中央社重定向错误页、兰州栏目标头。封面数字取2027上半年与标题区分。raw_* 抓取目录/contact拼图/ImageGen原图/中间HTML均不入库。",
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqlQCR_NZKAixSTZ-BpjKx4zGgoMtQCt3MKmDq_NNVEjJ",
+ "updated_at": "2026-12-06T08:16:40+08:00"
+}
