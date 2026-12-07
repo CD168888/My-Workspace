@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-07",
+  "column": "今日可领",
+  "title": "You.com 送 100 美元，Devin 12/8 停免",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-07T09:25:00+08:00",
+  "digest": "另有扣子每天 120 积分、硅基流动 16 元券；Devin 的免费窗口按太平洋时间 12 月 8 日关。",
+  "item_count": 5,
+  "new_count": 5,
+  "changed_count": 0,
+  "headline": "You.com 新账号 100 美元 API 额度，约 720 元，免绑卡",
+  "earliest_deadline": "2026-12-08（太平洋时间，Devin SWE-2.1）",
+  "sources": [
+    {
+      "vendor": "You.com",
+      "url": "https://you.com/docs/administration/billing",
+      "type": "官方文档",
+      "fact": "新账号注册得 10 美元 API 额度，验证后加 90 美元，无需信用卡；Web Search 每 1000 次 5 美元"
+    },
+    {
+      "vendor": "Cognition/Devin",
+      "url": "https://docs.devin.ai/desktop/models",
+      "type": "官方文档",
+      "fact": "SWE-2.1 自助套餐 Desktop/CLI 免费至 2026-12-08（太平洋时间），不含云端会话与 Ultrafast"
+    },
+    {
+      "vendor": "扣子（TRAE 轻量版）",
+      "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+      "type": "官方公告",
+      "fact": "2026-12-04 14:00 至 12-15 24:00，个人版每天登录可领 120 积分"
+    },
+    {
+      "vendor": "硅基流动",
+      "url": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+      "type": "官方活动页",
+      "fact": "实名认证后手动领 16 元通用代金券，活动至 2026-12-31，券 180 天有效"
+    },
+    {
+      "vendor": "Telnyx",
+      "url": "https://developers.telnyx.com/docs/account-setup/levels-and-capabilities/pretrial",
+      "type": "官方文档",
+      "fact": "预试用账户提供 25 美元 AI 额度，但不能创建 AI Assistant 或使用 Inference；Trial 档为 5 美元"
+    }
+  ],
+  "images": [
+    {
+      "file": "assets/you_credits.png",
+      "source": "https://you.com/docs/administration/billing",
+      "desc": "You.com 官方计费文档 · Credits Overview"
+    },
+    {
+      "file": "assets/devin_swe21.png",
+      "source": "https://docs.devin.ai/desktop/models",
+      "desc": "Devin 官方模型文档 · SWE-2.1 免费条款"
+    },
+    {
+      "file": "assets/coze_points.png",
+      "source": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+      "desc": "扣子官方公告 · 登录积分限时翻倍"
+    },
+    {
+      "file": "assets/siliconflow16.png",
+      "source": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+      "desc": "硅基流动官方活动页 · 认证立得 16 元券"
+    },
+    {
+      "file": "assets/telnyx25.png",
+      "source": "https://developers.telnyx.com/docs/account-setup/levels-and-capabilities/pretrial",
+      "desc": "Telnyx 官方文档 · 预试用账户额度与限制"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4 定稿）",
+    "bg": "generated via ImageGen at 1536x653, returned 1536x640",
+    "copy": {
+      "main": "注册就给 10 美元",
+      "sub": "验证再补 90 美元",
+      "tail": "Devin 12 月 8 日 停免",
+      "pill": [
+        "截止时间整理",
+        "领取方式",
+        "避坑提醒"
+      ]
+    },
+    "render": "python 公众号/脚本/cover_2026_12_07.py --bg bg_clean.png --out cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "行字号 47/39/32，右端 378/328/378 未出界，末行基线 261 不压胶囊（324）",
+    "note": "ImageGen 实出 1536x640 且右下有 AI生成/WORKBUDDY 水印，下裁 76px 后重采样回 1536x653；文字全部由脚本后叠，未重跑生图。封面文案讲注册与验证的分步到账，不复读标题的 100 美元总额。"
+  },
+  "qa": {
+    "deai": "真加载 jiangai，禁用第 4 节数值与引文重构，字数 1269→1250 只减不增",
+    "ct": "句长方差 315.4，显性逻辑词 0，僵尸动词 0，虚词密度约 0.83%，第一人称 4 处",
+    "first_person": 4,
+    "images_in_md": 5
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqicbR7fORoKa2IveLdTSP4XHQ4bW6lIAYUg590ZJX9QN"
+}
