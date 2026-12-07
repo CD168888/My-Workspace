@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "column": "每日AI新闻",
+  "issue": 25,
+  "title": "微软编程榜拿了第一，赢的却不是模型",
+  "title_type": "② 悬念反转型",
+  "title_generated_at": "2026-12-07T08:24:00+08:00",
+  "title_candidates": [
+    "② 悬念反转型：微软编程榜拿了第一，赢的却不是模型（17字，选用）",
+    "④ 信息差型：微软榜首那一档，多数人根本选不到",
+    "⑥ 极简清单型：微软编程榜第一，三个数看懂这个榜"
+  ],
+  "digest": "榜首 60 分是 Max 档，免费版选不到；降本 67% 比的是 Opus 5.5，换个对手只剩四成",
+  "word_count_han": 1439,
+  "image_count": 7,
+  "cover": {
+    "path": "cover_ai_news.png",
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-07T00-25-09.png",
+    "bg_prep": "ImageGen 出 1536x640，PIL 下裁 39px 去右下角 AI生成 水印后重采样回 1536x653（bg_clean.png）",
+    "copy": {
+      "main": "榜首 不是模型",
+      "sub": "Copilot Fusion 赢在会派活",
+      "tail": "降 67% 先看跟谁比",
+      "pill": ["榜一是调度器", "降本 67%", "拆开看 >"]
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-07-ai新闻/bg_clean.png --out 公众号/素材/2026-12-07-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "44/36/31 阶梯，末行基线 254，胶囊上沿约 324 不冲突；人眼确认三行清晰无错字、无水印残留、中心路由枢纽分派数据流到多模型构图贴「榜一不是模型」主题",
+    "note": "底图是中心路由枢纽向多个模型核心分派光流的构图，与「调度器而非模型」主锚一致；主文案不复读标题，标题讲「拿了第一」，封面讲「第一不是模型」"
+  },
+  "images": [
+    {"file": "assets/01.jpg", "caption": "Artificial Analysis 编程智能体榜单原图", "source_url": "https://news.qq.com/rain/a/20261207A046YK00"},
+    {"file": "assets/02.jpg", "caption": "Fusion 三种执行模式", "source_url": "https://news.qq.com/rain/a/20261207A046YK00"},
+    {"file": "assets/03.jpg", "caption": "Copilot Fusion 发布会现场", "source_url": "https://news.qq.com/rain/a/20261207A046YK00"},
+    {"file": "assets/04.jpg", "caption": "人形机器人赛场特写", "source_url": "https://www.chinanews.com.cn/tp/2026/12-05/10743313.shtml"},
+    {"file": "assets/05.jpg", "caption": "机器人擂台对抗", "source_url": "https://www.chinanews.com.cn/tp/2026/12-05/10743313.shtml"},
+    {"file": "assets/06.jpg", "caption": "邮政分拣中心的机器人", "source_url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/140041.html"},
+    {"file": "assets/07.jpg", "caption": "轮足机器人搬运测试", "source_url": "https://www.chinanews.com.cn/tp/2026/12-05/10743313.shtml"}
+  ],
+  "jiangai": {
+    "loaded": true,
+    "method": "前置CT诊断 + 五层爆破法",
+    "coverrides": ["禁用第4节数值与引文重构（事实层一字不动，日期精确到日）", "字数只减不增（1475→1439）"],
+    "before": "1475汉字/56句/最长70字/方差234.3/「最」5处/「不是」6处",
+    "after": "1439汉字/62句/最长50字/方差156.6/红线词0/显性逻辑词0/连续12字重复仅专有名词",
+    "friction": ["且慢", "有意思的是", "我第一遍也以为…读岔了", "大抵", "包工头"],
+    "selfcheck": "1200-2000区间且≤改前；最长句≤60；无「不是A而是B」二元对比；红线词清零；每段有具体名词；第一人称3处"
+  },
+  "notes": "今日N=3，公众号稿以 F 归档3条为底，主锚 Copilot Fusion 榜一首发、深度融合人格主播严肃分析师口吻与谣言粉碎机核查；金句做等值改写避开二元对比句式。图片路径按惯例 ../../素材/；src1榜单原图/模式图/发布会现场为一手，src5中新网现场图与src6中证网现场图为实拍。降级规则未触发：7张图达标、封面正常、草稿推送成功。",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqhd34IZwEAJyuioDblu-KY5Js0UoHmhHHfGrO6DJeDm_",
+  "updated_at": "2026-12-07T08:27:00+08:00"
+}
