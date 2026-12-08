@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-08",
+  "column": "今日可领",
+  "title": "Qoder 别急着加购，1000 点专属积分领到 17 日",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-08T09:15:12+08:00",
+  "title_candidates": [
+    {"type": "① 事件冲击型", "text": "GLM-Z1-Flash 免费清单今天仍未更新，Qoder 先送 1000 点", "rejected": "无 24 小时内真事件，①不成立"},
+    {"type": "③ 紧迫提醒型", "text": "Qoder 1000 点积分 12/17 收口，Kimi 科研今天关申请", "rejected": "上一期 12-07 已用③，相邻两期禁止同型"},
+    {"type": "④ 信息差型", "text": "Qoder 别急着加购，1000 点专属积分领到 17 日", "chosen": true}
+  ],
+  "digest": "Flova 200 积分到 22 日，AtomCode 每日限量；Kimi 科研首批与 Devin 今天停免。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "bg_clean.png（ImageGen 1536x653，实际出 1536x640，下裁 55px 后重采样回 1536x653）",
+    "copy": {
+      "main": "1000 点专属积分",
+      "sub": "云端 Bot 关机照跑",
+      "tail": "另有 200 积分到 22 日",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_08.py --bg 公众号/素材/2026-12-08-ai-福利/bg_clean.png --out 公众号/素材/2026-12-08-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "45/36/32 阶梯；右端 370/346/376；末行基线 256 < 胶囊上沿 324"
+  },
+  "items": [
+    {
+      "vendor": "Qoder",
+      "benefit": "Qoder Bot 限时免费体验 1000 专属 Credits",
+      "status": "new",
+      "deadline": "2026-12-17 23:59（UTC+8）",
+      "amount": "1000 Qoder Bot 专属 Credits，按官网加购包 20 美元/1500 Credits 折约 13.3 美元（约 96 元）",
+      "source": "https://docs.qoder.com/zh/events/qbot；价值对照 https://qoder.com/pricing"
+    },
+    {
+      "vendor": "月之暗面 Kimi",
+      "benefit": "Kimi for Science 首期最高 15 万元 API 额度",
+      "status": "changed/最后一天",
+      "deadline": "2026-12-08",
+      "amount": "最高 15 万元 API 额度，约 70 亿 Tokens，评审制非现金",
+      "source": "https://www.kimi.com/news/kimi-for-science-program"
+    },
+    {
+      "vendor": "Cognition/Devin",
+      "benefit": "SWE-2.1 在 Desktop/CLI 对自助套餐免费",
+      "status": "changed/最后一天",
+      "deadline": "2026-12-08（太平洋时间，北京时间 2026-12-09 15:59）",
+      "amount": "12-09 起输入 0.5 美元/输出 2.5 美元每百万 Token",
+      "source": "https://docs.devin.ai/desktop/models"
+    },
+    {
+      "vendor": "Qoder × Flova",
+      "benefit": "无限创造计划每人 200 Flova 创作积分",
+      "status": "new",
+      "deadline": "2026-12-22 23:59（北京时间）",
+      "amount": "150 Wan 3.0 定向积分 + 50 通用积分，官方总池 100 万积分",
+      "source": "https://docs.qoder.com/zh/events/flova-video-challenge"
+    },
+    {
+      "vendor": "AtomGit AtomCode",
+      "benefit": "CodingPlan Lite 30 天 / Pro 体验版 7 天每日限量免费",
+      "status": "new",
+      "deadline": "每日名额当天领完即止，长期滚动",
+      "amount": "Lite 1000 人/日、Pro 体验版 10:00 限量 100 人/日，5 小时滚动窗口",
+      "source": "https://atomcode.atomgit.com/docs/zh/login.html"
+    }
+  ],
+  "expired": [
+    {"vendor": "TRAE 中国版", "benefit": "MiniMax-M4 新用户限免", "deadline": "2026-12-06 23:59", "source": "https://forum.trae.cn/t/topic/608727"},
+    {"vendor": "智谱 ZCode", "benefit": "周末卡 1 亿 GLM-5.4 Token", "deadline": "2026-12-07 09:00"},
+    {"vendor": "TRAE", "benefit": "邀请拉新 3500 积分 + 汉堡券", "deadline": "2026-12-07 00:00"},
+    {"vendor": "智谱 BigModel", "benefit": "GLM-Z1-Flash 回归免费（传闻）", "note": "官方价格页免费清单仍只有 GLM-4.7-Flash 与 GLM-4.6V-Flash"}
+  ],
+  "images": [
+    {"file": "assets/qoder_qbot.png", "source": "https://docs.qoder.com/zh/events/qbot", "note": "活动页首屏，含 1000 Credits 与 12-17 截止"},
+    {"file": "assets/qoder_pricing.png", "source": "https://qoder.com/pricing", "note": "Pro 每月 2000 Credits、常规 20 美元"},
+    {"file": "assets/kimi_science.png", "source": "https://www.kimi.com/news/kimi-for-science-program", "note": "首期截止 12 月 8 日原文"},
+    {"file": "assets/devin_swe21.png", "source": "https://docs.devin.ai/desktop/models", "note": "SWE-2.1 免费到 12-08 PT 及恢复价"},
+    {"file": "assets/qoder_flova.png", "source": "https://docs.qoder.com/zh/events/flova-video-challenge", "note": "每人 200 积分、12-22 截止"},
+    {"file": "assets/atomcode_plan.png", "source": "https://atomcode.atomgit.com/docs/zh/login.html", "note": "CodingPlan 三档表格"}
+  ],
+  "verification": "6 张均为 Playwright 公开页截图并逐张肉眼核对；未登录任何账号。GLM-Z1-Flash 因官方页面无据放弃收录。",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqpv1KG4T42wlAMfteozL4iX6zvSly5ms9YGyTdh0uuWq"
+}
