@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "column": "每日AI新闻",
+  "issue": 26,
+  "title": "英伟达微软组联盟，三件事看懂智能体互通",
+  "title_type": "⑥ 极简清单型",
+  "title_generated_at": "2026-12-08T08:12:00+08:00",
+  "title_candidates": [
+    "① 事件冲击型：英伟达微软 OpenAI 组联盟，智能体数据终于能搬家",
+    "④ 信息差型：英伟达微软组联盟，换智能体前先看这一条",
+    "⑥ 极简清单型：英伟达微软组联盟，三件事看懂智能体互通（19字，选用；上期②，四周内⑥仅12-02用过一次）"
+  ],
+  "digest": "公开信只是倡议，技能记忆能不能带走，还得看隐私那条例外。小鹏机器人排了班，购物车那边也换了入口。",
+  "word_count_han": 1234,
+  "image_count": 5,
+  "cover": {
+    "path": "cover_ai_news.png",
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-08T00-15-28.png",
+    "bg_prep": "ImageGen 出 1536x640，PIL 下裁 52px 去右下角 AI生成/WORKBUDDY 水印后重采样回 1536x653（bg_clean.png）",
+    "copy": {
+      "main": "四家拆门",
+      "sub": "技能记忆可带走",
+      "tail": "钥匙各家攥着",
+      "pill": ["共享知识库", "技能可复用", "看边界 >"]
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-08-ai新闻/bg_clean.png --out 公众号/素材/2026-12-08-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "44/36/32 阶梯，末行基线 255，胶囊上沿约 324 不冲突；人眼确认三行清晰无错字、无水印残留、中央互联枢纽与四向光桥构图贴「智能体互通」主题",
+    "note": "主数字「四家」取自公开信的四家发起方，封面讲「拆门/钥匙」不复读标题里的「组联盟/三件事」"
+  },
+  "images": [
+    {"file": "assets/01.jpg", "caption": "Interoperable Context 公开信首页", "source_url": "https://wallstreetcn.com/articles/3787547"},
+    {"file": "assets/02.jpg", "caption": "Notion 创始人 Ivan Zhao 的公开说明", "source_url": "https://wallstreetcn.com/articles/3787547"},
+    {"file": "assets/03.jpg", "caption": "何小鹏在 12 周年司庆现场介绍交付数据", "source_url": "https://www.xkb.com.cn/articleDetail/543305"},
+    {"file": "assets/04.jpg", "caption": "人形机器人 IRON 在司庆现场行走", "source_url": "https://www.xkb.com.cn/articleDetail/543305"},
+    {"file": "assets/05.jpg", "caption": "电商平台的商品页面", "source_url": "https://www.ebrun.com/20261203/727719.shtml"}
+  ],
+  "jiangai": {
+    "loaded": true,
+    "method": "前置CT诊断 + 五层爆破法",
+    "overrides": ["禁用第4节数值与引文重构（事实层一字不动，日期精确到日）", "字数只减不增（1239→1234汉字）"],
+    "before": "1239汉字/53句/最长50字/方差131.0/虚词4.44%",
+    "after": "1234汉字/68句/最长49字/方差110.1/虚词3.73%/红线词0/显性逻辑词0/连续12字重复0",
+    "friction": ["且慢", "有意思得很", "我初读也差点读成全面封禁", "我倒觉得", "我姑且", "门拆了钥匙各家攥着"],
+    "selfcheck": "1200-2000区间且≤改前；最长句≤60；无「不是A而是B」；红线词清零；每段有具体名词；第一人称6处"
+  },
+  "notes": "今日N=3，公众号稿以归档三条为底，主锚为互操作公开信（⑥型首发新角度）；小鹏Robotaxi为11-26 IRON排班表旧主线的12月开放新进展，已写明邀请码与资质边界；Shopify/亚马逊为蓝海新事件；NSA密码研究作打假配菜并交叉四源。降重核对12-01~12-07稿件与covered.json，无7天内无实质进展的旧事件回炉。抓图剔除：腾讯稿唯一保留图为微粒贷广告、Hindustan Times与PYMNTS均重定向到别的新闻、亿邦周报仅栏目标头、src7概念图含乱码字与AI生成痕迹。降级规则未触发：5张图达标、封面正常、草稿推送成功。",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqvlZ9bNI92hJ-9lbE0UfHfL5Xyre-GAO-OZhOqhm_xFv",
+  "updated_at": "2026-12-08T08:16:53+08:00"
+}
