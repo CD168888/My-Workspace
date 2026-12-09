@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "column": "每日AI新闻",
+  "issue": 27,
+  "title": "Meta小模型免费用到12月15日，别急着给旗舰充值",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-09T08:59:49+08:00",
+  "title_candidates": [
+    "③ 紧迫提醒型：Meta小模型免费用到12月15日，别急着给旗舰充值（26字，选用；上期⑥，四周内③未用过）",
+    "④ 信息差型：别急着给旗舰充值，Meta小模型免费用到12月15日（26字）",
+    "② 悬念反转型：Meta小模型账单便宜一百倍，先别急着夸它赢了（23字）"
+  ],
+  "digest": "MiniMax开源省Token的框架，230项任务里成本少一半。机器人先卖铲子，一人公司有了社区。",
+  "word_count_han": 1418,
+  "image_count": 5,
+  "cover": {
+    "path": "cover_ai_news.png",
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-09T00-57-50.png",
+    "bg_prep": "ImageGen 出 1536x640，PIL 下裁 39px 去右下角 AI生成/WORKBUDDY 水印后重采样回 1536x653（bg_clean.png）",
+    "copy": {
+      "main": "省的是上下文税",
+      "sub": "230 项任务 成本少一半",
+      "tail": "12月15日后照价收",
+      "pill": ["执行框架开源", "多轮不再重念", "看账单 >"]
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-09-ai新闻/bg_clean.png --out 公众号/素材/2026-12-09-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "44/39/32 阶梯，末行基线 260，胶囊上沿约 324 不冲突；人眼确认三行清晰无错字、无水印残留，数据流穿过芯片闸门的构图贴「省上下文税」主题",
+    "note": "封面讲「上下文税与截止日」，不复读标题里的「Meta小模型/别急着充值」"
+  },
+  "images": [
+    {"file": "assets/01.jpg", "caption": "MiniMax Code 技术报告里的 230 项任务评测图", "source_url": "https://news.qq.com/rain/a/20261209A059NC00"},
+    {"file": "assets/02.jpg", "caption": "Artificial Analysis 智能指数榜里 Ember 1.1 的位置", "source_url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcnsew5743822.shtml"},
+    {"file": "assets/03.jpg", "caption": "五一视界发布会现场", "source_url": "https://news.qq.com/rain/a/20261209A03X5I00"},
+    {"file": "assets/04.jpg", "caption": "极智嘉仓储机器人集群", "source_url": "https://tech.caijing.com.cn/20261209/5196306.shtml"},
+    {"file": "assets/05.jpg", "caption": "OPC 创业社区宣传图", "source_url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkckxvu2908819.shtml"}
+  ],
+  "jiangai": {
+    "loaded": true,
+    "method": "前置CT诊断 + 五层爆破法",
+    "overrides": ["禁用第4节数值与引文重构（事实层一字不动，日期精确到日）", "字数只减不增（1432→1418汉字）"],
+    "before": "1432汉字/69句/最长94字/方差470.5/红线词4处",
+    "after": "1418汉字/82句/最长57字/方差171.7/虚词2.16%/红线词0/显性逻辑词0/第一人称9处",
+    "friction": ["初读时", "且慢", "我倒觉得", "我姑且", "有意思的是", "说穿了"],
+    "selfcheck": "1200-2000区间且≤改前；最长句≤60；无「不是A而是B」；红线词清零；每段有具体名词；第一人称9处；12字重复仅 MiniMax Code/Claude Code 专有名词"
+  },
+  "notes": "今日N=3，公众号稿以归档三条为底，主锚为 Meta 免费期与 MiniMax 执行框架开源（③型首发）；具身两条换到「先卖铲子」的采集与验收角度；OPC 为政策与社区配套新进展。降重核对 12-02~12-08 稿件与 covered.json，无无实质进展的旧事件回炉。抓图剔除：Meta 官方页 ERR_CONNECTION_CLOSED，星际动力稿唯一图为 Tripo 广告，腾讯 MiniMax 稿 002 是产品广告，src3_002 为海洋至尊广告，财经网 002 是东方IC 标识、003 为无关授人像，新浪 OPC 页 002~012 全是广告/二维码/直播推广，src7 广告与二维码全剔。降级规则未触发：5张图达标、封面正常、草稿推送成功。",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqtvDvz74I0FZ2UWKMsk506SWInG3L4l32WXPlWB4Qd23",
+  "updated_at": "2026-12-09T08:59:49+08:00"
+}
