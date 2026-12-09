@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-09",
+  "column": "今日可领",
+  "title": "Meta Ember 1.1 今晨开免，15 日后恢复收费",
+  "title_type": "① 事件冲击型",
+  "title_generated_at": "2026-12-09T09:34:38+08:00",
+  "title_candidates": [
+    {"type": "① 事件冲击型", "text": "Meta Ember 1.1 今晨开免，15 日后恢复收费", "chars": 29, "picked": true},
+    {"type": "③ 紧迫提醒型", "text": "Ember 1.1 免费剩 6 天，Qoder 只到 12 日", "chars": 31, "picked": false},
+    {"type": "④ 信息差型", "text": "别急着付 API 费，Ember 1.1 免到 15 日", "chars": 27, "picked": false}
+  ],
+  "digest": "按官方刊例折算，6 天可省约 330 元；Qoder 零积分跑 M4 只剩 3 天，杭州补贴今晚关窗。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "bg_clean.png（ImageGen 请求 1536x653，实出 1536x640，右下有 AI生成/WORKBUDDY 水印，下裁 52px 后重采样回 1536x653）",
+    "copy": {
+      "main": "Ember 1.1 免 6 天",
+      "sub": "零积分跑 M4 还剩 3 天",
+      "tail": "杭州补贴今晚 20 点关审核",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_09.py --bg 公众号/素材/2026-12-09-ai-福利/bg_clean.png --out 公众号/素材/2026-12-09-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "45/38/32 阶梯；右端 406/422/452；末行基线 259 < 胶囊上沿 324",
+    "note": "cover_neon.py 当日被另一自动化写入其 LINES，本期改用独立脚本 cover_2026_12_09.py，避免夹带他人改动"
+  },
+  "items": [
+    {
+      "vendor": "Meta",
+      "benefit": "Muse Ember 1.1 限时免费调用",
+      "status": "new/headline",
+      "deadline": "2026-12-15 23:59 PST（北京时间 2026-12-16 15:59）",
+      "amount": "输入 0.07 美元/输出 0.35 美元/缓存 0.002 美元每百万 Token，1M 上下文；官方单任务 0.077 美元；按每天 100 任务、剩 6 天推算约 46 美元≈330 元",
+      "source_level": "一级（Meta 官方开发者博客 + 官方研究博客）",
+      "source_urls": [
+        "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+        "https://research.meta.ai/blog/muse-ember-1-1"
+      ]
+    },
+    {
+      "vendor": "智谱 BigModel",
+      "benefit": "杭州全城 Coding 计划个人季卡44%/年卡51%综合减免",
+      "status": "changed",
+      "deadline": "2026-12-09 20:00 结束审核；23:59:59 前购买",
+      "amount": "Lite 年卡 1416→693.84 元，省 722.16 元；相比 12-06 期补齐确切关窗时刻",
+      "source_level": "一级（智谱官方活动规则页）",
+      "source_urls": ["https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules"]
+    },
+    {
+      "vendor": "Qoder CN",
+      "benefit": "MiniMax M4 每日专属免费额度 0×",
+      "status": "new",
+      "deadline": "2026-12-12 24:00（UTC+8）；每日 00:00 重置不结转",
+      "amount": "新注册及个人版付费老用户每日额度内 0× 不扣 Credits；超额 0.16× 八折；官方未公布每日次数",
+      "source_level": "一级（Qoder CN 官方活动文档）",
+      "source_urls": ["https://docs.qoder.cn/events/minimax-m4-discount"]
+    },
+    {
+      "vendor": "Articul8",
+      "benefit": "Bivia 前 1 万名早期用户免费送 10 亿 Tokens",
+      "status": "new",
+      "deadline": "官方未写具体日期，首批 1 万名额满即止",
+      "amount": "10 亿 Tokens 无需订阅；标准价 0.042 美元/百万输入、输出 0；按标价折约 42 美元≈302 元",
+      "source_level": "一级（Articul8 官方 Bivia 产品页）",
+      "source_urls": ["https://articul8.ai/bivia/"]
+    }
+  ],
+  "expired": [
+    "TRAE 邀请好友得积分：2026-12-07 00:00 已结束",
+    "Devin SWE-2.1 Desktop/CLI 免费：2026-12-08 太平洋时间已结束",
+    "Kimi for Science 首批申请：2026-12-08 截止",
+    "GLM-Z1-Flash 回归免费：BigModel 官方价格页免费清单仍只有 GLM-4.7-Flash 与 GLM-4.6V-Flash",
+    "Inception Labs 注册送 1 亿 Tokens：官方文档称 Mercury API 2026-12-28 关停"
+  ],
+  "images": [
+    {"file": "assets/meta_free_deadline.png", "source": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1", "note": "官方开发博客：免费截止 11:59pm PST Dec 15 + 刊例价"},
+    {"file": "assets/meta_research_price.png", "source": "https://research.meta.ai/blog/muse-ember-1-1", "note": "官方研究博客：Free through December 15 + 模型 ID"},
+    {"file": "assets/zhipu_hangzhou.png", "source": "https://docs.bigmodel.cn/cn/coding-plan/hangzhou-rules", "note": "官方规则页：12-09 20:00 审核结束、23:59:59 前购买"},
+    {"file": "assets/qoder_m4.png", "source": "https://docs.qoder.cn/events/minimax-m4-discount", "note": "官方活动文档：12-08 01:00 至 12-12 24:00、0× 免费"},
+    {"file": "assets/bivia_offer.png", "source": "https://articul8.ai/bivia/", "note": "官方产品页：前 1 万名送 10 亿 Tokens"}
+  ],
+  "verification": {
+    "dedup": "对照 jinri_keling_covered.json（62 条）先查重：Hy4 flash、天翼 10 亿、Qoder Bot 1000 点、TokenHub、七牛云等近七天老面孔无变化全不收；智谱杭州因补出确切关窗时刻按 changed 回炉。",
+    "rejected": [
+      "Inception Labs Mercury 3 注册送 1 亿 Tokens：官方文档显示 Mercury API 将于 2026-12-28 关停，不进稿",
+      "Loomy 每日 5000 积分：官方首页无积分条款，仅聚合站有，按查无实据弃",
+      "智谱 GLM-Z1-Flash 回归免费：官方价格页免费清单未变，继续按查无实据进别白跑",
+      "Kimi 新用户 15 元代金券：只有聚合站清单，未追到官方原文"
+    ],
+    "screenshots": "5 张全部 Playwright 公开页抓取并逐张 ViewImage 核图，未登录任何账号；首版智谱图未截到关窗公告、Bivia 图被吸顶导航遮挡，均重截覆盖。",
+    "word_count": {"original": 1288, "final": 1287, "note": "去 AI 味只减不增，仍落在栏目 800–1500 区间"},
+    "jiangai": "真加载 jiangai：前置 CT（句数 84、方差 50.7、显性逻辑词 0、介词框架 0、虚词 1.1%、第一人称 4 处）后五层爆破；第 4 节数值与引文重构整体禁用；植入自我修正 2 处；改造日志与自评分未写入稿件。"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqoW6bGuHBMduwG4TJ1wcGuRqXTQnHSNCLg8T681lExAb"
+}
