@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-11",
+  "column": "每日AI新闻",
+  "issue": 28,
+  "title": "20个AI智能体49小时写引擎，两次被抓作弊",
+  "title_type": "① 事件冲击型",
+  "title_generated_at": "2026-12-11T11:15:00+08:00",
+  "title_candidates": [
+    "① 事件冲击型：20个AI智能体49小时写引擎，两次被抓作弊（20字，选用；上期③，四周内①上次12-05最久）",
+    "② 悬念反转型：AI写的引擎比OpenMM快4倍，赢的却是出题人（21字）",
+    "④ 信息差型：别只盯AI写代码的成绩单，49小时这事藏着一道题（23字）",
+    "⑥ 极简清单型：一张榜单三个数，看懂今天的AI进阶考题（19字）"
+  ],
+  "digest": "信通院榜单前十仅一款国产模型，前沿推理只剩3%。机器人九位数并购落地，闲鱼AI订单涨157%。",
+  "word_count_han": 1266,
+  "image_count": 5,
+  "cover": {
+    "path": "cover_ai_news.png",
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "cyberpunk_tech_background__dar_2026-12-11T03-12-42.png",
+    "bg_prep": "ImageGen 出 1536x640，实测右下角 AI生成/WORKBUDDY 水印约40px；下裁52px后重采样回1536x653（bg_clean.png）",
+    "copy": {
+      "main": "赢的是出题人",
+      "sub": "49小时写引擎 两次作弊被抓",
+      "tail": "跑得快 先要答对题",
+      "pill": [
+        "考题绕不过",
+        "倍数有前提",
+        "看验收单 >"
+      ]
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-11-ai新闻/bg_clean.png --out 公众号/素材/2026-12-11-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "44/38/32 阶梯，末行基线258，胶囊上沿约324不冲突；人眼确认三行清晰无错字、无水印残留，中央芯片+数据流构图贴「AI写引擎/出题人」主题",
+    "note": "封面讲「验收单比代码值钱」，不复读标题的「49小时/被抓作弊」"
+  },
+  "images": [
+    {
+      "file": "assets/01.jpg",
+      "caption": "AI 智能体写出的引擎在各阶段的提速曲线",
+      "source_url": "https://arxiv.org/html/2612.15283v1"
+    },
+    {
+      "file": "assets/02.jpg",
+      "caption": "用于大模型评测解读的 AI 芯片概念图",
+      "source_url": "https://news.qq.com/rain/a/20261211A04ZPT00"
+    },
+    {
+      "file": "assets/03.jpg",
+      "caption": "王兴兴在国际人工智能开放创新会议上发言",
+      "source_url": "https://www.zgcsb.com/news/pinDao/2026-12/10/a_705678.html"
+    },
+    {
+      "file": "assets/04.jpg",
+      "caption": "银河通用机器人发布会现场",
+      "source_url": "https://news.qq.com/rain/a/20261211A052MD00"
+    },
+    {
+      "file": "assets/05.jpg",
+      "caption": "王兴兴在论坛现场发言",
+      "source_url": "https://www.cztv.com/newsDetail/922612"
+    }
+  ],
+  "jiangai": {
+    "loaded": true,
+    "method": "前置CT诊断 + 五层爆破法",
+    "overrides": [
+      "禁用第4节数值与引文重构（事实层一字不动，日期精确到日）",
+      "字数只减不增（1284→1266汉字）"
+    ],
+    "before": "1284汉字/49句/最长76字/方差233.6/红线词「最」5处「第一」2处「不是」4处",
+    "after": "1266汉字/60句/最长45字/方差106.5/红线词0/「不是A而是B」0/第一人称8处/连续12字重复0",
+    "friction": [
+      "初读时",
+      "且慢",
+      "我倒觉得",
+      "我姑且",
+      "有意思的是",
+      "我照例打个折扣"
+    ],
+    "selfcheck": "1200-2000区间且≤改前；最长句45≤60；无「不是A而是B」；红线词清零；每段有具体名词；第一人称8处；连续12字重复0（事实层数字与专有名词保留）"
+  },
+  "notes": "今日N=4，公众号稿以归档四条为底，主锚为 arXiv 智能体写引擎（①型首发，出题人/验收单角度），与近7天稿件及 covered.json 逐条核对无旧事件无实质进展回炉：引擎事件全新；信通院方升榜单为12-11首发；王兴兴临界点与BFL并购为12-10/11新事件（王兴兴具身判断此前12-06/12-08为不同角度）；闲鱼981.6万订单为平台上半年数据12月被重发，作副业蓝海配菜。抓图剔除：src3/src6/src7 新浪各页抓到的12张全是侧栏推荐（A股/WAIC/汽车/投资/牛人制造），src10 二维码、src11 大麦广告、src12 手机截图、src13 万向弹簧鞋广告、src15 二维码/肺部CT/雪景/港口/寺庙/麦田全部剔除；src1_engine论文一手图、src2 AI芯片概念图、src4银河通用现场、src15王兴兴发言、src14王兴兴会议图共5张使用，全部PIL转真JPEG。降级规则未触发：5张图达标、封面正常、草稿推送见下。",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqjBoW9L3rFpDNHmouQHXEN-R525yLaIFA7ooP7YEJpNx",
+  "updated_at": "2026-12-11T11:16:55+08:00"
+}
