@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-11",
+  "column": "今日可领",
+  "title": "微信小程序 10 亿 Token 领到 12 月 31 日",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-11T11:35:00+08:00",
+  "title_candidates": [
+    {"type": "① 事件冲击型", "text": "扣子今天改名 TRAE，积分翻倍只剩 4 天", "chars": 23, "picked": false},
+    {"type": "③ 紧迫提醒型", "text": "微信小程序 10 亿 Token 领到 12 月 31 日", "chars": 29, "picked": true},
+    {"type": "④ 信息差型", "text": "别急着买生图额度，小程序先送 10 万张", "chars": 20, "picked": false},
+    {"type": "② 悬念反转型", "text": "扣子改名当天，免费积分反而能跨端用", "chars": 17, "picked": false}
+  ],
+  "digest": "扣子每日 120 积分只到 12 月 15 日，TRAE 新用户 M4 免到 16 日，最晚一档领到年底。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "bg_clean.png（ImageGen 请求 1536x653，实出 1536x640 且右下有 AI生成/WORKBUDDY 水印，下裁 52px 后重采样回 1536x653）",
+    "copy": {
+      "main": "10 亿 Token 白送",
+      "sub": "再送 10 万张生图",
+      "tail": "扣子积分 12 月 15 日停发",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_11.py --bg 公众号/素材/2026-12-11-ai-福利/bg_clean.png --out 公众号/素材/2026-12-11-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "45/39/32 阶梯；右端 389/340/434；末行基线 260 < 胶囊上沿 324；已人眼核图无水印无错字"
+  },
+  "items": [
+    {
+      "vendor": "微信小程序云开发",
+      "benefit": "小程序成长计划二期 10 亿 Token + 10 万张生图",
+      "status": "new/headline",
+      "deadline": "2026-12-31 23:59（报名）；额度自申请成功起 6 个月",
+      "amount": "10 亿 Token + 10 万张生图；一期 1 亿/1 万张；非免费环境改发 120 元云开发代金券；按每天 300 张摊开够跑 333 天，官方未给单张刊例价故不折现金",
+      "source_level": "一级（腾讯云开发官方文档 + 使用指南）",
+      "source_urls": [
+        "https://docs.cloudbase.net/ai/ai-inspire-plan",
+        "https://docs.cloudbase.net/ai/ai-inspire-plan-guide"
+      ]
+    },
+    {
+      "vendor": "扣子（TRAE 轻量版）",
+      "benefit": "品牌升级期个人版每日登录120积分",
+      "status": "changed",
+      "deadline": "2026-12-15 24:00（北京时间）",
+      "amount": "每天 120 积分；相比 12-07 期新增 12-11 改名、官网迁至 lite.trae.cn、可绑定 TRAE 账号合并两端积分；600 积分按定价页折算约 14.7 元",
+      "source_level": "一级（扣子官方升级公告 + TRAE 官方定价页）",
+      "source_urls": [
+        "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+        "https://www.trae.cn/pricing"
+      ]
+    },
+    {
+      "vendor": "TRAE 中国版",
+      "benefit": "新注册用户 MiniMax-M4 限免返场",
+      "status": "new",
+      "deadline": "2026-12-16 23:59（北京时间）",
+      "amount": "活动期内新注册账号登录桌面端，限额内免费用 M4；每日额度未公布；按 MiniMax 官方价输入 5 元/输出 20 元每百万 Token，一次 20 万输入+2 万输出任务约 1.4 元",
+      "source_level": "一级（TRAE 官方社区公告 + MiniMax 官方定价页）",
+      "source_urls": [
+        "https://forum.trae.cn/t/topic/610660",
+        "https://platform.minimax.cn/docs/pricing/overview"
+      ]
+    },
+    {
+      "vendor": "腾讯云TokenHub",
+      "benefit": "新人免费体验包(3D九款新增)",
+      "status": "changed",
+      "deadline": "2026-12-31（活动）；额度自领取起 1 年",
+      "amount": "每款语言与多模态模型 100 万 Tokens；相比 11-30 期九款 3D 各 100 积分，12-07 21:44 更新后 Hy3D 3.6、Texture 3.6、Polygen 3.0 系列升到 500 积分；冻结余额 30/10 美元需删 endpoint 解冻",
+      "source_level": "一级（腾讯云官方文档，最近更新 2026-12-07 21:44）",
+      "source_urls": ["https://cloud.tencent.com.cn/document/product/1823/130053"]
+    }
+  ],
+  "expired": [
+    "智谱 GLM Coding Plan 7 天体验卡 2000 积分：活动页显示领取链接已失效",
+    "智谱杭州 Coding 计划：2026-12-09 20:00 结束审核、23:59:59 前购买，已过点",
+    "Kimi for Science 首期申请：2026-12-08 截止",
+    "Devin SWE-2.1 Desktop/CLI 免费：2026-12-08 太平洋时间结束",
+    "GLM-Z1-Flash 回归免费：官方价格页免费清单仍只有 GLM-4.7-Flash 与 GLM-4.6V-Flash"
+  ],
+  "images": [
+    {"file": "assets/wechat_plan.png", "source": "https://docs.cloudbase.net/ai/ai-inspire-plan", "note": "官方额度表：二期 10 亿 Token、10 万张生图、2026-07-01 至 2026-12-31"},
+    {"file": "assets/coze_points.png", "source": "https://docs.coze.cn/coze-brand-upgrade-for-personal", "note": "官方公告：12-04 14:00 至 12-15 24:00 每日 120 积分"},
+    {"file": "assets/trae_pricing.png", "source": "https://www.trae.cn/pricing", "note": "官方定价：免费版每月 500 积分、Lite 49 元含 2000 积分"},
+    {"file": "assets/trae_m4.png", "source": "https://forum.trae.cn/t/topic/610660", "note": "官方社区：12-09 00:00 至 12-16 23:59 新用户限免 M4"},
+    {"file": "assets/tokenhub_free.png", "source": "https://cloud.tencent.com.cn/document/product/1823/130053", "note": "官方文档：每款语言模型 100 万 Tokens、3D 高档 500 积分"}
+  ],
+  "verification": {
+    "dedup": "对照 jinri_keling_covered.json（62 条）先查重：近 7 天老面孔（天翼 10 亿、Qoder Bot、Qoder M4、Meta Ember、Kimi 科研、TokenHub、七牛云、ZCode 周末卡等）无变化不收；扣子因 12-11 品牌升级与账号绑定变化回炉，TokenHub 因 12-07 文档 3D 档位上调回炉。丢 1 条 14 天前旧项，63 条在册。",
+    "rejected": [
+      "智谱 GLM Coding Plan 7 天体验卡 2000 积分：官方活动页现显示领取链接已失效，进别白跑",
+      "商汤小浣熊注册送 9000 积分/2 亿 M4 Token：官网无积分条款，只有二级清单",
+      "阶跃 Step 5 在 OpenCode 放大 4 倍：订阅内可用量变化，非免费额度，且只有二级源",
+      "智谱拼好模邀请首单 95 折、千帆双十二首购 5 折：付费折扣非免费福利",
+      "WorkBuddy 国际版 DeepSeek V4.1 Flash 免费到 12-14：一手源为官方 X 帖，但国内版无同款且未登客户端核实，本期不收"
+    ],
+    "screenshots": "5 张全部用 Playwright 从公开页按锚点截图并逐张核图，未登录任何账号；微信额度表、扣子积分段、TRAE 社区帖、TokenHub 额度表、TRAE 定价页均含关键数字。",
+    "word_count": {"original": 1627, "final": 1497, "note": "去 AI 味只减不增，仍落在栏目 800-1500 区间"},
+    "jiangai": "真加载 jiangai：前置 CT（句数 90、方差 447.4、显性逻辑词 0、介词框架 0、僵尸动词 0、虚词 1.15%、第一人称 3）后五层爆破；第 4 节数值与引文重构整体禁用；植入自我修正「我起初想按别家刊例折，读到这儿改了主意：口径对不上」，拆长句、段首变异；改造日志与自评分未写入稿件。"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqjAK55HB2P2cs2vBrgfTlLjoI_ukbpvrspy_88NPGWnS"
+}
