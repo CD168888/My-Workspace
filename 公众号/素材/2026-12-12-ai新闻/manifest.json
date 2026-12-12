@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "column": "每日AI新闻",
+  "issue": 29,
+  "title": "别急着追GPT-6.3，成本十分之一有前提",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-12T14:52:00+08:00",
+  "digest": "额度翻三倍、速度提 25%、首次原生听声看画面。跑分表头一回多出成本列，七项拿四项第一，通用榜却排第二。",
+  "word_count": 1326,
+  "image_count": 5,
+  "images": [
+    {
+      "file": "assets/01.jpg",
+      "caption": "OpenAI 官方发布 GPT-6.3 Astra",
+      "source_url": "https://www.ithome.com/1/040/785.htm",
+      "source_page": "IT之家 · OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%",
+      "origin": "src1_ithome/001_a252c8557c02.png"
+    },
+    {
+      "file": "assets/02.jpg",
+      "caption": "官方跑分表首次标注每项任务的预估成本",
+      "source_url": "https://news.qq.com/rain/a/20261212A05VBF00",
+      "source_page": "腾讯新闻 · 刚刚，GPT-6.3 Astra 正式发布",
+      "origin": "src3_qq/005_edf93bfb5b02.jpg"
+    },
+    {
+      "file": "assets/03.jpg",
+      "caption": "第三方跑分显示通用榜 Astra 排第二",
+      "source_url": "https://news.qq.com/rain/a/20261212A05VBF00",
+      "source_page": "腾讯新闻 · 刚刚，GPT-6.3 Astra 正式发布（引 Artificial Analysis 榜单）",
+      "origin": "src3_qq/007_25d6644df1d1.jpg"
+    },
+    {
+      "file": "assets/04.jpg",
+      "caption": "具身机器人完成取送与交接任务",
+      "source_url": "https://finance.sina.com.cn/stock/t/2026-12-12/doc-inkcuwuv3240611.shtml",
+      "source_page": "新浪财经 · 深圳又出具身黑马，费莫一募资近亿美元",
+      "origin": "src8_robot_m/003_df5c8b889aba.jpg"
+    },
+    {
+      "file": "assets/05.jpg",
+      "caption": "费莫一创始人刘念邱",
+      "source_url": "https://finance.sina.com.cn/stock/t/2026-12-12/doc-inkcuwuv3240611.shtml",
+      "source_page": "新浪财经 · 深圳又出具身黑马，费莫一募资近亿美元",
+      "origin": "src8_robot_m/002_92ca0eee368a.jpg"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴（路径 A · 脚本叠字）",
+    "bg": "bg_clean.png（ImageGen 1536x640，下裁 40px 去右下 AI生成/WORKBUDDY 水印后重采样 1536x653）",
+    "bg_prompt": "cyberpunk tech background, dark navy #01082F, circuit board, neon cyan and orange light streaks, descending glowing bars suggesting cost dropping, 3D particles, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "便宜 十分之一",
+      "line2": "标价 一分没降 别当真",
+      "line3": "额度 倒是翻了三倍",
+      "pill": ["跑分表加了成本", "标价没降", "看额度 >"]
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg bg_clean.png --out cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "字号 44/35/32 成阶梯；末行基线 254 不压胶囊 324；人眼确认无错字无水印无内部标记"
+  },
+  "jiangai": {
+    "loaded": true,
+    "pre_CT": "初稿1354汉字/53句/最长52/方差151.3/虚词5.72%/第一人称9/逻辑词0",
+    "methods": "五层爆破：段首细节切入、去二元对比(不是A而是B)、认知摩擦词(我第一遍读岔了/我倒觉得/我姑且)、长短句错落、显性逻辑词暗线化",
+    "overrides": "禁用第4节数值与引文重构（事实层数字/模型名/金额/日期一字未动）；字数只减不增 1354→1326",
+    "post_CT": "1326汉字/最长52/方差147.2/第一人称与摩擦13/不是A而是B=0",
+    "self_score": {"句式混乱度": 7, "词汇稀缺度": 6, "逻辑跳跃度": 5, "口语杂糅指数": 5, "结构不规则度": 8}
+  },
+  "dedup": "主锚点『GPT-6.3 Astra 成本十分之一口径拆解』公众号首发；具身智能为11-27以来交付定价主线的持续跟进（写明新进展：优必选5亿/智元600亿/费莫一近亿美元）；副业Agent值守换角度",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEql0--J5d92BV6F-VhYZ7MjBzNtZb3a99kugmI9z4OOYt",
+  "updated_at": "2026-12-12T15:05:00+08:00"
+}
