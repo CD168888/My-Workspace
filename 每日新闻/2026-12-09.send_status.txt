@@ -1,0 +1,6 @@
+sent
+email=2364728886@qq.com
+subject=每日 AI 动态 · 2026-12-09
+commit=d435c18
+web_export=523 JSON
+push=failed TLS connect error (recorded, not retried)

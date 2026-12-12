@@ -1,0 +1,6 @@
+status=sent
+sent_at=2026-12-08T08:05:35+08:00
+channel=agent-mail
+to=2364728886@qq.com
+subject=每日 AI 动态 · 2026-12-08
+quota_remaining=49/50
