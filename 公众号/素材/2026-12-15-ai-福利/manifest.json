@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-15",
+  "column": "今日可领",
+  "title": "别花 999 元买 Token，天翼今晚 0 元领",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-15T09:20:00+08:00",
+  "title_candidates": [
+    {
+      "type": "① 事件冲击型",
+      "text": "天翼 999 元券今晚 23:59 关窗，另有 3 条在倒计时",
+      "chars": 26,
+      "picked": false
+    },
+    {
+      "type": "③ 紧迫提醒型",
+      "text": "今晚关窗的 AI 福利，天翼 999 元券还剩最后几小时",
+      "chars": 24,
+      "picked": false
+    },
+    {
+      "type": "④ 信息差型",
+      "text": "别花 999 元买 Token，天翼今晚 0 元领",
+      "chars": 20,
+      "picked": true
+    },
+    {
+      "type": "⑤ 揭秘避坑型",
+      "text": "999 元 Token 券怎么 0 元拿？今晚是最后机会",
+      "chars": 23,
+      "picked": false
+    }
+  ],
+  "digest": "天翼券今晚 23:59 停领，硅基流动明天转 2 折。智谱体验卡链接恢复，ScaleDown 五款免到月底。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "bg_clean.png（ImageGen 请求 1536x653，实出 1536x640 且右下有 AI生成/WORKBUDDY 水印，下裁 55px 后重采样回 1536x653）",
+    "copy": {
+      "main": "999 元 Token 包",
+      "sub": "硅基流动明天转 2 折",
+      "tail": "11.27—12.15 领券",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_15.py --bg 公众号/素材/2026-12-15-ai-福利/bg_clean.png --out 公众号/素材/2026-12-15-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "45/38/32 阶梯；右端 373/395/331；末行基线 259 < 胶囊上沿 324；已人眼核图无水印无错字，副标讲标题未讲的硅基流动转 2 折"
+  },
+  "headline": {
+    "vendor": "中国电信天翼AI（星辰MaaS）",
+    "benefit": "Xing4.1-Preview 10亿 Tokens 资源包券，用券 0 元购买原价 999 元资源包",
+    "why": "价值 999 元为官方原文硬数据；今天 12-15 23:59 领券关窗（最快到期）；受众广（实名即可，OpenAI 兼容）；11-30 收过但已满 15 天，本期进 final_day 属变化回炉"
+  },
+  "items": [
+    {
+      "vendor": "中国电信天翼AI（星辰MaaS）",
+      "benefit": "Xing4.1-Preview 10亿 Tokens 资源包券",
+      "status": "changed/final_day（相比 11-30 那次：进入关窗最后一天）",
+      "deadline": "2026-12-15 23:59（领券关窗）；领券后 10 日内核销",
+      "amount": "10 亿 Tokens；官方原文「购买价值 999 元的 10 亿Tokens资源包，用券核销后即可 0 元购买」，等值 999 元；按定价页输入 1.5 元/百万 Token 粗算约值 1500 元，但抵扣系数官方未公布，不把 1500 元当确数",
+      "source_level": "一级（天翼 AI 开放平台官方活动页逐字）",
+      "source_urls": [
+        "https://console.teleai.com.cn/model-service-web/coupon"
+      ]
+    },
+    {
+      "vendor": "硅基流动",
+      "benefit": "Xing4.1-Preview 输入/输出/缓存命中免费调用",
+      "status": "changed/final_day（相比 12-03 那次：明天起转 2 折）",
+      "deadline": "2026-12-15（免费最后一天）；12-16 至 12-20 限时 2 折",
+      "amount": "免费调用到今晚；恢复价输入 1.5 元/百万 Token、缓存命中 0.075 元/百万 Token；按每天 1 亿输入 Token 算，免费期一天约省 150 元",
+      "source_level": "一级（硅基流动官方公告逐字）",
+      "source_urls": [
+        "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91"
+      ]
+    },
+    {
+      "vendor": "智谱 BigModel",
+      "benefit": "GLM Coding Plan 7 天体验卡 2000 体验积分（领取链接恢复）",
+      "status": "changed（相比 12-11 那次链接失效：本期页面恢复「立即领取」）",
+      "deadline": "滚动，领取后第 7 天清零，官方未公布统一关窗日",
+      "amount": "2000 体验积分，支持 Claude Code / Codex / WorkBuddy 等 10+ 工具；官方定价页无积分单价对照，不硬折人民币",
+      "source_level": "一级（bigmodel.cn 官方活动页逐字）",
+      "source_urls": [
+        "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM"
+      ]
+    },
+    {
+      "vendor": "ScaleDown",
+      "benefit": "5 款约束解码模型 12 月免费",
+      "status": "new",
+      "deadline": "2026-12-31（官方原文 free for December）",
+      "amount": "Classify / Extract / Toolcall / Summarize / Compress 五款免费；官方未公布单价与额度，聚合站所称「新账号 5000 万 Token」官方页查无实据，不写",
+      "source_level": "一级（docs.scaledown.ai 官方文档逐字）",
+      "source_urls": [
+        "https://docs.scaledown.ai/introduction"
+      ]
+    },
+    {
+      "vendor": "阿里云百炼（云工开物）",
+      "benefit": "在读学生 300 元无门槛模型抵扣金",
+      "status": "new",
+      "deadline": "活动期 2025-11-11 至 2027-03-31；券自领取起 1 年有效",
+      "amount": "300 元无门槛，可抵百炼推理 / 训练 / 部署后付费；官方硬面值，不折算",
+      "source_level": "一级（阿里云帮助中心官方文档，2026-12-11 更新）",
+      "source_urls": [
+        "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu"
+      ]
+    }
+  ],
+  "expired_and_dropped": [
+    "智谱 GLM-Z1-Flash「回归免费」：官方定价页免费清单仍只有 GLM-4.7-Flash 与 GLM-4.6V-Flash，查无实据",
+    "Kimi 新用户 15 元代金券：多期只有聚合站转述，无一手原文",
+    "阶跃 AI 新用户 3 天会员 + 100 Credits：仅三级源，无一手",
+    "TRAE MiniMax-M4 限免、扣子/TRAE 轻量版 120 积分：12-11 已收且无变化，按去重铁律不回炉"
+  ],
+  "images": [
+    {
+      "file": "assets/tianyi_coupon.png",
+      "caption": "天翼 AI 开放平台 · 领券活动页",
+      "source": "https://console.teleai.com.cn/model-service-web/coupon"
+    },
+    {
+      "file": "assets/siliconflow_xing41.png",
+      "caption": "硅基流动 · Xing4.1-Preview 上新公告",
+      "source": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91"
+    },
+    {
+      "file": "assets/zhipu_trial.png",
+      "caption": "智谱 BigModel · GLM Coding Plan 体验卡",
+      "source": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM"
+    },
+    {
+      "file": "assets/scaledown_free.png",
+      "caption": "ScaleDown · 官方文档 Introduction",
+      "source": "https://docs.scaledown.ai/introduction"
+    }
+  ],
+  "verification": "全部条目追到官方活动页 / 官方公告 / 官方文档；未登录任何账号；4 张正文截图逐张 ViewImage 核图，均含关键条款且无推荐位广告",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqujLlaaeFdIV4hGATPPCkpEA5V14dxfwwqQuelUl8g2S"
+}
