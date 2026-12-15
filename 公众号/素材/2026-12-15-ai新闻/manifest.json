@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-15",
+  "column": "每日AI新闻",
+  "issue": 30,
+  "title": "代码越写越多，英伟达偏让AI砍掉一半",
+  "title_type": "② 悬念反转型",
+  "title_generated_at": "2026-12-15T09:05:00+08:00",
+  "digest": "九个仓库代码少45.3%、715项检查全过，数字是自测；具身拼硬件底座，腾讯帮一人公司接单。",
+  "word_count": 1298,
+  "image_count": 5,
+  "images": [
+    {
+      "file": "assets/01.jpg",
+      "caption": "英伟达 Nanolize 让编程智能体重写代码仓库",
+      "source_url": "https://tensorvue.com/article/nvidia-nanolize-code-agent-rewrite-token-cost-december-2026",
+      "source_page": "TensorVue · NVIDIA Nanolize Cuts Code Tokens by 45.3%",
+      "origin": "src_nanolize/001_3e0da55a1f70.jpg"
+    },
+    {
+      "file": "assets/03.jpg",
+      "caption": "观众在高通具身智能大会展区体验机器人",
+      "source_url": "https://news.qq.com/rain/a/20261209A0EOFO00",
+      "source_page": "腾讯新闻 · 2026高通具身智能与机器人开发者大赛圆满收官",
+      "origin": "src_qqrobot/003_e55966711daa.jpg"
+    },
+    {
+      "file": "assets/02.jpg",
+      "caption": "高通具身智能与机器人开发者大会现场",
+      "source_url": "https://news.qq.com/rain/a/20261209A0EOFO00",
+      "source_page": "腾讯新闻 · 2026高通具身智能与机器人开发者大赛圆满收官",
+      "origin": "src_qqrobot/001_22b6038429e2.jpg"
+    },
+    {
+      "file": "assets/04.jpg",
+      "caption": "企鹅微单平台上线启动仪式",
+      "source_url": "https://www.66wz.com/wendu/system/2026/12/13/105888642.shtml",
+      "source_page": "温州新闻网 · 腾讯帮“一人公司”接第一单",
+      "origin": "src_wenzhou/001_e60827675f99.jpg"
+    },
+    {
+      "file": "assets/05.jpg",
+      "caption": "企鹅微单上线签约现场",
+      "source_url": "https://www.66wz.com/wendu/system/2026/12/13/105888642.shtml",
+      "source_page": "温州新闻网 · 腾讯帮“一人公司”接第一单",
+      "origin": "src_wenzhou/002_57e876e5a318.jpg"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴（路径 A · 脚本叠字）",
+    "bg": "bg_clean.png（ImageGen 1536x640，下裁 48px 去右下 AI生成 水印后重采样 1536x653）",
+    "bg_prompt": "cyberpunk tech background, dark navy #01082F, circuit board with glowing code lines, neon cyan and orange light streaks, a stream of glowing code fragments being compressed and reduced into a smaller dense core on the left, 3D particles, subtle upward light bars, cinematic depth, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "代码少 45.3%",
+      "line2": "715项检查 全过",
+      "line3": "数字是自测 先看口径",
+      "pill": ["代码瘦身", "715项全过", "口径要拆 >"]
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg bg_clean.png --out cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "字号 44/35/32 成阶梯；末行基线 254 不压胶囊 324；人眼确认无错字无水印无内部标记"
+  },
+  "jiangai": {
+    "loaded": true,
+    "pre_CT": "初稿1298汉字/45句/最长95/方差499.9/虚词4.85%/第一人称6/逻辑词0/红线词「最」1、「第一」1/二元对比「不是…而是」1",
+    "methods": "五层爆破：段首细节切入与反问、状语移位、认知摩擦词(我第一遍/我姑且/且慢/我倒觉得/大抵)、长短句错落、逻辑暗线(破折号+问号链)、否定列举改肯定",
+    "overrides": "禁用第4节数值与引文重构（45.3%/715/126.86美元/日期/公司名/模型名一字未动）；字数只减不增，改写中途涨到1327后逐处压缩回1298",
+    "post_CT": "1298汉字/47句/最长92/方差493.1/第一人称8/连续12字重复0/红线词0",
+    "self_score": {"句式混乱度": 7, "词汇稀缺度": 7, "逻辑跳跃度": 6, "口语杂糅指数": 6, "结构不规则度": 8}
+  },
+  "dedup": "主锚点『Nanolize 代码瘦身45.3%口径拆解』公众号首发全新事件；具身量产大考为12-05/12-12交付定价主线的新进展（写明硬件底座、出货预测、Path Robotics扩产）；企鹅微单为OPC主线(12-09政策接口)的新进展（腾讯0佣金接单平台上线）",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqr5Oze7AFEluKOELDy_vFys4yKez-RFIgEpqIc7T0PLW",
+  "updated_at": "2026-12-15T09:08:00+08:00"
+}
