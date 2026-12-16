@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-16",
+  "column": "今日可领",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqkiuDImDuBPeVS9iD12MkpREoSHISZWtDecSwZ2Ngir2",
+  "title": "扣子翻倍今晨结束了，CCode每月白送10美元额度",
+  "digest": "另有 LandingAI 千积分、VModel 10 美元可领，packet 今晨 8 点已关窗。",
+  "title_type": "① 事件冲击型",
+  "title_generated_at": "2026-12-16T09:20:00+08:00",
+  "headline": "CCode Free plan 每月 10 美元额度（8 款开放模型、连 GitHub 解锁）",
+  "headline_value": "官方 $10/月额度按 API 价扣，GLM 5.4 约 650 请求 / DeepSeek V4.1 Flash 约 2.31 万请求 / Kimi K3.1 Pro 约 704 请求；按 $1≈6.7 元折约 67 元/月（上限，非现金）",
+  "items_count": 4,
+  "new_count": 3,
+  "changed_count": 1,
+  "expired_noted": 3,
+  "deadline_nearest": "packet.ai Token Factory 2026-12-16 08:00 已关窗（进别白跑）；在架新/变 4 条均为长期档、官方未公布统一关窗日",
+  "images": [
+    {
+      "file": "assets/ccode_free.png",
+      "source_page": "https://ccode.si/docs/plans/free-plan",
+      "caption": "CCode 免费套餐官方页：8 款模型、每月 10 美元额度"
+    },
+    {
+      "file": "assets/ccode_refresh.png",
+      "source_page": "https://ccode.si/docs/plans/free-plan",
+      "caption": "CCode 官方页：额度按 5 小时、每周、每月三次回补"
+    },
+    {
+      "file": "assets/landingai_credits.png",
+      "source_page": "https://landing.ai/pricing-agentic-apis",
+      "caption": "LandingAI 官方定价页：$1 买 100 积分，新号送 1000"
+    },
+    {
+      "file": "assets/vmodel_10.png",
+      "source_page": "https://vmodel.ai/docs/api/pricing.html",
+      "caption": "VModel 官方计费页：新用户 10 美元、免绑卡"
+    },
+    {
+      "file": "assets/coze_credits.png",
+      "source_page": "https://docs.coze.cn/guides_20260119_coze_premium_upgraded",
+      "caption": "TRAE 轻量版官方公告：品牌升级与订阅体系"
+    }
+  ],
+  "image_notes": "VLM Run 新用户 10 美元（官网 vlm.run/pricing 一手源）因页面 Playwright 连接失败、登录页不可作证据，未配图，仅保留文字条目。所有配图均为公开页截图，未登录任何账号。",
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "assets/cover_bg.png",
+    "bg_source": "ImageGen，1536x653 请求实出 1536x640，下裁 52px 水印后重采样回 1536x653",
+    "output": "cover.png",
+    "copy": {
+      "main": "2.31 万步 的额度",
+      "sub": "同一份额度，差三十倍",
+      "tail": "今晨两处关窗，别白跑",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_16.py --bg 公众号/素材/2026-12-16-ai-福利/assets/cover_bg.png --out 公众号/素材/2026-12-16-ai-福利/cover.png --base 42 --baseline0 176 --left 36",
+    "selfcheck": "行字号 47/39/33 阶梯，右端 391/416/374 无出界，末行基线 271 不压胶囊上沿 324"
+  },
+  "sources": [
+    "https://ccode.si/docs/plans/free-plan",
+    "https://landing.ai/pricing-agentic-apis",
+    "https://vmodel.ai/docs/api/pricing.html",
+    "https://vlm.run/pricing",
+    "https://docs.coze.cn/guides_20260119_coze_premium_upgraded",
+    "https://autoclaw.zhipuai.cn/"
+  ]
+}
