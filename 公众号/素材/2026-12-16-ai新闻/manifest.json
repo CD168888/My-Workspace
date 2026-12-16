@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-16",
+  "column": "每日AI新闻",
+  "issue": 31,
+  "title": "谷歌决策模型今天上线，一次1000道题，用前先看3点",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-16T09:05:00+08:00",
+  "title_candidates": [
+    {"type": "③ 紧迫提醒型", "title": "谷歌决策模型今天上线，一次1000道题，用前先看3点", "note": "锚点=谷歌/1000道题；点出用前要看的条件，正文兑现数据条款与并列第一口径"},
+    {"type": "① 事件冲击型", "title": "谷歌决策模型今天上线，一次1000道题输出还免费", "note": "被否：四周内①已用3次超限，且只讲冲击没给判断标准"},
+    {"type": "⑤ 揭秘避坑型", "title": "GPT-6.3操作机械臂拿96分，先别急着喊机器人失业", "note": "被否：⑤四周内已用2次，且上期②后需要换型"}
+  ],
+  "digest": "79分并列第一、输出Token免费，代价是免费层数据会被拿去训练；具身和副业两条线也各有各的账。",
+  "word_count": 1370,
+  "image_count": 6,
+  "jiangai": {
+    "pre_ct": "初稿1378汉字/48句/最长75/方差376.6/虚词2.9%/第一人称7；红线词「不是」3「最」2「第一」1",
+    "five_layer": "五层爆破：颠倒论证顺序(数据条款钩子前置)+段首细节/反问切入+状语移位+长短句拆分(75→55)+删显性逻辑词+破折号暗线+植入认知摩擦(我起初也当是科幻片/且慢/有意思的是/某种意义上/我倒觉得)",
+    "overrides": "禁用第4节数值与引文重构(79/66/13/96/8项7项/67.8%/4.03→7.27/6000台/75%/9亿/63亿/52.4%/897元/17个Agent/4.7万等事实层一字未动，日期精确到日)；字数只减不增(1378→1370)",
+    "post_ct": "终稿1370汉字/最长55/方差142.2/第一人称9/红线词0/超60字句0"
+  },
+  "images": [
+    {
+      "file": "assets/01.jpg",
+      "caption": "谷歌发布新一代决策模型 Gemini Decision 2",
+      "source_url": "https://news.qq.com/rain/a/20261216A04VF200",
+      "source_page": "腾讯新闻 · 谷歌发布新一代AI决策模型Gemini Decision 2，一次最多可处理1000个问题",
+      "origin": "src_gemini/001_eb4d3fdd3c85.png"
+    },
+    {
+      "file": "assets/02.jpg",
+      "caption": "开发者测试用 GPT-6.3 Astra 操控机械臂",
+      "source_url": "https://news.qq.com/rain/a/20261215A0E19800",
+      "source_page": "腾讯新闻 · 实测GPT-6.3 Astra指挥机器人干活！被惊到了",
+      "origin": "src_gptrobot4/003_b76613b3c1e0.png"
+    },
+    {
+      "file": "assets/03.jpg",
+      "caption": "真机测评榜单：新模型完成任务更强，耗时仍是短板",
+      "source_url": "https://news.qq.com/rain/a/20261215A0E19800",
+      "source_page": "腾讯新闻 · 实测GPT-6.3 Astra指挥机器人干活！被惊到了",
+      "origin": "src_gptrobot4/011_c374b67e23b8.png"
+    },
+    {
+      "file": "assets/04.jpg",
+      "caption": "Claude Code 双向语音对话功能界面",
+      "source_url": "https://www.163.com/dy/article/LE8N3QL60519D4UH.html",
+      "source_page": "网易 · 动口就能改代码：Claude Code上线双向语音对话，但审批仍需手动确认",
+      "origin": "src_claudevoice3/001_e4176dc7408e.jpg"
+    },
+    {
+      "file": "assets/05.jpg",
+      "caption": "车企工厂里的机器人产线",
+      "source_url": "https://paper.cnstock.com/html/2026-12/16/content_2302918.htm",
+      "source_page": "上海证券报 · 车企“竞逐”机器人赛道",
+      "origin": "src_carrobot/001_ebe83dcd6fc4.jpg"
+    },
+    {
+      "file": "assets/06.jpg",
+      "caption": "OPC 一人公司产业协同推进会现场",
+      "source_url": "https://www.66wz.com/wendu/system/2026/12/13/105888642.shtml",
+      "source_page": "温州新闻网 · 腾讯帮“一人公司”接第一单",
+      "origin": "src_opc/002_e60827675f99.jpg"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴",
+    "bg": "cover_bg.png (ImageGen 1536x653, cyberpunk tech background, dark navy #01082F, circuit board, neon cyan and orange light streaks, 3D particles, no text, no letters, no numbers, no logos, no colored blocks or bars)",
+    "copy": {
+      "main": "1000道题一次问完",
+      "sub": "输出Token一分不花",
+      "tail": "免费层数据要慎用"
+    },
+    "render": "python 公众号/脚本/cover_neon.py --bg cover_bg.png --out cover.png --base 40 --baseline0 168 --left 36"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqs44WIOemOLY1NdokE9PbGlrRUKiEz8En2-fbiWuhXvh",
+  "updated_at": "2026-12-16T09:15:00+08:00"
+}
