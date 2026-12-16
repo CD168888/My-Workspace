@@ -1,0 +1,1 @@
+[08:37] sent — AI 冷知识盲盒 · 2026-12-16，SendMessage 带 skip_confirmation=true 返回 queued=true，当日配额剩余 49/50。
