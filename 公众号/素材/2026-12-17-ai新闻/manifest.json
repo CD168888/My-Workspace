@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-17",
+  "column": "每日AI新闻",
+  "issue": 32,
+  "title": "谷歌漏洞模型48小时报100多个零日，这数怎么读",
+  "title_type": "⑤ 揭秘避坑型",
+  "title_generated_at": "2026-12-17T08:20:00+08:00",
+  "title_candidates": [
+    {
+      "type": "⑤ 揭秘避坑型",
+      "title": "谷歌漏洞模型48小时报100多个零日，这数怎么读",
+      "note": "锚点=谷歌/48小时/100多个零日；正文兑现三个限定词拆解，四周内⑤仅12-06用过1次，上期③已错开"
+    },
+    {
+      "type": "① 事件冲击型",
+      "title": "谷歌今发漏洞模型，48小时报百个零日却不公开",
+      "note": "被否：①四周内已用3次超限"
+    },
+    {
+      "type": "④ 信息差型",
+      "title": "别急着把百个零日算给AI，谷歌这个数有前提",
+      "note": "被否：④四周内已用2次达上限"
+    }
+  ],
+  "digest": "5倍漏洞发现量出自Chrome特定场景，100多个零日由五家团队上报；编码工具同日把治理做进产品。",
+  "word_count": 1280,
+  "image_count": 4,
+  "jiangai": {
+    "pre_ct": "初稿1296汉字/47句/最长58/方差183.8/虚词4.71%/第一人称9；红线候选「最」2「第一」1「不是」2",
+    "five_layer": "五层爆破：颠倒论证(门槛前置作惊堂木)+段首细节切入(先看那道门槛/数字这块我盯了一会儿)+状语移位+长短句拆分(58→56)+删显性逻辑词+破折号暗线+植入认知摩擦(我起初也当是/且慢/我姑且/我倒觉得/有意思的是)",
+    "overrides": "禁用第4节数值与引文重构(48小时/100多个/5倍/140个/97%/6美元/30美元/3倍/24%/35%/6000台/75%/10分钟等事实层一字未动，日期精确到日)；字数只减不增(1296→1280)",
+    "post_ct": "终稿1280汉字/59句/最长56/方差144.5/虚词4.45%/第一人称8/连续12字重复0/红线词0/超60字句0"
+  },
+  "images": [
+    {
+      "file": "assets/01.jpg",
+      "caption": "谷歌发布网络安全专用模型 Gemini Titanium",
+      "source_url": "https://36kr.com/p/4115498999662084",
+      "source_page": "36氪 · 刚刚，Gemini 又发新模型，但这次不敢给你用",
+      "origin": "src_7_36kr/006_82a2b1c70437.jpg"
+    },
+    {
+      "file": "assets/02.jpg",
+      "caption": "Gemini Titanium 多项网络安全基准测试数据",
+      "source_url": "https://36kr.com/p/4115498999662084",
+      "source_page": "36氪 · 官方博客基准表（CWE-Bench v2 等）",
+      "origin": "src_7_36kr/003_6cc90ee0cea2.jpg"
+    },
+    {
+      "file": "assets/03.jpg",
+      "caption": "Cognition 收购 Zellic 强化 AI 编码安全",
+      "source_url": "https://news.qq.com/rain/a/20261217A02IKV00",
+      "source_page": "腾讯新闻 · AI编程公司Cognition收购安全创企Zellic",
+      "origin": "src_2_cognition/001_6ffb571fc3f8.jpg"
+    },
+    {
+      "file": "assets/04.jpg",
+      "caption": "银河通用发布 WAM 0.5 世界动作模型",
+      "source_url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+      "source_page": "雷锋网 · 具身/AIR周报",
+      "origin": "src_4_embodied/001_2da623354143.jpg"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴",
+    "bg": "cyberpunk_tech_background__dar_2026-12-17T00-18-45.png",
+    "bg_note": "1536x640 生成后右下有AI生成/WORKBUDDY水印，下裁52px重采样回1536x653得bg_clean.png",
+    "copy": [
+      "100+ 零日漏洞",
+      "却不卖给 公众",
+      "先看 3 个前提"
+    ],
+    "pill": [
+      "100+零日",
+      "定向准入",
+      "拆数字 >"
+    ],
+    "render": "python 公众号/脚本/cover_neon.py --bg bg_clean.png --out cover.png --base 40 --baseline0 168 --left 36",
+    "render_check": "行1字号46/行2字号35/行3字号32阶梯，末行基线255不压胶囊上沿324"
+  },
+  "image_note": "赛力斯/车企来源页(央广网/云南网)抓到的全是航展、剪彩、广告横幅；OPC来源全是二维码与推广图，宁缺毋滥未配图。最终4张贴题真图。",
+  "updated_at": "2026-12-17T08:23:00+08:00",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqumBxar1pHYJfkmn7-hJ4SquWug9o1hs2V87XObNbdyw"
+}
