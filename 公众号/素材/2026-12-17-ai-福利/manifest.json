@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-17",
+  "column": "今日可领",
+  "title": "模思实时音视频0元，最早一项今天中午关窗",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-17T09:15:00+08:00",
+  "digest": "语音原价两毛五、视频四毛一分钟，现在全免。另有千问办公白送30天会员、蚂蚁百灵20元券。",
+  "headline": "模思 MOSS-Live-1.1 实时音视频对话限时免费（原价语音¥0.25/分、视频¥0.40/分，限免期全¥0）",
+  "items_count": 6,
+  "items_new": 5,
+  "items_changed": 1,
+  "fastest_deadline": {
+    "vendor": "TRAE",
+    "benefit": "Coze-2.2-Turbo（原Kuka-T）每日限额免费",
+    "deadline": "2026-12-17 12:00（北京时间）",
+    "hours_left_at_publish": 3
+  },
+  "articles": {
+    "md": "公众号/稿件/今日可领/今日可领_2026-12-17.md"
+  },
+  "images": [
+    {
+      "file": "assets/moss_live.png",
+      "source": "https://platform.moss.cn/docs/models/moss-live-1.1",
+      "caption": "MOSS-Live-1.1 官方计费页，原价与限免价并排",
+      "role": "头条主图"
+    },
+    {
+      "file": "assets/trae_kuka.png",
+      "source": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
+      "caption": "TRAE 官方页写明 Coze-2.2-Turbo 限时免费到 12 月 17 日 12:00",
+      "role": "最快到期项"
+    },
+    {
+      "file": "assets/qwen_office.png",
+      "source": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
+      "caption": "千问办公官方活动规则页",
+      "role": "新条目"
+    },
+    {
+      "file": "assets/mimo_tts.png",
+      "source": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "caption": "小米 MiMo 官方定价页，TTS 系列标注限时免费",
+      "role": "新条目"
+    },
+    {
+      "file": "assets/antling_20.png",
+      "source": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
+      "caption": "蚂蚁百灵官方升级说明，新用户 20 元券与每月 10 元抵扣券",
+      "role": "新条目"
+    },
+    {
+      "file": "assets/ucloud_25.png",
+      "source": "https://www.ucloud.cn/site/active/astraflow-credit",
+      "caption": "UCloud 星图新客 25 元算力金活动页",
+      "role": "新条目"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴",
+    "status": "done",
+    "bg": "公众号/素材/2026-12-17-ai-福利/bg_clean.png",
+    "copy": {
+      "main": "原价一分钟 0.25 元",
+      "sub": "三条并发跑满，72 元 /小时",
+      "tail": "千问办公 白送 30 天 会员",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_17.py --bg 公众号/素材/2026-12-17-ai-福利/bg_clean.png --out 公众号/素材/2026-12-17-ai-福利/cover.png --base 40 --baseline0 176 --left 36",
+    "note": null,
+    "file": "公众号/素材/2026-12-17-ai-福利/cover.png"
+  },
+  "verification": {
+    "moss_live": "一手：platform.moss.cn/docs/models/moss-live-1.1 计费表原文（限时免费、¥0.25/0.40原价、3并发、60分钟）",
+    "qwen_office": "一手：docs.qwenwork.cn 活动规则 + qwenwork.cn/pricing（基础版¥28/月）",
+    "ucloud_25": "一手：ucloud.cn/site/active/astraflow-credit 活动页（25元、实名、限领一张）",
+    "antling_20": "一手：developer.ant-ling.com 计费升级说明（20元60天、每月1日10元当月有效）",
+    "mimo_tts": "一手：mimo.mi.com/docs/zh-CN/price/pay-as-you-go（TTS三款限时免费、限流）",
+    "trae_kuka": "一手：docs.trae.cn 活动页（12-03 12:00至12-17 12:00、0积分、限额）+ 腾讯新闻12-16身份揭晓",
+    "excluded": "Claude Duet（大陆不支持+需付费订阅）、秒悟Meoo（每日登录降档属缩水非新增）、SubQ Savant（12-13收官已过期）、WorkBuddy国际版V4.1 Flash（12-14到期）"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqjPGnQZPtr3PgQc6MXssy9_xxWH3l_j9H3mMXeZzPz8Z",
+  "commit": null
+}
