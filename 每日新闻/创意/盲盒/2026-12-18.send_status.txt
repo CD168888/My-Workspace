@@ -1,0 +1,1 @@
+[14:54] sent — AI 冷知识盲盒 · 2026-12-18（Netflix Prize：赢了百万美元却从未上线的冠军算法），SendMessage 带 skip_confirmation=true 返回 queued=true，当日配额剩余 47/50。
