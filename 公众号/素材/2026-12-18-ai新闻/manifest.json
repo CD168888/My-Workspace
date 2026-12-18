@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "column": "每日AI新闻",
+  "issue": 33,
+  "title": "Mistral开源两款模型，今天这5条AI动态哪些能用上",
+  "title_type": "⑥ 极简清单型",
+  "title_generated_at": "2026-12-18T14:45:00+08:00",
+  "title_candidates": [
+    {
+      "type": "⑥ 极简清单型",
+      "title": "Mistral开源两款模型，今天这5条AI动态哪些能用上",
+      "note": "锚点=Mistral AI/两款开源模型；正文逐条给出能用与不能用的边界。上期⑤已错开；近14期①②④各3次或2次，⑥上次12-08最久，故选⑥"
+    },
+    {
+      "type": "① 事件冲击型",
+      "title": "Mistral放开源权重，百万上下文塞进一张显卡",
+      "note": "被否：①近14期已用3次超轮换上限"
+    },
+    {
+      "type": "④ 信息差型",
+      "title": "别急着换掉DeepSeek，Mistral这40.4分有前提",
+      "note": "被否：④近14期已用2次达上限，且封面已讲分差，正文不宜复读"
+    }
+  ],
+  "digest": "Nano单卡跑百万上下文，40.4分逼近DeepSeek；便利店6台机器人4台转正。",
+  "word_count": 1361,
+  "image_count": 5,
+  "jiangai": {
+    "pre_ct": "初稿1363汉字/64句/均长21.3/最长52/方差107.8/虚词2.97%/逻辑词0/连续12字重复0；红线候选「最」3「不是」1",
+    "five_layer": "真加载skill后按五层执行：颠倒论证(把40.4分的口径提醒前置作惊堂木)+段首细节切入(一张H100/涨幅来自哪儿/我盯着待观察看了会儿)+长短句拆分(综合分接近。编程榜还差一截。)+状语移位与零形回指+删显性逻辑词(0)+破折号暗线+植入认知摩擦(我起初读参数表/且慢/我起初也当是/有意思得很/我姑且/我起初以为这几条各说各的)",
+    "overrides": "禁用第4节数值与引文重构(4221亿/241亿/952亿/67亿/40.4/40.6/46.5/43.1/49.0/53.5/42.0/0.21/0.60/0.105/0.30/60%/77%/23→60/15→50/8GB/3.7倍/64.7→84.2%/96.7%/24小时/1730项/4台/2台/1到2秒/2.7万人/1.38亿元/2000支/244个/20个等事实层一字未动，日期精确到12月17日与12月18日)；字数只减不增(中途反弹到1385，逐处压缩回1361，仍≥1200)",
+    "post_ct": "终稿1361汉字/71句/均长19.2/最长49/方差95.1/虚词2.98%/逻辑词0/第一人称8/连续12字重复0/红线词0/超60字句0"
+  },
+  "images": [
+    {
+      "file": "assets/01.jpg",
+      "caption": "Mistral 5 两款开放权重模型发布",
+      "source_url": "https://news.qq.com/rain/a/20261218A0BIJO00",
+      "source_page": "腾讯新闻 · 开放权重模型前五！Mistral联手英伟达连发两款新模型",
+      "origin": "src_1_mistral/006_7abbfd04f5c8.png",
+      "note": "官方 Artificial Analysis 智能与成本对比图，含 Mistral 5 Flash/Nano 与 Kimi K3.1 Pro"
+    },
+    {
+      "file": "assets/02.jpg",
+      "caption": "Claude 桌面端语音输入与实时翻译",
+      "source_url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "source_page": "Claude 官方 · Talk instead of type with Claude in more apps and languages",
+      "origin": "src_2_claude_official/003_7ae6efd2e002.png"
+    },
+    {
+      "file": "assets/03.jpg",
+      "caption": "AI2 开源网页智能体 MolmoWeb2",
+      "source_url": "https://readpriors.com/open-source-web-agents-just-matched-gpt-6-on-consumer-hardware",
+      "source_page": "Priors · Open-Source Web Agents Just Matched GPT-6",
+      "origin": "src_3_molmo/001_dc7c44f7eac0.png"
+    },
+    {
+      "file": "assets/04.jpg",
+      "caption": "智元精灵 G2 在便利店接受 24 小时考核",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34715696",
+      "source_page": "澎湃新闻 · 智元凭什么能跑在前面？",
+      "origin": "src_4_zhiyuan_low/006_e043f4fa1dc6.jpg"
+    },
+    {
+      "file": "assets/05.jpg",
+      "caption": "成都明途 OPC 开发者社区任务与订单",
+      "source_url": "https://www.163.com/dy/article/LE93JOCD05568W0A.html",
+      "source_page": "每日经济新闻（网易转载）· 2.7万人认证、1.38亿元订单：成都这个OPC社区跑出规模",
+      "origin": "src_5_opc_low/005_d38f6c1b4495.jpg"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴",
+    "bg": "cyberpunk_tech_background__dar_2026-12-18T06-48-04.png",
+    "bg_note": "1536x640 生成，右下 AI生成/WORKBUDDY 水印约30px，下裁40px重采样回1536x653得bg_clean.png",
+    "copy": [
+      "一张卡跑 百万上下文",
+      "开源权重 40.4 分",
+      "编程榜还差一截"
+    ],
+    "pill": [
+      "单卡可跑",
+      "40.4 分",
+      "拆口径 >"
+    ],
+    "render": "python 公众号/脚本/cover_neon.py --bg bg_clean.png --out cover.png --base 40 --baseline0 168 --left 36",
+    "render_check": "行1字号44/行2字号38/行3字号35，比例1.00/0.86/0.80阶梯；末行基线260不压胶囊上沿324"
+  },
+  "image_note": "华尔街见闻Claude稿正文容器只有股票曲线与广告，改用Claude官方文章的三张产品UI图；经济日报电子版正文0图、腾讯DexRUA稿13图0保留，改用澎湃智元稿降低门槛后抓到便利店真实现场；网易OPC稿默认门槛0图，降到--min-width250 --min-bytes4000后拿到6张，剔除游戏截图与推广海报只用现场照。Mistral与Molmo两张为来源页内的官方数据图。全部PIL转真JPEG，5张上传成功无40137。",
+  "updated_at": "2026-12-18T14:57:00+08:00",
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqkskPeArAkN-u3ilIkwX4rGwWO2UZC9tEUo8SKC8NAgY"
+}
