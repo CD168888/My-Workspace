@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-18",
+  "column": "今日可领",
+  "title": "别急着订 ZCode，先领 5 天 4000 万额度",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-18T15:10:00+08:00",
+  "digest": "新用户登录 ZCode 连领 5 天、每天 800 万 Token。另有小浣熊 12000 积分。",
+  "headline": "智谱 ZCode 新用户体验套餐 Start Plan：5 天、每天 800 万 Token（GLM-5.4 300 万 + GLM-5.3-Flash 500 万）",
+  "items_count": 6,
+  "items_new": 5,
+  "items_changed": 1,
+  "fastest_deadline": {
+    "vendor": "JetBrains Junie Lite",
+    "benefit": "免费编程档（免费账号可用、免绑卡）",
+    "deadline": "2026-12-31"
+  },
+  "articles": {
+    "md": "公众号/稿件/今日可领/今日可领_2026-12-18.md"
+  },
+  "images": [
+    {
+      "file": "assets/zcode_start.png",
+      "source": "https://zcode.z.ai/cn/docs/configuration",
+      "caption": "ZCode 官方文档，体验套餐 5 天、每天 800 万 Token",
+      "role": "头条主图"
+    },
+    {
+      "file": "assets/xiaohuanxiong.png",
+      "source": "https://xiaohuanxiong.com/events/tasks",
+      "caption": "商汤小浣熊官方任务页，新人最高 12000 积分",
+      "role": "变化条目"
+    },
+    {
+      "file": "assets/amd_token_factory.png",
+      "source": "https://amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/",
+      "caption": "AMD Radeon Cloud 官方文档，Token Factory 免费共享 API",
+      "role": "新条目"
+    },
+    {
+      "file": "assets/junie_lite.png",
+      "source": "https://junie.jetbrains.com/",
+      "caption": "JetBrains 官网，Junie Lite 免费、免绑卡",
+      "role": "最快到期项"
+    },
+    {
+      "file": "assets/fireworks_train.png",
+      "source": "https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free",
+      "caption": "Fireworks 官方博客，两款模型免费训练到 2027-01-07",
+      "role": "新条目"
+    },
+    {
+      "file": "assets/zed_trial.png",
+      "source": "https://zed.dev/pricing",
+      "caption": "Zed 官方定价页，Pro 档含 5 美元额度",
+      "role": "新条目"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴",
+    "status": "done",
+    "bg": "公众号/素材/2026-12-18-ai-福利/bg_clean.png",
+    "copy": {
+      "main": "每天 800 万 Token",
+      "sub": "小浣熊 12000 积分 白送",
+      "tail": "AMD 共享 API 不绑卡",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_18.py --bg 公众号/素材/2026-12-18-ai-福利/bg_clean.png --out 公众号/素材/2026-12-18-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "note": "ImageGen 请求 1536x653 实出 1536x640 带右下水印，下裁 52px resize 回 1536x653；自检 46/37/32 阶梯、右端 406/443/372、末行基线 258 不压胶囊(324)",
+    "file": "公众号/素材/2026-12-18-ai-福利/cover.png"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqrTSBE18pXHGLxFwN-I_E6Nnegbw7uuF2kT3CigqjgPB",
+  "commit": null,
+  "verification": {
+    "zcode_start": "一手：zcode.z.ai/cn/docs/configuration 逐字『体验套餐为期 5 天，每天提供 800 万 token』『GLM-5.4 300 万 token / 日』『GLM-5.3-Flash 500 万 token / 日』『体验额度仅限 5 天，期满即失效』；升级页截图可见个人套餐¥118 起、团队¥598 起",
+    "xiaohuanxiong": "一手：xiaohuanxiong.com/events/tasks 逐字『2026/12/14 至 2027/01/10 限时开放』『完成新人任务，最高可领 12000 积分』『新人注册礼包 3000 积分』；相比 12-11 期弃条（只有二级源）本期首次坐实一手源且活动期、积分上限更新",
+    "amd_token_factory": "一手：amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/ 逐字『不需要启动实例，也不消耗积分，复制 API Key 就能发请求』『Token Factory 免费，但有用量上限』『每天北京时间 0 点重置』『只在中国站提供』『不适合生产环境，禁止转售』",
+    "junie_lite": "一手：junie.jetbrains.com 逐字『Junie Lite is a free model on every JetBrains account, no card needed』『Offer is valid until 31 Dec 2026』",
+    "fireworks": "一手：fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free 逐字『Inkling 2 Small and GLM-5.3-Flash are free to train through January 7』『Each training run…cost less than $2』『Free training requires the latest Training SDK, version 1.2.44』；推理部署按正常价",
+    "zed": "一手：zed.dev/docs/account/plans-and-pricing 逐字『A trial of Zed Pro includes $5 of GPT-6 Luna usage and unlimited Edit Predictions for 14 days』『No credit card is required』『Trials automatically convert to Zed Free when they end』",
+    "excluded": "Vercel Arrow 2.5（官方页仍标 Free、无明确关窗日，二手源传 12-18 截止但一手无据，进别白跑）；Qoder 极致档活动页 404；豆包电脑版 30 天权益（官网动态页、条款未坐实）；ZCode 800 万 Token 非今日新发但按近 7 天未收录且价值最高作头条；近 7 天老面孔（天翼、硅基流动、TRAE、扣子、模思、UCloud、蚂蚁百灵等）无变化全不收"
+  }
+}
