@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-21",
+ "column": "每日AI新闻",
+ "issue": 34,
+ "title": "别急着换谷歌Helium，省三成有个前提",
+ "title_type": "④ 信息差型",
+ "title_generated_at": "2026-12-21T09:30:00+08:00",
+ "title_candidates": [
+  {
+   "type": "④ 信息差型",
+   "title": "别急着换谷歌Helium，省三成有个前提",
+   "note": "锚点=谷歌Helium/省三成；正文拆幻觉率8%到18%的另一列。上期⑥已错开；近14期①③④⑤各2次、②⑥各3次，④上次12-12最久，故选④"
+  },
+  {
+   "type": "③ 紧迫提醒型",
+   "title": "Helium已全球推送，换主力模型前先看幻觉率这一列",
+   "note": "候选：紧迫感有，但无明确到期日，挂钩弱"
+  },
+  {
+   "type": "⑤ 揭秘避坑型",
+   "title": "谷歌新模型省三成的账，得先拆开幻觉率那一列",
+   "note": "候选：钩子强，但⑤近14期已用2次且12-17刚用"
+  }
+ ],
+ "digest": "Helium省三成编程成本，幻觉率却从8%升到18%；Rattle把证明做到二进制。",
+ "word_count": 1637,
+ "image_count": 5,
+ "jiangai": {
+  "pre_ct": "初稿1642汉字/72句/均长32.3/最长95/方差381.6/虚词3.96%/连续12字重复0；红线候选「最」5「不是」1「第一」1",
+  "five_layer": "真加载skill后按五层执行：段首细节切入(一个多月前才上线的Hydrogen/先说账单/大河网12月3日访谈)+自我否定修正(以为自己看串了行。后来发现三组数都是真的)+长短句拆分(上下文100万token。/高于GPT-6.1 Terra和Claude Sonnet 5.5。)+破折号暗线+零形回指+植入认知摩擦(且慢/我倒觉得/有意思的是/我姑且/某种意义上/我盯着44%看了会儿)",
+  "overrides": "禁用第4节数值与引文重构(40%/20-30%/8%到18%/1.5与7.5美元/100万token/52%/23万条/1.4GB/29到33/6到44/18比20/5美元/4000亿/175美元/70%/10名/300家/85%等事实层一字未动，日期精确到日)；字数只减不增(1642到1637，中途涨到1663后逐处压回)",
+  "post_ct": "终稿1637汉字/88句/最长60/方差189.2/第一人称10/红线词0/超60字句0/连续12字重复0"
+ },
+ "images": [
+  {"file": "01.jpg", "caption": "谷歌 Gemini Helium 官方基准表", "source": "36氪 https://36kr.com/p/4118320609660928"},
+  {"file": "02.jpg", "caption": "Anthropic 开源 Rattle 仓库截图", "source": "网易极新早报 https://www.163.com/dy/article/LELJ3G2H05562DGT.html"},
+  {"file": "03.jpg", "caption": "优必选 Thinker-RSI 真机测试现场", "source": "IT之家(网易转载) https://www.163.com/dy/article/LEK42B3E0511B8LM.html"},
+  {"file": "04.jpg", "caption": "Helium 成本与成功率对比图", "source": "36氪 https://36kr.com/p/4118320609660928"},
+  {"file": "05.jpg", "caption": "县城一人公司创业者受访照片", "source": "大河网 https://newpaper.dahe.cn/dhb/html/2026-12/03/content_991_1822404.htm"}
+ ],
+ "cover": {
+  "style": "霓虹拼贴",
+  "bg": "helium_cover_bg.png",
+  "bg_note": "ImageGen 21:9 2K 出图 3104x1344，无水印，直接用 cover_neon 缩放到 900x383",
+  "copy": ["编程省三成 幻觉翻倍", "Helium 输出少四成", "省下的账，得拆开看"],
+  "pill": ["输出少四成", "幻觉 8%到18%", "拆口径 >"],
+  "render": "python 公众号/脚本/cover_neon.py --bg helium_cover_bg.png --out cover_ai_news.png --base 40 --baseline0 168 --left 36",
+  "font_sizes": "43/35/34 = 1.00/0.81/0.79，末行基线255不压胶囊324"
+ },
+ "image_note": "极客公园正文容器12张全是栏目标题装饰与无关汽车图，全剔；AIBase/AI早报/chinaopc/CSDN正文0图或触发安全验证；网易早报9张里拿到Rattle GitHub截图，栏目标头与鞋类广告剔；腾讯财联社18张里004是官方基准表，002/003/005是头像/C logo/微众袋贷广告剔；36氪Helium稿5张全是官方基准表与对比图，最干净；IT之家Thinker-RSI稿7张里001真机、002/003基准、005框架图可用，007 vivo广告剔；量子位19张多为技术图表与公式，真机图可用；大河网一人公司稿722px受访者真照片，正好配副业段。全部PIL校验为真JPEG，5张上传成功无40137。",
+ "updated_at": "2026-12-21T09:35:00+08:00",
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqk2-rlSyWUZckuN7TWroPLByGaKP4YroUnU-O-bFRWTe"
+}
