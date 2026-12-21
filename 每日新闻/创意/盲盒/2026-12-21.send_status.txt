@@ -1,0 +1,1 @@
+[09:13] sent — AI 冷知识盲盒 · 2026-12-21（AlphaFold：不模拟折叠、只读进化暗号，拿下 2024 诺奖化学奖的那一半），SendMessage 带 skip_confirmation=true 返回 queued=true，当日配额剩余 48/50。
