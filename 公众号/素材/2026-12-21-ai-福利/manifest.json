@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-21",
+  "column": "今日可领",
+  "title": "豆包老师认证送1000元会员，Qoder极致今晚关窗",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-21T09:30:00+08:00",
+  "title_candidates": [
+    {"type": "① 事件冲击型", "text": "豆包今晨开送教师1000元会员，6个月按月发", "note": "豆包教师福利非当日突发，①不成立，弃"},
+    {"type": "③ 紧迫提醒型", "text": "豆包老师认证送1000元会员，Qoder极致今晚关窗", "note": "选定：Qoder今晚关窗+Astra明早2点双临期，前12字有豆包/1000元具体锚点，情绪克制"},
+    {"type": "④ 信息差型", "text": "别急着买豆包会员，老师认证能白拿1000元", "note": "上期12-18为④，同型禁用，弃"}
+  ],
+  "digest": "豆包给全国老师送6个月会员，标称超1000元；Qoder极致今晚关窗，Astra明早2点收口。",
+  "headline": "豆包教师专属会员：向全国老师每人送1000元教师专属会员，按月发6个月（68元标准套餐等价额度+每月价值超百元创作额度包）",
+  "items_count": 5,
+  "items_new": 4,
+  "items_changed": 1,
+  "fastest_deadline": {
+    "vendor": "Qoder 国际版",
+    "benefit": "极致档每日免费额度（0×计费）",
+    "deadline": "2026-12-21 23:59（UTC+8）"
+  },
+  "second_fastest": {
+    "vendor": "Arena",
+    "benefit": "Direct Mode 指定直连 GPT-6.3 Astra（Medium）",
+    "deadline": "2026-12-21 10:00 PT（北京时间 2026-12-22 02:00）"
+  },
+  "articles": {
+    "md": "公众号/稿件/今日可领/今日可领_2026-12-21.md"
+  },
+  "images": [
+    {
+      "file": "assets/doubao_teacher.png",
+      "source": "https://www.doubao.com/education",
+      "caption": "豆包教师活动页，写着每人送1000元教师专属会员",
+      "role": "头条主图"
+    },
+    {
+      "file": "assets/qoder_ultimate.png",
+      "source": "https://docs.qoder.com/zh/events/ultimatefreedec",
+      "caption": "Qoder 官方文档，12 月 21 日 23:59 与 0 倍率规则",
+      "role": "最快到期项"
+    },
+    {
+      "file": "assets/arena_direct.png",
+      "source": "https://arena.ai/",
+      "caption": "Arena 官网首页，标注免费开始、无需订阅",
+      "role": "新条目"
+    },
+    {
+      "file": "assets/zai_free.png",
+      "source": "https://z.ai/",
+      "caption": "ZAI 官网 4.0.212 页面，新用户 3 天 GLM-5.4 免费算力",
+      "role": "新条目"
+    },
+    {
+      "file": "assets/opencode_free.png",
+      "source": "https://opencode.ai/docs/zen/",
+      "caption": "OpenCode 官方文档 Free models 段，12 款免费模型在列",
+      "role": "变化条目"
+    }
+  ],
+  "cover": {
+    "style": "霓虹拼贴",
+    "status": "done",
+    "bg": "cover_1221_bg.png (ImageGen 21:9 直出 3104x1344)",
+    "copy": {
+      "line1": "68 元 × 6 个月",
+      "line2": "创作额度 不是现金",
+      "line3": "Astra 明早 2 点 收口",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_21.py --bg cover_1221_bg.png --out cover.png --base 40 --baseline0 168 --left 36",
+    "layout_check": "字号 44/36/32 阶梯；右端 314/343/349 无出界；末行基线 255 不压胶囊(324)"
+  },
+  "verification": {
+    "word_count_cn": 1496,
+    "jiangai": "真加载 jiangai，前置 CT 诊断 + 五层爆破法；第 4 节数值与引文重构整体禁用；字数只减不增（1631→1496）",
+    "title_type_prev": "④ 信息差型（2026-12-18）",
+    "dedup": "丢弃 18 条 14 天前旧项，upsert 本期 5 条，37 条在册",
+    "images_checked": "5 张全部 Playwright 公开页抓取并逐张 ViewImage 核图，未登录任何账号",
+    "image_note": "arena_free_faq.png 与 arena_x_post.png 因 FAQ 未展开/X 帖白屏未采用，未写入正文"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqk_OIde9QB2d3AL8rKwt38HzLJghjDLH6hDg7zQJ65Cs"
+}
