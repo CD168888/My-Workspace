@@ -1,1 +1,2 @@
 [09:13] sent — AI 冷知识盲盒 · 2026-12-21（AlphaFold：不模拟折叠、只读进化暗号，拿下 2024 诺奖化学奖的那一半），SendMessage 带 skip_confirmation=true 返回 queued=true，当日配额剩余 48/50。
+[18:31] sent — AI 冷知识盲盒 · 2026-12-21（同日追加：LeNet 1989 年就商用、悄悄读完近 1/5 全美支票，却在 1995 年后被冷落十五年，"deep learning" 是寒冬里三人自嘲喊出的名字），SendMessage 带 skip_confirmation=true 返回 queued=true，当日配额剩余 45/50。
