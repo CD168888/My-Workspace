@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-22",
+ "column": "每日AI新闻",
+ "issue": 35,
+ "title": "Claude 5.6 今晨发布，一句话生成可打印 3D 模型",
+ "title_type": "① 事件冲击型",
+ "title_generated_at": "2026-12-22T08:30:00+08:00",
+ "title_candidates": [
+  {
+   "type": "① 事件冲击型",
+   "title": "Claude 5.6 今晨发布，一句话生成可打印 3D 模型",
+   "note": "锚点=Claude 5.6/今晨发布/可打印3D模型；上期④已错开；近14期①③④⑤⑥各2次、②3次，①上次12-11最久故选①"
+  },
+  {
+   "type": "⑤ 揭秘避坑型",
+   "title": "Claude 5.6 成本三分之一怎么算的，三个前提得拆开",
+   "note": "候选：口径拆解钩子强，但⑤ 12-17刚用"
+  },
+  {
+   "type": "② 悬念反转型",
+   "title": "模型标价一分没涨，Anthropic 却先说账单会多一成",
+   "note": "候选：反差清楚，但②近14期3次已达上限"
+  }
+ ],
+ "digest": "Sonnet 5.6 成免费默认模型，官方同时承认编程成本涨约一成；OpenAI 把芯片推理降本推到 72%。",
+ "word_count": 1275,
+ "image_count": 8,
+ "jiangai": {
+  "pre_ct": "初稿正文含图注1309汉字/40句/均长28.8/最长64/方差248.7/虚词3.91%/显性逻辑词0/第一人称8；红线候选「最」4「第一」1「不是」2；连续12字重复2",
+  "five_layer": "真加载skill后按五层执行：颠倒论证(标价没动账单先变前置作惊堂木)+段首细节切入(12月21日优必选第二次出现在投资方名单/吴晓波频道12月20日对谈)+自我否定修正(我起初扫过去只看见65分，再往下读到脚注)+长短句拆分(64→52)+破折号暗线+零形回指+植入且慢/我倒觉得/我姑且/有意思的是/某种意义；空白与虚实词瘦身",
+   "overrides": "禁用第4节数值与引文重构(57.6%/52.1%/44.1%/61/65/4与20美元/2与10美元/10%/100万/五倍/37.5万行/1亿美元/2800万美元/72%/50%/65%/2500万美元/30亿元/9项/10万台/1.5万元/5万元/50万元/5%等事实层一字未动，日期精确到日)；字数只减不增(1309→1275)",
+  "post_ct": "终稿1275汉字/46句/最长52/方差180.3/虚词3.48%/显性逻辑词0/第一人称8/红线词0"
+ },
+ "images": [
+  {
+   "file": "01.jpg",
+   "caption": "Claude Opus 5.6 与 Sonnet 5.6 官方主视觉",
+   "source": "凤凰网科技(腾讯新闻) https://news.qq.com/rain/a/20261222A044MR00"
+  },
+  {
+   "file": "03.jpg",
+   "caption": "Opus 5.6 与 Opus 5.5 电路板设计仿真对比",
+   "source": "凤凰网科技(腾讯新闻) https://news.qq.com/rain/a/20261222A044MR00"
+  },
+  {
+   "file": "04.jpg",
+   "caption": "Anthropic 公布的基准测试成绩对比",
+   "source": "凤凰网科技(腾讯新闻) https://news.qq.com/rain/a/20261222A044MR00"
+  },
+  {
+   "file": "08.jpg",
+   "caption": "Artificial Analysis 智能指数 v5.1 榜单",
+   "source": "36氪 https://36kr.com/p/4122560022728963"
+  },
+  {
+   "file": "05.jpg",
+   "caption": "Sonnet 5.6 对照设计稿修复界面差异",
+   "source": "凤凰网科技(腾讯新闻) https://news.qq.com/rain/a/20261222A044MR00"
+  },
+  {
+   "file": "02.jpg",
+   "caption": "Anthropic CEO Dario Amodei",
+   "source": "36氪 https://36kr.com/p/4122560022728963"
+  },
+  {
+   "file": "06.jpg",
+   "caption": "ChatGPT 与 Codex 的 Token 使用量增长",
+   "source": "36氪 https://36kr.com/p/4122560022728963"
+  },
+  {
+   "file": "07.jpg",
+   "caption": "2026 智能机器人湘江产融大会现场",
+   "source": "红网经济频道 https://economy.rednet.cn/content/646056/65/16593380.html"
+  }
+ ],
+ "cover": {
+  "style": "霓虹拼贴",
+  "bg": "claude56_bg.png",
+  "bg_note": "ImageGen 21:9 2K 出图 3104x1344，无水印，cover_neon 自动缩放到 900x383；构图为电路板上浮起的 3D 线框几何体，贴「代码走向物理工程」题",
+  "copy": [
+   "标价没动 上下文变贵",
+   "电路板 五次过三道",
+   "省七成硬件钱，靠换内核"
+  ],
+  "pill": [
+   "标价没涨",
+   "Sonnet 成本 +10%",
+   "拆口径 >"
+  ],
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-22-ai新闻/claude56_bg.png --out 公众号/素材/2026-12-22-ai新闻/cover_ai_news.png --base 40 --baseline0 168 --left 36",
+  "font_sizes": "40/35/32 = 1.00/0.875/0.80，末行基线252不压胶囊324"
+ },
+ "image_note": "凤凰网科技Claude 5.6稿content容器5张里001/002/003/004全是官方主视觉/电路板仿真/基准表/UI差异图，005是大麦广告剔；36氪article-content容器拿到Dario Amodei出场图与AA智能指数榜、Token增长图，GIF全剔；腾讯使用限制稿12张里多数是Blender/拼图GIF及游戏/风景插画剔；腾讯GPT-Ada稿0张，网易优化稿唯一GIF剔；东方财富中科第五纪稿001为「北交所打新」股票插画、002为行情图，全剔；21经济网仅一张个股表剔；红网003为大会现场真图，001横幅/002二维码/004印刷大赛海报/005房地产广告剔；新浪财经副业稿唯一图是栏目标志剔。全部PIL转真JPEG，8张上传成功无40137。",
+ "updated_at": "2026-12-22T08:40:00+08:00",
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqrrflSZG39FHfw79aJWvtPASF5OzupAew7pRD-FL2tjS"
+}
