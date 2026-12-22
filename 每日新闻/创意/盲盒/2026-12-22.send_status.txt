@@ -1,0 +1,1 @@
+[18:31] sent — AI 冷知识盲盒 · 2026-12-22（2004 首届 DARPA 无人车挑战赛全军覆没：跑得最远的 Sandstorm 只走 11.78 公里，卡在路堤上仍不断给油至前胎起火；一年后同一辆车完赛、Stanford Stanley 靠人类驾驶日志治「影子误判」夺冠），SendMessage 带 skip_confirmation=true 返回 queued=true，当日配额剩余 46/50。
