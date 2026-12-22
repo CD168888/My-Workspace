@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-22",
+  "column": "今日可领",
+  "title": "Claude 免费版今晨升级，付费额度翻倍到1月4日",
+  "title_type": "① 事件冲击型",
+  "title_generated_at": "2026-12-22T09:10:00+08:00",
+  "title_candidates": [
+    {"type": "① 事件冲击型", "text": "Claude 免费版今晨升级，付费额度翻倍到1月4日", "note": "选定：真24h事件（12-22凌晨发布），前12字有Claude真名+今晨刚发生，锚定最大羊毛，情绪克制"},
+    {"type": "③ 紧迫提醒型", "text": "Claude 重置卡25日作废，超算1亿Token月底关窗", "note": "备选，上期12-21为③型，同型禁用"},
+    {"type": "④ 信息差型", "text": "别急着给Claude付费，免费版今晨白送Sonnet 5.6", "note": "备选，情绪略强于选定稿"}
+  ],
+  "digest": "付费重置卡12月25日15:59作废，只剩3天；超算1亿Token月底关窗，Hyperset积分用到明年1月。",
+  "headline": "Claude 免费版默认模型升级为 Sonnet 5.6（免费账号零操作可用），符合条件付费套餐额度最高翻倍到 2027-01-04 08:00 北京（1 月 3 日 16:00 PT），另有一次免费额度重置卡到 2026-12-25 15:59 北京",
+  "items_count": 4,
+  "items_new": 4,
+  "items_changed": 0,
+  "fastest_deadline": {
+    "vendor": "Anthropic Claude",
+    "benefit": "付费用户一次免费额度重置卡",
+    "deadline": "2026-12-25 15:59（北京时间，即 12-24 23:59 PT）"
+  },
+  "articles": {
+    "md": "公众号/稿件/今日可领/今日可领_2026-12-22.md"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEquSx19V_i7ssE823cajHfnMuk2BtjiFbdjH0ZZa-SCnw",
+  "images": [
+    {
+      "file": "assets/claude_56.png",
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "caption": "Anthropic 官方发布页，Opus 5.6 与 Sonnet 5.6",
+      "role": "头条主图",
+      "source_level": "一手（官方公告）"
+    },
+    {
+      "file": "assets/claude_limit.png",
+      "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "caption": "Anthropic 官方 Availability 段，额度翻倍与重置卡逐字条款",
+      "role": "头条截止日硬图证",
+      "source_level": "一手（官方公告）"
+    },
+    {
+      "file": "assets/scnet_100m.png",
+      "source": "https://www.scnet.cn/home/subject/double11/index.html",
+      "caption": "超算互联网活动页，新人礼02 的 1 亿 Tokens 量包",
+      "role": "快讯条目",
+      "source_level": "一手（官方活动页）"
+    },
+    {
+      "file": "assets/hyperset_buildpass.png",
+      "source": "https://hypersetai.com/alternatives/cursor",
+      "caption": "Hyperset 官网，December Build Pass 条款原文",
+      "role": "快讯条目",
+      "source_level": "一手（官方页）"
+    },
+    {
+      "file": "assets/agenta_pricing.png",
+      "source": "https://www.agenta.ai/pricing",
+      "caption": "Agenta 官方定价页，Hobby 免费档 500 注册积分",
+      "role": "快讯条目",
+      "source_level": "一手（官方定价页）"
+    }
+  ],
+  "verification": [
+    {"vendor": "Anthropic Claude", "benefit": "Sonnet 5.6 免费版默认 + 付费额度翻倍", "deadline": "翻倍至 2027-01-04 08:00 北京；重置卡至 2026-12-25 15:59 北京", "source": "Anthropic 官方公告 + 凤凰网科技原文", "status": "new"},
+    {"vendor": "国家超算互联网", "benefit": "新人礼02 1 亿 Tokens（GLM-5.3-Flash）", "deadline": "2026-12-31，到账起 30 天有效", "source": "scnet.cn 官方活动页", "status": "new"},
+    {"vendor": "Hyperset", "benefit": "December Build Pass 注册送 100 托管积分", "deadline": "2027-01-03 23:59 UTC（北京 01-04 07:59）", "source": "hypersetai.com 官方页", "status": "new"},
+    {"vendor": "Agenta", "benefit": "Hobby 免费版注册送 500 积分 + 每日 75", "deadline": "长期，注册积分 12 个月有效", "source": "agenta.ai/pricing 官方定价页", "status": "new"}
+  ],
+  "excluded": [
+    {"vendor": "华为 DevEco Code", "reason": "每天 5 亿 Token 仅社区开发者反馈，官方未承诺每日额度，按查无实据弃"},
+    {"vendor": "天翼AI云电脑", "reason": "4核8G云电脑+2500万Token 属云服务器硬件福利，非纯 AI 工具额度；一手源为微信小程序难核，弃"},
+    {"vendor": "Vercel langchain/raven-1", "reason": "评测模型限免，羊毛Go为三级源，官方页未坐实，弃"},
+    {"vendor": "京东 JoyCode 团队版", "reason": "积分从 5 万调整为 1 万（缩水变化）且偏团队向，弃"},
+    {"vendor": "Claude Duet", "reason": "付费版每周 500 美元属付费权益，非免费福利，弃"}
+  ],
+  "expired": [
+    "Arena Direct Mode 直连 GPT-6.3 Astra：12-22 02:00 收口",
+    "Qoder 国际版极致档每日免费：12-21 23:59 关窗",
+    "Kilo Solar Mini 4.5 免费周：12-21 结束",
+    "硅基流动 Xing4.1-Preview：12-15 结束",
+    "智谱 GLM Coding Plan 7 天体验卡：12-11 链接失效"
+  ],
+  "cover": {
+    "style": "霓虹拼贴（SOP 1.4）",
+    "bg": "ImageGen aspect_ratio=21:9 出 3104x1344，下裁 52px 重采样 1536x653（无水印）",
+    "copy": {
+      "main": "免费版 白用 Sonnet 5.6",
+      "sub": "重置卡 12 月 25 日 作废",
+      "tail": "超算再送 1 亿 Token",
+      "note": "三层均为标题未讲的信息，不复读标题"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_22.py --bg 公众号/素材/2026-12-22-ai-福利/bg_clean.png --out 公众号/素材/2026-12-22-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "selfcheck": "行字号 44/36/32 阶梯，右端 494/443/353 无出界，末行基线 255 不压胶囊(324)"
+  },
+  "deai": {
+    "skill": "jiangai（真加载，前置CT + 五层爆破）",
+    "ct": "句数68/方差433.5健康，显性逻辑词0，僵尸动词0，虚词'的'2.4%，第一人称4",
+    "override": "第4节数值与引文重构整体禁用；字数 1224→1192 只减不增；数值/日期/条款原文一律不动",
+    "note": "改造日志与自评分仅在汇报简述，未写入稿件"
+  }
+}
