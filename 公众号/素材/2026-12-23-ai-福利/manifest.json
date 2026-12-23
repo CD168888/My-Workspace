@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-23",
+  "column": "今日可领",
+  "title": "Reducto 先领 150 美元，别急着给文档解析充值",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-23T09:30:00+08:00",
+  "title_alternatives": [
+    {"type": "③ 紧迫提醒型", "text": "智谱 Flash 半额消耗明晚收，Reducto 新号送 150 美元", "note": "③ 于 12-21 刚用，按近四周用量与顺位选④"},
+    {"type": "⑤ 揭秘避坑型", "text": "Reducto 150 美元怎么花最划算？15 万页解析够跑半年", "note": "非本栏目优先型，未用"}
+  ],
+  "digest": "智谱半额消耗明晚结束，Kimi K3.2 Flash 全端免费用，Rime 每月另送 50 美元语音额度。",
+  "headline": "Reducto 新账号一次性 150 美元文档解析免费额度（≈1005 元，r-1 mini 最多 15 万页）",
+  "item_count": 5,
+  "new_count": 5,
+  "changed_count": 0,
+  "fastest_deadline": "2026-12-24（智谱 GLM-5.3-Flash 抵扣减半，剩 1 天）",
+  "word_count_cn": 1323,
+  "cover": {
+    "style": "霓虹拼贴 · 脚本叠字（SOP 1.4）",
+    "bg": "keling1223.png（ImageGen aspect_ratio=21:9 直出 3104x1344，无水印；size=1536x653 报 IMAGE_SIZE_UNSUPPORTED 后改用 aspect_ratio）",
+    "bg_prompt": "Cyberpunk tech background, dark navy #01082F, glowing circuit board traces, neon cyan and orange light streaks, 3D floating particles, subtle glass data panels and a glowing hourglass silhouette in upper right, deep shadow and clear empty lower-left area for text overlay, cinematic wide banner composition, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "15 万页 一次跑完",
+      "line2": "智谱半额消耗 明晚结束",
+      "line3": "Kimi 新模型 全端免费用",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒 >"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_23.py --bg 公众号/素材/2026-12-23-ai-福利/keling1223.png --out 公众号/素材/2026-12-23-ai-福利/cover.png --base 44 --baseline0 190 --left 36",
+    "self_check": "行字号 51/38/35 阶梯，右端 412/435/422，末行基线 287 不压胶囊(324)"
+  },
+  "assets": [
+    {"file": "assets/reducto_signup.png", "source_page": "https://reducto.ai/lp/signup", "source_level": "一手", "note": "$150 in free credits / No credit card required，头条主图"},
+    {"file": "assets/reducto_rates.png", "source_page": "https://www.reducto.ai/pricing", "source_level": "一手", "note": "FAQ 逐字列 r-1 mini $1/千页、r-1 $10/千页、Extract $20/千页与 $150 免费额度"},
+    {"file": "assets/zhipu_half.png", "source_page": "https://docs.bigmodel.cn/cn/coding-plan/overview", "source_level": "一手", "note": "限时活动 11 月 24 日至 12 月 24 日逐字条款"},
+    {"file": "assets/kimi_flash.png", "source_page": "https://www.kimi.ai/blog/kimi-k3-2-flash", "source_level": "一手", "note": "K3.2 Flash 全端可用与 1M 上下文原文"},
+    {"file": "assets/rime_free.png", "source_page": "https://www.rime.ai/pricing", "source_level": "一手", "note": "Free 档 $50/月与各模型费率；同页 STT Free until Nov 19 为旧条款"},
+    {"file": "assets/keenable_free.png", "source_page": "https://keenable.ai/pricing", "source_level": "一手", "note": "100K free requests a month 与 $4/千次"}
+  ],
+  "notes": {
+    "dedup": "covered.json 丢弃 3 条 14 天前旧项，upsert 本期 5 条，在册 39 条；近 7 天老面孔（Claude 假期活动、豆包教师、国家超算、JetBrains、ZCode Start Plan 等）无变化全不收",
+    "expired": "Qoder×Flova 200 积分(12-22)、Qoder Bot 1000 积分(12-17)、Meta Ember 1.1(12-15 PST)、天翼 10 亿券(12-15)、硅基流动 Xing4.1-Preview 免费(12-15)/2折(12-20)、讯飞 10 亿(12-20)、ZCode 周末 1 亿(12-21 09:00)",
+    "value_conversion": "Reducto 150 美元按 1 美元≈6.7 元粗算约 1005 元；智谱官方未给活动期省额绝对数，未硬折人民币",
+    "image_check": "6 张全部 Playwright 公开页抓取并逐张 ViewImage 核图对位，未登录任何账号"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqv4sMC89kLm1VULKNbQt9dna1-3NdZuIzJIDGsk5h7oB"
+}
