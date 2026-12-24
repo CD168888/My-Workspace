@@ -1,0 +1,1 @@
+[18:30] sent — AI 冷知识盲盒 · 2026-12-24（点燃深度学习的不是新算法而是 ImageNet 的手工标注苦活：近 10 亿张候选筛出约 1500 万张/2.2 万类、167 国近 5 万人众包标注两年多；2009 CVPR 只给海报位、前两届竞赛 SVM 夺冠，2012 AlexNet 才翻盘且骨架与 LeNet-5 几乎一样；类别树来自 1985 年 WordNet 手工词典），SendMessage 带 skip_confirmation=true 返回 queued=true，当日配额剩余 46/50。
