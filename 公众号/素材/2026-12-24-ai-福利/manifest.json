@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-24",
+  "column": "今日可领",
+  "title": "Devin 今晨送 200 美元额度，1 月 3 日前兑换",
+  "title_type": "① 事件冲击型",
+  "title_generated_at": "2026-12-24T09:35:00+08:00",
+  "title_alternatives": [
+    {"type": "③ 紧迫提醒型", "text": "腾讯云 OpenClaw 今晚 23:59 关窗，Devin 新送 200 美元", "note": "① 有 24h 真事件（Cognition 12-24 03:58 官宣），优先①"},
+    {"type": "④ 信息差型", "text": "别急着给 Devin 充值，连 ChatGPT 先拿 200 美元额度", "note": "上期 12-23 为④，禁用"}
+  ],
+  "digest": "腾讯云 OpenClaw 今晚 23:59 收口，支付宝福利社 12/28 关窗，智谱卡送 6000 万 Token。",
+  "headline": "Devin「Free with ChatGPT」：30 天 200 美元 Devin Cloud 额度 + Devin Bots 试用，$0 免绑卡，兑换截止 2027-01-03",
+  "item_count": 5,
+  "new_count": 4,
+  "changed_count": 1,
+  "fastest_deadline": "2026-12-24 23:59（腾讯云 OpenClaw 关窗，当日名额已售罄）",
+  "word_count_cn": 1400,
+  "cover": {
+    "style": "霓虹拼贴 · 脚本叠字（SOP 1.4）",
+    "bg": "keling1224.png（ImageGen aspect_ratio=21:9 直出 3104x1344，无水印；resize 1536x653 → bg_clean.png）",
+    "bg_prompt": "Cyberpunk tech background, dark navy #01082F, glowing circuit board traces, neon cyan #7FF2FA and warm orange #FF8A2B light streaks, 3D floating particles, a huge glossy 3D extruded cloud credit token sculpture in upper left, a glowing hourglass and calendar icon in upper right, two or three subtle glass icon cards in middle right, deep shadow and clear empty lower-left area for text overlay, cinematic wide banner composition, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "Max 档 免费用一个月",
+      "line2": "支付宝福利社 28 日关窗",
+      "line3": "OpenClaw 今晚 23:59 收口",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_24.py --bg 公众号/素材/2026-12-24-ai-福利/bg_clean.png --out 公众号/素材/2026-12-24-ai-福利/cover.png --base 44 --baseline0 190 --left 36",
+    "self_check": "行字号 50/38/35 阶梯，右端 529/450/491，末行基线 286 不压胶囊(324)；三层均不复读标题"
+  },
+  "assets": [
+    {"file": "assets/devin_free_chatgpt.png", "source_page": "https://devin.ai/pricing", "source_level": "一手", "note": "Free with ChatGPT 卡片：$0 / No card needed / $200 Cloud credit for 30 days / Access to Devin Bots / Requires connected GitHub / Standard Linux machine / Use your ChatGPT plan，头条主图"},
+    {"file": "assets/devin_max_price.png", "source_page": "https://devin.ai/pricing", "source_level": "一手", "note": "Max 档 $200/月、4 并发与 Devin Bots，价值换算硬证据"},
+    {"file": "assets/tencent_openclaw.png", "source_page": "https://cloud.tencent.com/act/pro/datamigration", "source_level": "一手", "note": "当日复核：免费 1 个月 + 迁移成功续 3 个月 + 每日限量；活动页已显示本品已售罄"},
+    {"file": "assets/alipay_zhipu.png", "source_page": "https://aipay.alipay.com/ai-benefits", "source_level": "一手", "note": "智谱新客免费体验卡 2,000 体验积分/至多 6,000 万 Tokens、限未订阅用户、领取日起 7 个自然日"},
+    {"file": "assets/alipay_qwen.png", "source_page": "https://aipay.alipay.com/ai-benefits", "source_level": "一手", "note": "千问 AI Qwen4-Max 新人体验 100 万 Tokens、新注册阿里云用户"},
+    {"file": "assets/skydive_promo.png", "source_page": "https://news.qq.com/rain/a/20261219A07GSI00", "source_level": "二级（条款已回 help.openai.com/articles/20001753 一手逐字核验）", "note": "Skydive 节日试用每周 1 小时、至北京时间 2027-01-03 02:00；OpenAI 帮助中心对 headless 弹 Cloudflare 验证，改用权威媒体裁图"},
+    {"file": "assets/grok_double.png", "source_page": "https://www.163.com/dy/article/LERI032R05566SCS.html", "source_level": "二级（转述 @grok 官方 X 帖 x.com/grok/status/2135638709470892531）", "note": "Grok Bot 个人套餐每周额度翻倍至 2027-01-04"}
+  ],
+  "notes": {
+    "dedup": "covered.json 丢弃 3 条 14 天前旧项，upsert 本期 5 条，在册 41 条；近 7 天老面孔（Reducto、Claude 假期活动、豆包教师、国家超算、JetBrains、ZCode Start Plan、Kimi K3.2 Flash、Rime、Keenable 等）无变化全不收",
+    "expired": "Qoder Bot 1000 积分(12-17)、Qoder×Flova 200 积分(12-22)、Arena Direct Mode(12-22 02:00)、ZCode 周末 1 亿(12-21 09:00)、Ideogram Free 新注册免费档取消；千问办公黄龙岛 Token 自由岛订房入口未开放，今天领不了",
+    "value_conversion": "Devin $200 按 1 美元≈6.7 元粗算约 1340 元，等于官网 Max 档每月 200 美元、Pro 档 20 美元的 10 倍；支付宝蚂蚁 MaaS 卡面原价 20 元；腾讯云按官方日常价 90 元/月 × 4 个月约 360 元；Skydive 按官方 50 积分/分钟折 3000 积分/小时",
+    "image_check": "7 张全部 Playwright 公开页抓取并逐张 ViewImage 核图对位，未登录任何账号；预览长图 828x13898 切 5 片逐张核，无破图无裸星号"
+  },
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqvRw7KkX839vyAsdhZmR_mVSJfF8ZESk_rcSRtAv32hc"
+}
