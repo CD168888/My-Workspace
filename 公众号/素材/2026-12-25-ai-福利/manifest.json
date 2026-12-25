@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-25",
+  "column": "今日可领",
+  "title": "Deepgram 白送 200 美元，TRAE 今晚关窗",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-25T09:30:00+08:00",
+  "title_alternatives": [
+    {"type": "① 事件冲击型", "text": "TRAE 今晚 23:59 关窗，Deepgram 另送 200 美元", "note": "上期 12-24 为①须避开；TRAE 限免 12-22 发布，非 24h 真事件，①不成立"},
+    {"type": "④ 信息差型", "text": "别急着给语音转写充值，Deepgram 先送 200 美元", "note": "④于 12-23 刚用，按①→③→④顺位选③"},
+    {"type": "② 悬念反转型", "text": "三家语音转写送 350 美元，有一家不绑卡也不过期", "note": "正文第一段即解释，不适合作主钩子，且②为偶用型"}
+  ],
+  "digest": "另两家语音转写再送 150 美元，其中一家不过期，贤律助 85 次领到 1 月 10 日。",
+  "headline": "Deepgram Pay as you go 新账号 200 美元语音转写额度，免绑卡、不过期，约 43,000 分钟 / 700 多小时 Nova-3 转写，按 1 美元≈6.7 元折约 1340 元",
+  "item_count": 5,
+  "new_count": 5,
+  "changed_count": 0,
+  "fastest_deadline": "2026-12-25 23:59（TRAE 中国版 Kimi-K3.2-Flash 新用户限免，官方社区帖写 12-26 00:00，同一时点）",
+  "word_count_cn": 1170,
+  "cover": {
+    "style": "霓虹拼贴 · 脚本叠字（SOP 1.4）",
+    "bg": "keling1225.png（ImageGen aspect_ratio=21:9 直出 3104x1344，无水印；resize 1536x653 → bg_clean.png）",
+    "bg_prompt": "Cyberpunk tech background, dark navy #01082F, glowing circuit board traces, neon cyan #7FF2FA and warm orange #FF8A2B light streaks, 3D floating particles, a glossy 3D translucent audio waveform ribbon sculpture in upper left, a glowing hourglass and calendar icon in upper right, two or three subtle glass icon cards in middle right, deep shadow and clear empty lower-left area for text overlay, cinematic wide banner composition, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "700 小时转写",
+      "line2": "另两家语音再送 150 美元",
+      "line3": "贤律助 85 次领到 1 月 10 日",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_25.py --bg 公众号/素材/2026-12-25-ai-福利/bg_clean.png --out 公众号/素材/2026-12-25-ai-福利/cover.png --base 44 --baseline0 190 --left 36",
+    "self_check": "行字号 50/38/35 阶梯，右端 328/473/494，末行基线 286 不压胶囊(324)；三层均不复读标题"
+  },
+  "assets": [
+    {"file": "assets/deepgram_pricing.png", "source_page": "https://deepgram.com/pricing", "source_level": "一手", "note": "Pay as you go 档「Free $200 credit then pay-as-you-go」，头条主图"},
+    {"file": "assets/deepgram_faq.png", "source_page": "https://deepgram.com/pricing", "source_level": "一手", "note": "FAQ 展开原文：约 43,000 分钟、700 多小时 Nova-3 转写，不过期、免绑卡，价值换算硬证据"},
+    {"file": "assets/speechmatics_100.png", "source_page": "https://www.speechmatics.com/pricing", "source_level": "一手", "note": "Start free · $100 in credits 按钮及每小时费率表"},
+    {"file": "assets/trae_kimi.png", "source_page": "https://forum.trae.cn/t/topic/616490", "source_level": "一手", "note": "TRAE 官方中文社区帖：即日起至 2026.12.26 00:00 新注册用户免费体验 Kimi-K3.2-Flash"},
+    {"file": "assets/bestlvs.png", "source_page": "https://gpt.bestlvs.com/#/", "source_level": "一手", "note": "贤律助官网：领取 85 次免费体验额度，30 天有效，活动时间 2026.12.25-2027.1.10"},
+    {"file": "assets/assemblyai_free.png", "source_page": "https://www.assemblyai.com/docs/billing-and-pricing", "source_level": "一手", "note": "New accounts receive $50 in free credits ... Credits do not expire，LLM Gateway 不含"}
+  ],
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqgTpPQ_brGRWbG8kaHGZSflbxNs0aS7etKbSnHBa8HRc",
+  "notes": {
+    "dedup": "covered.json 丢弃 1 条 14 天前旧项，upsert 本期 5 条，在册 45 条；近 7 天老面孔无变化全不收",
+    "expired": "腾讯云 OpenClaw 免费迁云 2026-12-24 23:59 关窗；智谱 GLM-5.3-Flash Coding Plan 抵扣系数减半 2026-12-24 结束；腾讯云 CloudBase 12-24 起收紧 10 亿 Token 适用范围、12-25 0 时起平台版环境收管理费，进「别白跑」",
+    "rejected": "RouterHub DeepSeek V4.1 Flash Abliterated 免费到 12-25 仅在三级聚合页写明确切截止、官方页 FAQ 折叠未坐实，按拿不准按过期处理不收；Trend0x 邀新得 Lite 属 AI 交易工具且需拉人，受众与价值均弱，弃；Kimi 取消老套餐周额度限制属订阅内加量非免费额度，弃；上海 OPC 词元补贴属政府补贴，按栏目范围不收",
+    "deai": "真加载 jiangai，前置 CT（句数 80、方差 232.1 健康、显性逻辑词 0、僵尸动词 0、虚词 0.84%、第一人称 3）后五层爆破；第 4 节数值与引文重构整体禁用，字数 1170→1170 只减不增；注入自我否定修正「我起初以为又要绑卡，翻到 FAQ 才改了主意」；拆长段至手机 ≤3 行",
+    "assets_note": "6 张全部 Playwright 公开页抓取并逐张 ViewImage 核图对位，未登录任何账号"
+  }
+}
