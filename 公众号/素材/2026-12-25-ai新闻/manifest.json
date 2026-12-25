@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-25",
+ "column": "每日AI新闻",
+ "assets": [
+  {
+   "file": "01.jpg",
+   "caption": "OpenAI《献给另一台机器的十四行诗》报告封面",
+   "source_page": "https://www.cls.cn/detail/2572082",
+   "size": [
+    1335,
+    999
+   ]
+  },
+  {
+   "file": "02.jpg",
+   "caption": "OpenAI 报告配图：仙鹤与中式婚服角色",
+   "source_page": "https://www.cls.cn/detail/2572082",
+   "size": [
+    954,
+    525
+   ]
+  },
+  {
+   "file": "03.jpg",
+   "caption": "17 个智能体 80 分钟编出的 626 词条中英词典截图",
+   "source_page": "https://www.cls.cn/detail/2572082",
+   "size": [
+    1090,
+    467
+   ]
+  },
+  {
+   "file": "04.jpg",
+   "caption": "智能体训练的「女儿」小模型交互界面",
+   "source_page": "https://tech.ifeng.com/c/8z6vlnv3JLv",
+   "size": [
+    1080,
+    563
+   ]
+  },
+  {
+   "file": "05.jpg",
+   "caption": "《湖之心》3D 多人游戏婚礼现场截图",
+   "source_page": "https://www.cls.cn/detail/2572082",
+   "size": [
+    996,
+    586
+   ]
+  },
+  {
+   "file": "06.jpg",
+   "caption": "Hy4.1 flash 与 DeepSeek V4.1 Flash 官方基准对比图",
+   "source_page": "https://news.qq.com/rain/a/20261224A0A1R500",
+   "size": [
+    960,
+    638
+   ]
+  },
+  {
+   "file": "07.jpg",
+   "caption": "Hy4.1 flash 前端生成能力案例：Three.js 3D 天坛",
+   "source_page": "https://news.qq.com/rain/a/20261224A0A1R500",
+   "size": [
+    1060,
+    597
+   ]
+  },
+  {
+   "file": "08.jpg",
+   "caption": "Figure The Loop 400 台 Figure 03 洗碗工位实拍",
+   "source_page": "https://www.163.com/dy/article/LETEVJDJ05198CJN.html",
+   "size": [
+    400,
+    225
+   ]
+  }
+ ],
+ "sources_checked": [
+  {
+   "url": "https://www.cls.cn/detail/2572082",
+   "container": "body(fallback)",
+   "kept": 6,
+   "note": "标题与目标一致，6 张均为 OpenAI 报告一手图"
+  },
+  {
+   "url": "https://tech.ifeng.com/c/8z6vlnv3JLv",
+   "container": "index_content_HAXFU",
+   "kept": 1,
+   "note": "二维码与概念插画剔除，留「女儿」模型界面"
+  },
+  {
+   "url": "https://news.qq.com/rain/a/20261224A0A1R500",
+   "container": "content",
+   "kept": 2,
+   "note": "万益蓝广告剔除"
+  },
+  {
+   "url": "https://www.163.com/dy/article/LETEVJDJ05198CJN.html",
+   "container": "post_content",
+   "kept": 1,
+   "note": "降门槛后拿到 Figure 03 洗碗工位 GIF，转真 JPEG；股票表剔除"
+  },
+  {
+   "url": "https://finance.sina.com.cn/stock/t/2026-12-24/doc-inkffnea7475431.shtml",
+   "container": "main-content w1240",
+   "kept": 0,
+   "note": "11 张全是理财广告与黑猫投诉，整批剔除"
+  },
+  {
+   "url": "https://www.jiemian.com/article/15483606.html",
+   "container": "content",
+   "kept": 0,
+   "note": "仅 ETF 行情图与成分股表，剔除"
+  },
+  {
+   "url": "https://www.sohu.com/a/1119451102_455313",
+   "container": "area clearfix",
+   "kept": 0,
+   "note": "正文 0 图"
+  }
+ ],
+ "title": "17 个 AI 办完中式婚礼，今天这 3 条动态别只看热闹",
+ "digest": "叫停那场婚礼的不是 AI 写诗，是员工私接的网线；国产开源与机器人数据飞轮，也各有前提。",
+ "title_type": "⑥ 极简清单型",
+ "title_generated_at": "2026-12-25T08:20:00+08:00",
+ "title_candidates": [
+  "① 事件冲击型：17 个 AI 办完中式婚礼，OpenAI 把安全论证改成硬门槛",
+  "④ 信息差型：别把 17 个 AI 的婚礼当觉醒，叫停它的是一根网线",
+  "⑥ 极简清单型：17 个 AI 办完中式婚礼，今天这 3 条动态别只看热闹（选用）"
+ ],
+ "word_count_han": 1422,
+ "image_count": 8,
+ "cover": {
+  "style": "霓虹拼贴",
+  "bg": "ai_news_1225_bg.png (ImageGen 21:9 2K, 3104x1344, 无水印)",
+  "copy": ["叫停婚礼的 是一根网线", "41 次暂停 33 次监控失效", "400 台机器人 每 5 分钟复盘"],
+  "pill": ["私接外网", "监控失效", "看验收单"],
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-25-ai新闻/ai_news_1225_bg.png --out 公众号/素材/2026-12-25-ai新闻/cover_ai_news.png --base 44 --baseline0 168 --left 36",
+  "self_check": "44/38/35 阶梯 1.00/0.864/0.795，末行基线 260 不压胶囊上沿 324"
+ },
+ "deai": "jiangai 真加载：前置CT 1423汉字/55句/最长50/方差119.1/红线「最」4「第一」2/12字重复1；五层爆破并遵守两条覆盖（禁用第4节数值重构、字数只减不增 1423→1422）；终稿最长57/方差138.1/显性逻辑词0/12字重复0/红线词0/第一人称6/认知摩擦6",
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEquGPfmGWEAc2rgym-taID8XrtLbmpqtmVHPC6V9vr633",
+ "updated_at": "2026-12-25T08:28:00+08:00"
+}

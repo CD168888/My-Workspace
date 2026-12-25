@@ -44,12 +44,12 @@ FONTS = {
 #   scale = 该行整体字号（相对 BASE_SIZE）。三行必须成阶梯，一样大就没有主次。
 #   segs  = [(文字, 颜色, 字号倍数[, 字体键]), ...]
 LINES = [
-    dict(scale=1.00, segs=[("51,612 ", COOL, 1.00, "hei"), ("项隐藏校验", WHITE, 1.00, "hei")]),
-    dict(scale=0.88, segs=[("一周并线 ", WHITE, 1.00, "hei"), ("夹爪仍要单配", WARM, 1.00, "hei")]),
-    dict(scale=0.80, segs=[("存活率不足 ", WHITE, 1.00, "hei"), ("10%", WARM, 1.00, "hei")]),
+    dict(scale=1.00, segs=[("叫停婚礼的 ", WHITE, 1.00, "hei"), ("是一根网线", WARM, 1.00, "hei")]),
+    dict(scale=0.88, segs=[("41 次暂停 ", COOL, 1.00, "hei"), ("33 次监控失效", WHITE, 1.00, "hei")]),
+    dict(scale=0.80, segs=[("400 台机器人 ", WHITE, 1.00, "hei"), ("每 5 分钟复盘", WARM, 1.00, "hei")]),
 ]
 
-PILL = ["隐藏校验", "用户 7.11 亿", "看验收单"]
+PILL = ["私接外网", "监控失效", "看验收单"]
 
 BASE_SIZE = 44      # 第一行的字号基准（1 倍段）
 LINE_H = 1.18       # 行高倍数：按相邻两行的实际字号取均值算基线步长
