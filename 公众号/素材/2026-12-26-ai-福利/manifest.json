@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-26",
+  "column": "今日可领",
+  "title": "别充编程套餐，ZCode 27 日零点送 1 亿 Token",
+  "title_type": "④ 信息差型",
+  "title_generated_at": "2026-12-26T23:56:00+08:00",
+  "title_alternatives": [
+    {"type": "① 事件冲击型", "text": "Codex 明早二次重置，ZCode 27 日再放 1 亿 Token", "note": "12-26 官宣二次重置属 24h 真事件，但标题锚点不在本期最大羊毛 ZCode 礼包首轮信息上，未选"},
+    {"type": "③ 紧迫提醒型", "text": "WorkBuddy 限免今天收口，ZCode 27 日零点放 1 亿", "note": "上期 12-25 为③禁止同型，且 WorkBuddy 只覆盖国际版、受众窄于头条"},
+    {"type": "② 悬念反转型", "text": "ZCode 礼包领了不切 Start Plan，一分 Token 都用不上", "note": "正文第一段须解释，属偶用型，近四周④更干净"}
+  ],
+  "digest": "WorkBuddy 今天收口，Sybil 全模型免到元旦，Perplexity 送付费用户 10 万积分。",
+  "headline": "智谱 ZCode GLM-5.4 圣诞 Token 礼包：每账号 1 亿 Token，第二轮北京时间 2026-12-27 00:00 开领，额度 2026-12-28 09:00 失效；相当于 Start Plan 12.5 天免费额度、整份 5 天体验包的 2.5 倍",
+  "item_count": 5,
+  "new_count": 5,
+  "changed_count": 0,
+  "fastest_deadline": "2026-12-26（WorkBuddy 国际版 Kimi-K3.2-Flash 0 积分限免最后一天，官方未写具体时刻）",
+  "word_count_cn": 1365,
+  "cover": {
+    "style": "霓虹拼贴 · 脚本叠字（SOP 1.4）",
+    "bg": "keling1226.png（ImageGen aspect_ratio=21:9 直出 3104x1344，无水印；resize 1536x653 → bg_clean.png）",
+    "bg_prompt": "Cyberpunk tech background banner, dark navy #01082F, glowing circuit board traces, neon cyan #7FF2FA and warm orange #FF8A2B light streaks, 3D floating particles, a glossy 3D extruded translucent gift box sculpture in upper left, a glowing hourglass and calendar icon in upper right, subtle glass icon cards in middle right, cinematic wide banner composition with generous dark empty area in lower left for text overlay, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "1000 美元 编程积分",
+      "line2": "Sybil 全模型免到元旦",
+      "line3": "WorkBuddy 今天收口",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_26.py --bg 公众号/素材/2026-12-26-ai-福利/bg_clean.png --out 公众号/素材/2026-12-26-ai-福利/cover.png --base 42 --baseline0 190 --left 36",
+    "self_check": "行字号 48/36/33 阶梯，右端 455/392/385，末行基线 281 不压胶囊(324)；三层均不复读标题"
+  },
+  "assets": [
+    {"file": "assets/zcode_gift.png", "source_page": "https://www.163.com/dy/article/LF1A7C910511B8LM.html", "source_level": "一手（内嵌 @zcode_ai 官方 X 帖与海报）+ 权威媒体原文 IT之家", "note": "官方原文 100M tokens per claim、两轮 UTC 时间、使用窗口，头条主图"},
+    {"file": "assets/zcode_start.png", "source_page": "https://zcode.z.ai/cn/docs/configuration", "source_level": "一手", "note": "Start Plan 5 天每天 800 万 token（GLM-5.4 300 万/GLM-5.3-Flash 500 万）与套餐标价 118/538/1078 元起，价值换算硬证据"},
+    {"file": "assets/workbuddy_kimi.png", "source_page": "https://vpslu.com/yangmao/workbuddy-kimi-k32-flash-free-dec26.html", "source_level": "二手整理页内嵌 @WorkBuddy_AI 官方海报，条款已按 HKET 逐字引用的官方 X 帖复核", "note": "WorkBuddy 国际版 · 0 积分，12月23日-12月26日 · 1M 上下文"},
+    {"file": "assets/codex_reset.png", "source_page": "https://m.ithome.com/html/1047771.htm", "source_level": "一手（内嵌 @thsottiaux 官方 X 帖）+ 权威媒体原文", "note": "Second reset landing tomorrow by 4pm PST / 北京时间 12-27 08:00 前"},
+    {"file": "assets/sybil_pricing.png", "source_page": "https://sybil.com/pricing", "source_level": "一手", "note": "Usage is free until January 1, 2027 at 9:00 AM Pacific Time；Starter 20 美元/月含 60 美元用量"},
+    {"file": "assets/perplexity_1000.png", "source_page": "https://finance.sina.com.cn/stock/t/2026-12-25/doc-inkfknhx6338032.shtml", "source_level": "权威媒体原文（新浪财经转载 IT之家，引 @AravindSrinivas 官方 X 帖）+ 官方博客核资格", "note": "10 万点额外额度约 1000 美元≈6689 元，2027-01-02 到期，独立于常规套餐"}
+  ],
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqpFo0XC7OZiIWUGX3JI4NQXU_82reL54GCbRcevwKkfN",
+  "notes": {
+    "dedup": "covered.json 丢弃 14 天前旧项 0 条，upsert 本期 5 条，在册 50 条；近 7 天老面孔无变化全不收（支付宝 AI 福利社 12-28 关窗虽临期但 12-24 已收且无变化，未回炉）",
+    "expired": "TRAE 中国版 Kimi-K3.2-Flash 0.00x（12-25 23:59）、Claude 付费套餐手动重置卡（12-25 15:59 北京）、智谱 GLM-5.3-Flash Coding Plan 抵扣系数减半（12-24）、腾讯云 OpenClaw 免费迁云（12-24 23:59）",
+    "rejected": "aiquota.de 12-26 新增的大量公益中转站（AgentRouter/AnyRouter/Conduit/老马API/DAEX 等）无稳定一手条款或属高风险中转，弃；Google Antigravity 圣诞帽重置与云端 Agent 免费版因官方 release-notes 页面 404、资格口径在文档与官宣间打架，未进正文；微信小程序二期与 TokenHub 等近 7 天已覆盖无变化不收",
+    "deai": "真加载 jiangai，前置 CT（句数 48→63、方差 922.2→333.4 健康、显性逻辑词 1、僵尸动词 0、虚词 0.70%、第一人称 4）后五层爆破；第 4 节数值与引文重构整体禁用，字数 1374→1365 只减不增；注入自我修正「我起初把两轮当成两份 1 亿」与段首变异，拆 16 处超 60 字符长段；skill 日志未写稿",
+    "assets_note": "6 张全部公开页抓取并逐张 ViewImage 核图对位，未登录任何账号；preview 828x12376 切 4 片核对，6 图全显示、无破图无裸星号、段落均≤3 行、文末尾注正常"
+  }
+}
