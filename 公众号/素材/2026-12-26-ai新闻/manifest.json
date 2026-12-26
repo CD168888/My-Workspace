@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-26",
+ "column": "每日AI新闻",
+ "assets": [
+  {
+   "file": "01.jpg",
+   "caption": "人形机器人在展馆打乒乓球的现场实拍",
+   "source_page": "https://www.thepaper.cn/newsDetail_forward_34793333",
+   "size": [
+    1035,
+    582
+   ]
+  },
+  {
+   "file": "02.jpg",
+   "caption": "nano-code2video 拉力赛雨中驾驶舱 3D 场景",
+   "source_page": "https://nanolize.github.io/nanolize-rally/",
+   "size": [
+    1280,
+    1440
+   ]
+  },
+  {
+   "file": "03.jpg",
+   "caption": "nano-code2video 雨刮清除挡风玻璃泥水的前视画面",
+   "source_page": "https://nanolize.github.io/nanolize-rally/",
+   "size": [
+    1280,
+    1440
+   ]
+  },
+  {
+   "file": "04.jpg",
+   "caption": "Yukang Chen 开源公告 X 原帖与左右画面对比",
+   "source_page": "https://www.163.com/dy/article/LF2E7GV10511B8LM.html",
+   "size": [
+    660,
+    1637
+   ]
+  },
+  {
+   "file": "05.jpg",
+   "caption": "3DGameAgentBench 官方榜单与 65 款 3D 游戏概览",
+   "source_page": "https://3dgameagentbench.github.io/",
+   "size": [
+    2400,
+    1254
+   ]
+  },
+  {
+   "file": "06.jpg",
+   "caption": "Token 词元概念配图",
+   "source_page": "https://www.thepaper.cn/newsDetail_forward_34793333",
+   "size": [
+    1035,
+    582
+   ]
+  },
+  {
+   "file": "07.jpg",
+   "caption": "闲鱼 2026 上半年 AI 服务黑马赛道订单增幅表",
+   "source_page": "https://www.163.com/dy/article/LDN20MIK05340TH8.html",
+   "size": [
+    660,
+    549
+   ]
+  },
+  {
+   "file": "08.jpg",
+   "caption": "闲鱼 2026 上半年 AI 服务订单分类占比图",
+   "source_page": "https://www.163.com/dy/article/LDN20MIK05340TH8.html",
+   "size": [
+    660,
+    601
+   ]
+  }
+ ],
+ "sources_checked": [
+  {
+   "url": "https://www.thepaper.cn/newsDetail_forward_34793333",
+   "container": "affixfixed",
+   "kept": 2,
+   "note": "保留机器人乒乓球现场实拍与 Token 概念图；logo/教室/领导合影/二维码剔除"
+  },
+  {
+   "url": "https://nanolize.github.io/nanolize-rally/",
+   "container": "shell",
+   "kept": 2,
+   "note": "官方拉力赛雨中场景 001/002；其余火箭/手表/面条/黑洞等演示图剔除"
+  },
+  {
+   "url": "https://www.163.com/dy/article/LF2E7GV10511B8LM.html",
+   "container": "post_content",
+   "kept": 1,
+   "note": "Yukang Chen 开源 X 原帖含 515 智能体与 4518.60 美元；vivo 广告剔除"
+  },
+  {
+   "url": "https://3dgameagentbench.github.io/",
+   "container": "main",
+   "kept": 1,
+   "note": "官方项目页榜单与游戏概览；二维码剔除"
+  },
+  {
+   "url": "https://www.163.com/dy/article/LDN20MIK05340TH8.html",
+   "container": "post_content",
+   "kept": 2,
+   "note": "闲鱼订单分类占比与增幅表；喜报/聊天截图/二维码/vivo 广告剔除"
+  },
+  {
+   "url": "https://ysxw.cctv.cn/article.html?toc_style_id=feeds_default&t=1798277723508&item_id=12980618387091913626&channelId=1215",
+   "container": "detail-page-container",
+   "kept": 0,
+   "note": "仅栏目标志与年画装饰，剔除"
+  },
+  {
+   "url": "https://tech.huanqiu.com/article/4UaAVPmKh8V",
+   "container": "body(fallback)",
+   "kept": 0,
+   "note": "正文容器未命中，0 张"
+  },
+  {
+   "url": "https://www.cls.cn/detail/2573468",
+   "container": "body(fallback)",
+   "kept": 0,
+   "note": "2 张均为 VIP 广告与客服二维码，剔除"
+  },
+  {
+   "url": "https://www.toutiao.com/article/7723380857796313650/?channel=&wid=1798272901420",
+   "container": "article-content",
+   "kept": 0,
+   "note": "仅 1 张 13KB 小图，剔除"
+  }
+ ],
+ "title": "别急着把 10 万台当落地，人形机器人九成出货得先拆账",
+ "digest": "赛迪称上半年整机超400款、产量超4万台；IDC口径里展示与数采仍占69%，程楠把算经济账推到2027年。",
+ "title_type": "④ 信息差型",
+ "title_generated_at": "2026-12-26T23:53:31+08:00",
+ "cover": {
+  "style": "霓虹拼贴",
+  "bg": "ai_news_1226_bg.png",
+  "file": "cover_ai_news.png",
+  "copy": [
+   "10 万台产量 九成出货",
+   "近七成 还在展示与数采",
+   "2027 年 才算经济账"
+  ],
+  "pill": [
+   "九成出货",
+   "69% 展示数采",
+   "看验收单"
+  ],
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-26-ai新闻/ai_news_1226_bg.png --out 公众号/素材/2026-12-26-ai新闻/cover_ai_news.png --base 44 --baseline0 168 --left 36",
+  "note": "ImageGen 21:9 2K 3104x1344 无水印，三行阶梯 44/38/35，末行基线 260 不压胶囊 324"
+ },
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqqc6buvtdSGFA6c1-woQ3akQxEscPwBO-kVrozbgc21X",
+ "updated_at": "2026-12-26T23:53:31+08:00"
+}
