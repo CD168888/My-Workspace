@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-27",
+ "column": "每日AI新闻",
+ "assets": [
+  {
+   "file": "assets/n1_1.jpg",
+   "source_url": "https://www.ithome.com/1/047/889.htm",
+   "caption": "IT之家 Ling-3.3-flash 架构图",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/n1_2.jpg",
+   "source_url": "https://www.ithome.com/1/047/889.htm",
+   "caption": "IT之家 Ling-3.3-flash 评测对照表",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/n2_1.jpg",
+   "source_url": "https://news.qq.com/rain/a/20261222A0B8J500",
+   "caption": "ProgramBench Pro 官方主视觉（69.1）",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/n2_2.jpg",
+   "source_url": "https://news.qq.com/rain/a/20261222A0B8J500",
+   "caption": "ProgramBench Pro 11 模型 21 配置主榜成绩表",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/n2_3.jpg",
+   "source_url": "https://news.qq.com/rain/a/20261222A0B8J500",
+   "caption": "ProgramBench Pro 自测通过率与耗时分布图",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/n3_1.jpg",
+   "source_url": "https://news.qq.com/rain/a/20261226A0FMGK00",
+   "caption": "新华社：柳州第 5000 台工业人形机器人下线现场 Walker S3 方阵",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/n4_1.jpg",
+   "source_url": "https://zhidx.com/p/624167.html",
+   "caption": "DeepSeek 官方更新日志 2026-12-25 截图",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/n4_2.jpg",
+   "source_url": "https://zhidx.com/p/624167.html",
+   "caption": "DeepSeek Search & Fetch API 价格表（5 元/千次）",
+   "real_format": "JPEG"
+  }
+ ],
+ "cover": {
+  "style": "霓虹拼贴（SOP 1.4 路径 A）",
+  "bg": "cover_bg_1227.png",
+  "bg_source": "ImageGen 21:9 2K, 3104x1344, no watermark",
+  "copy": [
+   "41 分 开源第二",
+   "发布当天 适配真武",
+   "自测 97.2% 实考 46 分"
+  ],
+  "pill": [
+   "41 分口径",
+   "97.2% 自测",
+   "看验收单"
+  ],
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-27-ai新闻/cover_bg_1227.png --out 公众号/素材/2026-12-27-ai新闻/cover_ai_news.png --base 44 --baseline0 168 --left 36",
+  "file": "cover_ai_news.png"
+ },
+ "title": "蚂蚁百灵今天开源 41 分模型，换模型前先核口径",
+ "title_type": "③ 紧迫提醒型",
+ "title_generated_at": "2026-12-27T08:12:00+08:00",
+ "digest": "560B 总参数、25B 激活，发布当天适配平头哥真武芯片；另附自测 97.2% 实考 46 分的黑盒榜。",
+ "word_count_han": 1380,
+ "image_count": 8,
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqsvTleyhFqF9HMtSw1mGE153nuiD2O77N0L4LPC9YEbR",
+ "updated_at": "2026-12-27T08:22:49+08:00"
+}
