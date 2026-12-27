@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-27",
+  "column": "今日可领",
+  "title": "Hy4.1 flash 免到 1/31，ZCode 明早清零",
+  "title_type": "① 事件冲击型",
+  "title_generated_at": "2026-12-27T10:40:00+08:00",
+  "title_alternatives": [
+    {
+      "type": "③ 紧迫提醒型",
+      "text": "ZCode 礼包明早 9 点清零，Hy4.1 免费还剩 35 天",
+      "note": "上上期 12-25 为③、12-26 为④，③刚用过一轮；且主锚点落在 ZCode 而非本期最大羊毛"
+    },
+    {
+      "type": "④ 信息差型",
+      "text": "别冲 Hy4 flash，换 Hy4.1 免费用到 1 月 31 日",
+      "note": "与上期 12-26 同为④，禁止相邻同型，未选"
+    },
+    {
+      "type": "② 悬念反转型",
+      "text": "客户端写着 0.00x，Hy4.1 这笔账得算两遍",
+      "note": "属偶用型，钩子偏弱，且资讯密度高的日子读者要的是型号+日期"
+    }
+  ],
+  "digest": "WorkBuddy 0.00x 不扣积分，限免到 1 月 31 日，还剩 35 天，另送 41 份 888 积分。",
+  "headline": "WorkBuddy 首发接入 Hy4.1 flash，个人版/企业版同步限免至 2027-01-31 23:59，客户端倍率 0.00x；配套 41 位各 888 混元专属积分抽奖；原 Hy4 flash 同日下线",
+  "item_count": 5,
+  "new_count": 4,
+  "changed_count": 1,
+  "fastest_deadline": "2026-12-28 09:00（智谱 ZCode 1 亿 GLM-5.4 Token 第二轮，北京，剩约 1 天）",
+  "word_count_cn": 1472,
+  "cover": {
+    "style": "霓虹拼贴 · 脚本叠字（SOP 1.4）",
+    "bg": "keling1227_b.png（ImageGen aspect_ratio=21:9 直出 3104x1344，无水印；resize 1536x653 → bg_clean.png）",
+    "bg_prompt": "Cyberpunk tech background banner, dark navy #01082F, glowing circuit board traces, neon cyan #7FF2FA and warm orange #FF8A2B light streaks, 3D floating particles, the left half of the frame is completely empty deep navy space with only faint circuit lines, on the right side: a glossy translucent 3D frosted-glass hourglass with glowing amber sand, a glowing neon calendar icon, and translucent glass checklist cards with check marks, objects concentrated in the right third of the frame, cinematic wide banner composition, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "Hy4.1 免费 35 天",
+      "line2": "41 份 888 积分可抽",
+      "line3": "个人版、企业版同步",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_27.py --bg 公众号/素材/2026-12-27-ai-福利/bg_clean.png --out 公众号/素材/2026-12-27-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "self_check": "行字号 46/35/32 阶梯，右端 387/363/324，末行基线 255 不压胶囊(324)；副标写标题没给的 41 份 888 抽奖、第三行写适用范围，均不复读标题；底图首张（沙漏在左）压字，弃用改用第二张"
+  },
+  "assets": [
+    {
+      "file": "assets/workbuddy_hy41.png",
+      "source_page": "https://cloud.tencent.com/developer/article/2820324",
+      "source_level": "一手（官方发布稿）",
+      "note": "2026-12-24 发布、限免至 2027-01-31、客户端卡片「每日赠送免费额度，订阅用户享更高配额」、Hy4 flash 同日下线，头条主图"
+    },
+    {
+      "file": "assets/workbuddy_bonus.png",
+      "source_page": "https://cloud.tencent.com/developer/article/2820324",
+      "source_level": "一手",
+      "note": "配套活动段：41 位各得 888 混元专属积分，截止 2027-01-31 23:59"
+    },
+    {
+      "file": "assets/zcode_round2.png",
+      "source_page": "https://www.ithome.com/1/047/736.htm",
+      "source_level": "一手（官方 X 帖）+ 权威媒体原文",
+      "note": "Round 1 Dec 25 13:00 UTC / Round 2 Dec 26 16:00 UTC / 使用窗口至 Dec 28 01:00 UTC"
+    },
+    {
+      "file": "assets/trae_deadline.png",
+      "source_page": "https://forum.trae.cn/t/topic/613705",
+      "source_level": "一手",
+      "note": "原文：即日起至 12 月 30 日，全量用户 5 折、会员 2.5 折"
+    },
+    {
+      "file": "assets/gemini_flash_price.png",
+      "source_page": "https://ai.google.dev/gemini-api/docs/pricing",
+      "source_level": "一手（官方定价页）",
+      "note": "3.8 Flash 输入 $0.75 through December 31, 2026 → $1.50 starting January 1, 2027；输出 $3.75 → $7.50；缓存 $0.075 → $0.15"
+    },
+    {
+      "file": "assets/sakana_credits.png",
+      "source_page": "https://sakana.ai/code/",
+      "source_level": "一手（官网产品页 About the launch credits）",
+      "note": "$10 in credits / Until January 31, 2027 / First 5,000 accounts + Conditions 第一条原文"
+    }
+  ],
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqhhovbGjE1IgYUDZaEIR8dzqGUkZDF55dYoIlXvkwR2W",
+  "notes": {
+    "dedup": "covered.json 丢弃 14 天前旧项 0 条（最早条目 first_seen 2026-12-15），upsert 本期 5 条，在册 54 条；近 7 天已覆盖且无变化的老面孔全不收（Claude 免费版翻倍、Kimi 全端免费、Devin with ChatGPT、Jacq、Grok Bot、AssemblyAI、Speechmatics、支付宝 AI 福利社 12-28 关窗、OpenAI Codex 二次重置等）",
+    "expired": "NanoGPT GLM 5.4 Uncensored(Free)（12-26 上架，官方称约一天）、WorkBuddy 国际版 Kimi-K3.2-Flash（12-26 收官）、Claude 付费号手动重置卡（12-25 15:59 作废）、智谱 GLM-5.3-Flash 抵扣减半（12-24 结束）、腾讯云 OpenClaw 免费服务器（12-24 23:59 关窗）",
+    "rejected": "阿里/腾讯等算力券与政府补贴类活动、网盘/剪映/办公软件周边会员一律不收；二手整理页里无官方条款的聚合站活动未采用；TRAE 早期一张论坛截图与官方社区帖口径不一致（论坛帖写 12-22 结束），以官方社区帖 12-30 为准，旧图已删",
+    "deai": "真加载 jiangai：前置 CT（句 79、平均句长 17.5、最长 38、显性逻辑词 0、僵尸动词 0）→ 五层爆破（段首变异、长句拆短、冒号/破折号承接、注入第一人称判断「我打算隔几天翻一次积分消耗明细」与口语「别碰」「争那 41 个名额」）；第 4 节数值与引文重构整体禁用，数字/日期/条款原文一字未动；字数 1474→1472 只减不增，仍落在 800-1500；skill 日志未写进稿",
+    "assets_note": "6 张全部公开页抓取、未登录任何账号，逐张 ViewImage 核图；preview.png 828x10736 切 4 片核对：6 图全显示、无破图、段落均 ≤3 行、标题与小标题层级正常、文末尾注正常"
+  }
+}
