@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-28",
+ "column": "每日AI新闻",
+ "assets": [
+  {
+   "file": "assets/01.jpg",
+   "source_url": "https://news.qq.com/rain/a/20261228A0463W00",
+   "caption": "Mistral 官方主视觉（Vibe 事件）",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/02.jpg",
+   "source_url": "https://www.ithome.com/1/048/042.htm",
+   "caption": "IT之家转引 Varun Mohan 宣布 Antigravity 云端部署的 X 帖",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/03.jpg",
+   "source_url": "https://www.onlinedown.net/article/10052198.htm",
+   "caption": "Antigravity 官方部署文档页（Deploy and host apps）",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/04.jpg",
+   "source_url": "https://www.onlinedown.net/article/10052198.htm",
+   "caption": "Starter Tier 与标准计费项目对照卡",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/05.jpg",
+   "source_url": "https://www.onlinedown.net/article/10052198.htm",
+   "caption": "Antigravity Apps 侧栏面板与部署界面",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/06.jpg",
+   "source_url": "https://hub.baai.ac.cn/view/61155",
+   "caption": "Google DeepMind 官方博客题图：Dedicated cryptanalysis safeguards for Gemini",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/07.jpg",
+   "source_url": "https://world.people.com.cn/n1/2026/1228/c1002-40858736.html",
+   "caption": "人民日报一线探访：宇树 G1-D 在法国诺瓦瑞斯汽车工厂作业现场",
+   "real_format": "JPEG"
+  },
+  {
+   "file": "assets/08.jpg",
+   "source_url": "https://www.163.com/dy/article/LF6Q2F2N0512B07B.html",
+   "caption": "每日经济新闻：多家企业推进人形机器人商业化时间表（摩根士丹利研报）",
+   "real_format": "JPEG"
+  }
+ ],
+ "cover": {
+  "style": "霓虹拼贴（SOP 1.4 路径 A）",
+  "bg": "cover_bg_1228.png",
+  "bg_source": "ImageGen 21:9 2K, 3104x1344, no watermark",
+  "copy": [
+   "GitHub 令牌 陪代码进沙盒",
+   "50 天 之后才通知客户",
+   "免费 10 个应用 先看账号档位"
+  ],
+  "pill": [
+   "凭据轮换",
+   "10 个名额",
+   "看验收单"
+  ],
+  "render": "python 公众号/脚本/cover_neon.py --bg 公众号/素材/2026-12-28-ai新闻/cover_bg_1228.png --out 公众号/素材/2026-12-28-ai新闻/cover_ai_news.png --base 44 --baseline0 168 --left 36",
+  "file": "cover_ai_news.png"
+ },
+ "title": "Mistral 11 月沙盒遭入侵，50 天后才通知客户",
+ "title_type": "① 事件冲击型",
+ "title_generated_at": "2026-12-28T08:30:00+08:00",
+ "digest": "Vibe Code 云端工作区可能暴露 GitHub 令牌与 API 密钥；同日谷歌放开免费部署并收紧密码学红线。",
+ "word_count_han": 1329,
+ "image_count": 8,
+ "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqjA01vO_3H9N-JRtZja4q5p2DEz99o74y58ElGn-TA_b",
+ "updated_at": "2026-12-28T08:23:59+08:00"
+}
