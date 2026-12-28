@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-28",
+  "column": "今日可领",
+  "title": "Inception 1 亿 Tokens 只剩今天，明起停服",
+  "title_type": "③ 紧迫提醒型",
+  "title_generated_at": "2026-12-28T09:14:52+08:00",
+  "title_alternatives": [
+    {
+      "type": "① 事件冲击型",
+      "text": "Inception 1 亿 Tokens 今天清零，明起停服",
+      "note": "与上一期 12-27 同为①，相邻两期禁止同型，未选"
+    },
+    {
+      "type": "④ 信息差型",
+      "text": "别急着买 Token，Inception 1 亿额度今天到期",
+      "note": "「别急着买」属强劝退钩子，正文没有对应充值套餐对比支撑，且信息密度不如③，未选"
+    }
+  ],
+  "digest": "Mercury 3 半价折合约 117 元，另有 5 条新发或有变；Google 学生优惠 12 月 31 日截止。",
+  "headline": "Inception Labs 新账号一次性 1 亿 Mercury 免费 Tokens，官方停服页写死 2026-12-28 关停 API 与控制台数据，按 Mercury 3 发布期半价（输入 $0.10/输出 $0.35 每百万 Tokens）与 1 美元≈6.7 元测算，七成输入三成输出约值 117 元，今日为最后一天",
+  "item_count": 6,
+  "new_count": 5,
+  "changed_count": 1,
+  "fastest_deadline": "2026-12-28（Inception Labs 1 亿 Mercury 免费 Tokens，API 关停，剩 0 天）",
+  "word_count_cn": 1215,
+  "cover": {
+    "style": "霓虹拼贴 · 脚本叠字（SOP 1.4）",
+    "bg": "keling1228_bg.png（ImageGen aspect_ratio=21:9 直出 3104x1344，无水印；裁切重采样 1536x653 → bg_clean.png）",
+    "bg_prompt": "Cyberpunk tech background banner, dark navy #01082F, glowing circuit board traces, neon cyan #7FF2FA and warm orange #FF8A2B light streaks, 3D floating particles, the left half of the frame is completely empty deep navy space with only faint circuit lines, on the right side: a glossy translucent 3D frosted-glass hourglass with glowing amber sand, a glowing neon calendar icon, and translucent glass checklist cards with check marks, objects concentrated in the right third of the frame, cinematic wide banner composition, no text, no letters, no numbers, no logos, no colored blocks or bars",
+    "copy": {
+      "line1": "1 亿 Tokens 今天清零",
+      "line2": "Mercury 3 半价约值 117 元",
+      "line3": "另有 5 条新发或有变",
+      "pill": "截止时间整理 | 领取方式 | 避坑提醒"
+    },
+    "render": "python 公众号/脚本/cover_2026_12_28.py --bg 公众号/素材/2026-12-28-ai-福利/bg_clean.png --out 公众号/素材/2026-12-28-ai-福利/cover.png --base 40 --baseline0 168 --left 36",
+    "self_check": "行字号 46/35/32 阶梯，右端 465/498/354，末行基线 255 不压胶囊(324)；副标写 Mercury 3 半价折算 117 元、第三行写另有 5 条新发或有变，均不复读标题"
+  },
+  "assets": [
+    {
+      "file": "assets/inception_faq.png",
+      "source_page": "https://docs.inceptionlabs.ai/resources/faq",
+      "source_level": "一手（官方文档）",
+      "note": "点击展开后的 FAQ 答案：每个新账号一次性 1 亿免费 Tokens，全模型共用"
+    },
+    {
+      "file": "assets/inception_models.png",
+      "source_page": "https://docs.inceptionlabs.ai/get-started/models",
+      "source_level": "一手（官方文档）",
+      "note": "Mercury 3 发布期半价：输入 $0.10 / 输出 $0.35 每百万 Tokens，1M 上下文"
+    },
+    {
+      "file": "assets/inception_winddown.png",
+      "source_page": "https://docs.inceptionlabs.ai/support/wind-down",
+      "source_level": "一手（官方停服页）",
+      "note": "2026-12-28 关停 API 与控制台数据，头条主图"
+    },
+    {
+      "file": "assets/google_student.png",
+      "source_page": "https://support.google.com/googleone/answer/17422238?hl=zh-Hans",
+      "source_level": "一手（官方帮助页）",
+      "note": "12 个月 Google AI Pro 学生试用仅限美国，配套 Google 学生优惠条款 2026-12-31 兑换截止"
+    },
+    {
+      "file": "assets/dl_free.png",
+      "source_page": "https://dl.new/docs/limits",
+      "source_level": "一手（官方文档）",
+      "note": "各档每周额度表、95.5% 缓存命中口径与假日双倍说明"
+    },
+    {
+      "file": "assets/ant_maas.png",
+      "source_page": "https://maas.antdigital.com/pricing",
+      "source_level": "一手（官方定价页）",
+      "note": "免费版 ¥0 / 1,000 Credit / 新客限领 1 次，探索版 ¥29/月含 3,750 Credit"
+    },
+    {
+      "file": "assets/phanthy.png",
+      "source_page": "https://code.phanthy.com/work/challenge/token-factory",
+      "source_level": "一手（官方活动中心）",
+      "note": "免费套餐每月发放 3,000 积分、每日签到 300 积分"
+    },
+    {
+      "file": "assets/cloudflare_paid.png",
+      "source_page": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "source_level": "一手（官方定价页）",
+      "note": "部分模型需付费方式或预付额度，2026-12-23 更新"
+    }
+  ],
+  "draft_media_id": "nTPzuxPRT0j1_f2IUQZEqv6gwMdCEaMg1aVwk6Mw_NwUtrFHiXOGuNPxFqvlyYlo",
+  "notes": {
+    "dedup": "covered.json 丢弃 14 天前旧项 0 条，upsert 本期 6 条，在册 60 条；近 7 天已覆盖且无变化的老面孔全不收（支付宝 AI 福利社、WorkBuddy Hy4.1 flash 限免、TRAE Seed-2.2-Turbo、Google Gemini API 半价、Sakana Code 等）",
+    "expired": "智谱 ZCode 圣诞 1 亿 GLM-5.4 礼包（2026-12-28 09:00 已清零）、TRAE 中国版 Kimi-K3.2-Flash 0.00x 限免（2026-12-25 23:59）、WorkBuddy 国际版 Kimi-K3.2-Flash 三天 0 积分（2026-12-26）、腾讯云 OpenClaw 免费云服务器（2026-12-24 23:59）",
+    "rejected": "网盘/剪映/办公软件周边会员一律不收，企业向算力券与政府补贴不收；docs.inceptionlabs.ai/support/faq 与 support/rate-limits 404，改用 resources/faq 与 get-started/models 官方一手页；Google 学生优惠 2026-12-31 兑换截止由 Google 优惠条款搜索摘要、Google One 帮助页与变更追踪交叉确认",
+    "deai": "真加载 jiangai：前置 CT（CJK 1216、句 78、平均句长 32.6、最长 75、长句 6）→ 五层爆破（段首变异、长句拆短、四字段分行、注入第一人称判断「我建议先把脚本和 Key 配好」「我把它当试用额度看」与口语「别拿它当日常聊天慢慢耗」）；第 4 节数值与引文重构整体禁用，数字/日期/条款原文一字未动；字数 1216→1215 只减不增，最长句 59，仍落在 800-1500；skill 日志未写进稿",
+    "assets_note": "8 张全部公开页抓取、未登录任何账号，逐张 ViewImage 核图；preview.png 828x12760 切 4 片核对：8 图全显示、无破图、段距行高与标题层级正常、文末尾注正常；中间 HTML 已删"
+  }
+}
